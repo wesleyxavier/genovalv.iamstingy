@@ -1,0 +1,87 @@
+{
+    "generator":  "genova-new-project",
+    "generator_version":  "1.2.0",
+    "generated_at":  "2026-12-08",
+    "ai_model":  "claude-opus-5-5",
+    "backfill":  false,
+    "stack":  [
+                  "dotnet",
+                  "mobile"
+              ],
+    "spec_flow":  "openspec",
+    "docker":  true,
+    "hook":  true,
+    "remote_provider":  "github",
+    "decisions":  {
+                      "git":  {
+                                  "status":  "ja_existia",
+                                  "branch_inicial":  "main"
+                              },
+                      "gitignore":  {
+                                        "status":  "criado",
+                                        "blocos":  [
+                                                       "dotnet",
+                                                       "mobile",
+                                                       "_common"
+                                                   ]
+                                    },
+                      "hook":  {
+                                   "status":  "criado"
+                               },
+                      "spec_flow":  {
+                                        "status":  "criado",
+                                        "valor":  "openspec"
+                                    },
+                      "stack":  {
+                                    "status":  "criado",
+                                    "valor":  [
+                                                  "dotnet",
+                                                  "mobile"
+                                              ]
+                                },
+                      "scaffold":  {
+                                       "status":  "pendente",
+                                       "framework":  ".NET MAUI (Native AOT)",
+                                       "versao":  ".NET 11"
+                                   },
+                      "docker":  {
+                                     "status":  "criado",
+                                     "imagem_base":  "mcr.microsoft.com/dotnet/sdk:11.0 + mcr.microsoft.com/openjdk/jdk:25-ubuntu",
+                                     "servicos":  [
+                                                      "android-build"
+                                                  ]
+                                 },
+                      "agents_md":  {
+                                        "status":  "criado"
+                                    },
+                      "readme":  {
+                                     "status":  "criado"
+                                 },
+                      "graphifyignore":  {
+                                             "status":  "criado",
+                                             "blocos":  [
+                                                            "base",
+                                                            "dotnet",
+                                                            "mobile",
+                                                            "_common"
+                                                        ]
+                                         },
+                      "graphify":  {
+                                       "status":  "criado",
+                                       "grafo_gerado":  true
+                                   },
+                      "commit_inicial":  {
+                                             "status":  "pendente"
+                                         },
+                      "push":  {
+                                   "status":  "pendente"
+                               },
+                      "remote_provider":  {
+                                              "status":  "ja_existia",
+                                              "provedor":  "github"
+                                          },
+                      "isolamento_docker":  {
+                                                "status":  "criado"
+                                            }
+                  }
+}

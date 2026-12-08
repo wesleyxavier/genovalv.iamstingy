@@ -1,0 +1,9 @@
+.git/
+.agents/
+.claude/
+openspec/
+graphify-out/
+worktrees/
+**/bin/
+**/obj/
+.env

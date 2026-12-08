@@ -1,0 +1,16 @@
+services:
+  android-build:
+    build: .
+    image: maodevaca-android-build
+    working_dir: /src
+    volumes:
+      - .:/src
+      - android-sdk:/opt/android-sdk
+      - nuget:/root/.nuget/packages
+    command: ["bash"]
+    stdin_open: true
+    tty: true
+
+volumes:
+  android-sdk:
+  nuget:

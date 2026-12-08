@@ -1,0 +1,56 @@
+# ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO
+
+**NUNCA dê `commit`, `push` ou `PR` sem autorização explícita do usuário.**
+**NUNCA implemente código ser criar fluxo do spec.**
+**NUNCA decida por conta própria, sempre pergunte se nbão houve decisão explicita da minha parte antes de implementar, mesmo que seja para corrigir um erro ou falha de entendimento meu.**
+
+## Delegation Rule (For Parent Agent)
+
+Always pass the absolute path of the current repository in `workspace_path` when calling `delegate_local_executor or hydrogen-executor`.
+
+Sempre que for executar em um workspace filho, use um subagente para delegar a execução, passando o caminho absoluto do repositório atual em `workspace_path`. Isso garante que o subagente tenha contexto completo do ambiente e das dependências necessárias para a execução correta das tarefas
+usando no gemini o comando `hydrogen-executor`, já no claude use `delegate_local_executor` com sonnet 5.5 effort medium.
+
+## Mão de Vaca (genovalv.iamstingy) — Instruções para Agentes de IA
+
+> Documentação para humanos: [README.md](README.md).
+> Campos "A definir" devem ser preenchidos pelo dono do projeto. Não invente valores.
+
+## Propósito
+App mobile offline-first que mostra em segundos qual produto compensa mais no corredor do mercado (peso, líquido, unidade, papel higiênico). Sem internet, login ou cadastro.
+
+## Stack
+- .NET 11 + .NET MAUI, Native AOT
+- Android: targetSdk API 37 (`net11.0-android37`), minSdk API 24
+- iOS: requer macOS (fora do container)
+- Persistência: SQLite via `sqlite-net-pcl`
+- Build Android: Docker (`mcr.microsoft.com/dotnet/sdk:11.0` + Microsoft OpenJDK 25 + workload `maui-android`)
+
+## Comandos
+| Ação | Comando |
+| ---- | ------- |
+| Imagem | `docker compose build` |
+| Build | A definir (após scaffold — 1ª change) |
+| Testes | A definir (após scaffold — 1ª change) |
+| Executar | A definir (após scaffold — 1ª change) |
+
+## Regras de operação
+1. **Regra Zero:** nunca presuma. Requisito ambíguo vira pergunta curta ao usuário.
+2. **Autorização:** nunca `commit`, `push` ou criar PR sem "sim" explícito do usuário na conversa.
+3. **Nunca sobrescreva** arquivo existente sem perguntar.
+4. **Docker:** todo build/teste Android roda em container; nada de toolchain local (JDK/Android SDK).
+5. **graphify:** com `graphify-out/graph.json` presente, consulte `graphify query "<pergunta>"` antes de varrer arquivos. Após alterar código, rode `graphify update .`.
+
+## Fluxo de especificação
+OpenSpec (`openspec/`), artefatos em pt-BR. Proposta → aprovação → apply → archive.
+
+## Convenções
+- Change: `c<YYYYMMDDhhmmss>-<kebab-name>`
+- Branch: `feature/<name>` (sem prefixo `c`/timestamp)
+- PR target: `develop`
+- Conventional Commits
+
+## Restrições
+- Offline: cálculo e OCR no aparelho, zero requisição de rede.
+- Cálculo com aritmética decimal exata; arredondar só na exibição (RN09).
+- Fotos processadas em memória e descartadas.

@@ -1,0 +1,34 @@
+schema: spec-driven
+
+context: |
+  Language: pt-BR
+  All artifacts must be written in pt-BR.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+  Project: Mão de Vaca (genovalv.iamstingy) — offline-first price comparison app (PRD MVP v1.2).
+  Stack: .NET 11 MAUI, Native AOT; Android targetSdk API 37 (net11.0-android37), minSdk API 24; SQLite via sqlite-net-pcl.
+  Android build/test runs only inside Docker (docker-compose service android-build: dotnet sdk 11.0 + Microsoft OpenJDK 25). iOS requires macOS.
+  Change naming: c<YYYYMMDDhhmmss>-<kebab-name>. Feature branch: feature/<name> (no c prefix/timestamp). PR target: develop.
+  Absolute rule: never implement without an approved change; never commit/push/PR without explicit user "sim".
+  Constraints: no network calls; exact decimal arithmetic, rounding only on display; OCR values always editable.
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always state what is out of scope
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing

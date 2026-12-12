@@ -1,6 +1,7 @@
 using MaoDeVaca.Application.Sessions;
 using MaoDeVaca.Domain;
 using MaoDeVaca.Domain.Entities;
+using MaoDeVaca.Domain.Enums;
 using MaoDeVaca.Infrastructure.Persistence;
 using MaoDeVaca.Presentation.ViewModels;
 using Moq;
@@ -131,5 +132,78 @@ public class ComparatorViewModelTests
         sessionMock.Verify(s => s.AddCard(), Times.Once);
         Assert.Equal(3, vm.Cards.Count);
         Assert.Equal("Produto C", vm.Cards[2].Label);
+    }
+
+    [Fact]
+    public void Constructor_ShouldExposeFiveTypeOptionsWithPesoSelected()
+    {
+        var vm = CreateRealViewModel();
+
+        Assert.Equal(ComparisonType.Peso, vm.SelectedType);
+        Assert.Equal(5, vm.TypeOptions.Count);
+        Assert.Equal(
+            [
+                ComparisonType.Peso,
+                ComparisonType.Liquido,
+                ComparisonType.Unidade,
+                ComparisonType.Papel,
+                ComparisonType.Comprimento
+            ],
+            vm.TypeOptions.Select(o => o.Type).ToArray());
+        Assert.Equal(
+            ["TypeButton_Peso", "TypeButton_Liquido", "TypeButton_Unidade", "TypeButton_Papel", "TypeButton_Comprimento"],
+            vm.TypeOptions.Select(o => o.AutomationId).ToArray());
+        Assert.True(vm.TypeOptions[0].IsSelected);
+        Assert.All(vm.TypeOptions.Skip(1), o => Assert.False(o.IsSelected));
+    }
+
+    [Fact]
+    public void SelectTypeCommand_ShouldPreservePriceClearQtyAndAdaptCardFields()
+    {
+        var vm = CreateRealViewModel();
+        vm.Cards[0].PriceText = "590";
+        vm.Cards[0].Qty = "2";
+        vm.Cards[0].SelectUnitCommand.Execute("kg");
+
+        vm.SelectTypeCommand.Execute(ComparisonType.Liquido);
+
+        Assert.Equal(ComparisonType.Liquido, vm.SelectedType);
+        Assert.False(vm.TypeOptions[0].IsSelected);
+        Assert.True(vm.TypeOptions[1].IsSelected);
+        Assert.Equal("5,90", vm.Cards[0].PriceText);
+        Assert.Equal(string.Empty, vm.Cards[0].Qty);
+        Assert.False(vm.Cards[0].IsPaper);
+        Assert.True(vm.Cards[0].ShowUnitSelector);
+        Assert.Equal(["ml", "L"], vm.Cards[0].UnitOptions.Select(u => u.Value).ToArray());
+        Assert.True(vm.Cards[0].UnitOptions[0].IsSelected);
+
+        vm.SelectTypeCommand.Execute(ComparisonType.Unidade);
+        Assert.False(vm.Cards[0].ShowUnitSelector);
+        Assert.False(vm.Cards[0].IsPaper);
+
+        vm.SelectTypeCommand.Execute(ComparisonType.Comprimento);
+        Assert.True(vm.Cards[0].ShowUnitSelector);
+        Assert.Equal(["cm", "m"], vm.Cards[0].UnitOptions.Select(u => u.Value).ToArray());
+        Assert.True(vm.Cards[0].UnitOptions[1].IsSelected);
+
+        vm.SelectTypeCommand.Execute(ComparisonType.Papel);
+        Assert.True(vm.Cards[0].IsPaper);
+        Assert.False(vm.Cards[0].ShowUnitSelector);
+        Assert.Equal("5,90", vm.Cards[0].PriceText);
+    }
+
+    [Fact]
+    public void SelectTypeCommand_WhenSelectingAlreadyActiveType_ShouldKeepQtyAndUnit()
+    {
+        var vm = CreateRealViewModel();
+        vm.Cards[0].PriceText = "1290";
+        vm.Cards[0].Qty = "750";
+        vm.Cards[0].SelectUnitCommand.Execute("kg");
+
+        vm.TypeOptions[0].SelectCommand.Execute(null);
+
+        Assert.Equal("12,90", vm.Cards[0].PriceText);
+        Assert.Equal("750", vm.Cards[0].Qty);
+        Assert.True(vm.Cards[0].UnitOptions[1].IsSelected);
     }
 }

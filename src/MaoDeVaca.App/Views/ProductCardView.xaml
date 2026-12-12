@@ -9,7 +9,7 @@
             Stroke="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
             BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceLight}, Dark={StaticResource SurfaceDark}}"
             StrokeShape="RoundRectangle 12">
-        <VerticalStackLayout Spacing="8">
+        <VerticalStackLayout Spacing="10">
             <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
                 <Label Grid.Column="0"
                        Text="{Binding Label}"
@@ -30,9 +30,118 @@
                         FontSize="13"
                         MinimumHeightRequest="36" />
             </Grid>
-            <Label Text="Informe os dados do produto para comparar."
-                   FontSize="13"
-                   TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+
+            <VerticalStackLayout Spacing="4">
+                <Label Text="Preço (R$)"
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+                <Border Padding="10,2"
+                        StrokeThickness="1"
+                        Stroke="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}"
+                        StrokeShape="RoundRectangle 8">
+                    <Entry Text="{Binding PriceText, Mode=TwoWay}"
+                           AutomationId="{Binding PriceAutomationId}"
+                           Placeholder="0,00"
+                           Keyboard="Numeric"
+                           FontSize="16" />
+                </Border>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="4"
+                                 IsVisible="{Binding ShowQuantityInput}">
+                <Label Text="Quantidade"
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                    <Border Grid.Column="0"
+                            Padding="10,2"
+                            StrokeThickness="1"
+                            Stroke="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                            BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}"
+                            StrokeShape="RoundRectangle 8">
+                        <Entry Text="{Binding Qty, Mode=TwoWay}"
+                               AutomationId="{Binding QtyAutomationId}"
+                               Placeholder="0"
+                               Keyboard="Numeric"
+                               FontSize="16" />
+                    </Border>
+                    <HorizontalStackLayout Grid.Column="1"
+                                           Spacing="6"
+                                           IsVisible="{Binding ShowUnitSelector}"
+                                           BindableLayout.ItemsSource="{Binding UnitOptions}">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate x:DataType="vm:UnitOptionViewModel">
+                                <Button Text="{Binding Label}"
+                                        AutomationId="{Binding AutomationId}"
+                                        Command="{Binding SelectCommand}"
+                                        Padding="12,0"
+                                        CornerRadius="8"
+                                        FontSize="14"
+                                        HeightRequest="44"
+                                        MinimumHeightRequest="44"
+                                        MinimumWidthRequest="44"
+                                        BorderWidth="1"
+                                        BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                                        BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource BackgroundDark}}"
+                                        TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
+                                    <Button.Triggers>
+                                        <DataTrigger TargetType="Button"
+                                                     Binding="{Binding IsSelected}"
+                                                     Value="True">
+                                            <Setter Property="BackgroundColor"
+                                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                                            <Setter Property="TextColor"
+                                                    Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
+                                            <Setter Property="FontAttributes"
+                                                    Value="Bold" />
+                                            <Setter Property="BorderColor"
+                                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                                        </DataTrigger>
+                                    </Button.Triggers>
+                                </Button>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </HorizontalStackLayout>
+                </Grid>
+            </VerticalStackLayout>
+
+            <Grid ColumnDefinitions="*,*"
+                  ColumnSpacing="10"
+                  IsVisible="{Binding IsPaper}">
+                <VerticalStackLayout Grid.Column="0" Spacing="4">
+                    <Label Text="Rolos"
+                           FontSize="12"
+                           TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+                    <Border Padding="10,2"
+                            StrokeThickness="1"
+                            Stroke="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                            BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}"
+                            StrokeShape="RoundRectangle 8">
+                        <Entry Text="{Binding Rolls, Mode=TwoWay}"
+                               AutomationId="{Binding RollsAutomationId}"
+                               Placeholder="0"
+                               Keyboard="Numeric"
+                               FontSize="16" />
+                    </Border>
+                </VerticalStackLayout>
+                <VerticalStackLayout Grid.Column="1" Spacing="4">
+                    <Label Text="Metros por rolo"
+                           FontSize="12"
+                           TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+                    <Border Padding="10,2"
+                            StrokeThickness="1"
+                            Stroke="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                            BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}"
+                            StrokeShape="RoundRectangle 8">
+                        <Entry Text="{Binding Meters, Mode=TwoWay}"
+                               AutomationId="{Binding MetersAutomationId}"
+                               Placeholder="0"
+                               Keyboard="Numeric"
+                               FontSize="16" />
+                    </Border>
+                </VerticalStackLayout>
+            </Grid>
         </VerticalStackLayout>
     </Border>
 </ContentView>

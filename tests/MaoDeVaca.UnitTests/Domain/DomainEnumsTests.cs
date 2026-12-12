@@ -9,11 +9,12 @@ public class DomainEnumsTests
     {
         var values = Enum.GetValues<ComparisonType>();
 
-        Assert.Contains(ComparisonType.Weight, values);
-        Assert.Contains(ComparisonType.Liquid, values);
-        Assert.Contains(ComparisonType.Unit, values);
-        Assert.Contains(ComparisonType.ToiletPaper, values);
-        Assert.Equal(4, values.Length);
+        Assert.Contains(ComparisonType.Peso, values);
+        Assert.Contains(ComparisonType.Liquido, values);
+        Assert.Contains(ComparisonType.Unidade, values);
+        Assert.Contains(ComparisonType.Papel, values);
+        Assert.Contains(ComparisonType.Comprimento, values);
+        Assert.Equal(5, values.Length);
     }
 
     [Fact]

@@ -2,6 +2,7 @@ using MaoDeVaca.Application.Abstractions;
 using MaoDeVaca.Application.Sessions;
 using MaoDeVaca.Domain;
 using MaoDeVaca.Domain.Entities;
+using MaoDeVaca.Domain.Enums;
 using Moq;
 
 namespace MaoDeVaca.UnitTests.Application;
@@ -160,7 +161,7 @@ public class ComparatorSessionTests
     public void Initialize_WhenRepositoryHasSavedCards_ShouldRestoreUpToMaxCards()
     {
         var saved = Enumerable.Range(1, 4)
-            .Select(id => new ProductInput { Id = id, Price = 10m * id })
+            .Select(id => new ProductInput { Id = id, PriceCents = 1000 * id })
             .ToList();
         var repoMock = new Mock<IStateRepository>();
         repoMock.Setup(r => r.LoadCards()).Returns(saved);
@@ -171,5 +172,120 @@ public class ComparatorSessionTests
         Assert.True(session.AddCard());
         Assert.Equal(5, session.Cards.Count);
         Assert.Equal(5, session.Cards[^1].Id);
+    }
+
+    [Fact]
+    public void Constructor_ShouldStartWithPesoAndDefaultUnitG()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+
+        var session = new ComparatorSession(repoMock.Object);
+
+        Assert.Equal(ComparisonType.Peso, session.CurrentType);
+        Assert.All(session.Cards, card =>
+        {
+            Assert.Equal("g", card.Unit);
+            Assert.Equal(1, card.Layers);
+            Assert.Equal(0, card.PriceCents);
+            Assert.Equal(string.Empty, card.Qty);
+            Assert.Equal(string.Empty, card.Rolls);
+            Assert.Equal(string.Empty, card.Meters);
+        });
+    }
+
+    [Fact]
+    public void UpdateCard_ShouldUpdateSpecifiedFieldsAndRaiseStateChanged()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var session = new ComparatorSession(repoMock.Object);
+        var cardId = session.Cards[0].Id;
+        var stateChangedCount = 0;
+        session.StateChanged += (_, _) => stateChangedCount++;
+
+        session.UpdateCard(cardId, priceCents: 590, qty: "2", unit: "kg");
+
+        var updated = session.Cards[0];
+        Assert.Equal(590, updated.PriceCents);
+        Assert.Equal("2", updated.Qty);
+        Assert.Equal("kg", updated.Unit);
+        Assert.Equal(1, stateChangedCount);
+        repoMock.Verify(r => r.SaveCards(It.Is<IReadOnlyList<ProductInput>>(c => c[0].PriceCents == 590)), Times.Once);
+    }
+
+    [Fact]
+    public void UpdateCard_UnknownId_ShouldBeIgnoredWithoutStateChanged()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var session = new ComparatorSession(repoMock.Object);
+        var stateChangedCount = 0;
+        session.StateChanged += (_, _) => stateChangedCount++;
+
+        session.UpdateCard(9999, priceCents: 100);
+
+        Assert.Equal(0, stateChangedCount);
+    }
+
+    [Fact]
+    public void SetType_ToDifferentType_ShouldPreservePriceAndResetMeasurementsAndUnit()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var session = new ComparatorSession(repoMock.Object);
+        var cardAId = session.Cards[0].Id;
+        var cardBId = session.Cards[1].Id;
+        session.UpdateCard(cardAId, priceCents: 590, qty: "2", unit: "kg", rolls: "12", meters: "30", layers: 2);
+        session.UpdateCard(cardBId, priceCents: 1250, qty: "500", unit: "g");
+
+        var stateChangedCount = 0;
+        session.StateChanged += (_, _) => stateChangedCount++;
+
+        session.SetType(ComparisonType.Liquido);
+
+        Assert.Equal(ComparisonType.Liquido, session.CurrentType);
+        Assert.Equal(1, stateChangedCount);
+        Assert.Equal(590, session.Cards[0].PriceCents);
+        Assert.Equal(string.Empty, session.Cards[0].Qty);
+        Assert.Equal(string.Empty, session.Cards[0].Rolls);
+        Assert.Equal(string.Empty, session.Cards[0].Meters);
+        Assert.Equal("ml", session.Cards[0].Unit);
+        Assert.Equal(1, session.Cards[0].Layers);
+
+        Assert.Equal(1250, session.Cards[1].PriceCents);
+        Assert.Equal(string.Empty, session.Cards[1].Qty);
+        Assert.Equal("ml", session.Cards[1].Unit);
+        repoMock.Verify(r => r.SaveComparisonType(ComparisonType.Liquido), Times.Once);
+    }
+
+    [Fact]
+    public void SetType_ToSameType_ShouldBeNoOpAndPreserveAllFields()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var session = new ComparatorSession(repoMock.Object);
+        var cardId = session.Cards[0].Id;
+        session.UpdateCard(cardId, priceCents: 590, qty: "2", unit: "kg");
+
+        var stateChangedCount = 0;
+        session.StateChanged += (_, _) => stateChangedCount++;
+
+        session.SetType(ComparisonType.Peso);
+
+        Assert.Equal(ComparisonType.Peso, session.CurrentType);
+        Assert.Equal(0, stateChangedCount);
+        Assert.Equal(590, session.Cards[0].PriceCents);
+        Assert.Equal("2", session.Cards[0].Qty);
+        Assert.Equal("kg", session.Cards[0].Unit);
+        repoMock.Verify(r => r.SaveComparisonType(It.IsAny<ComparisonType>()), Times.Never);
+    }
+
+    [Fact]
+    public void AddCard_AfterSetType_ShouldInitializeNewCardWithCurrentTypeDefaultUnit()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var session = new ComparatorSession(repoMock.Object);
+        session.SetType(ComparisonType.Comprimento);
+
+        Assert.True(session.AddCard());
+
+        Assert.Equal("m", session.Cards[2].Unit);
+        Assert.Equal(1, session.Cards[2].Layers);
     }
 }

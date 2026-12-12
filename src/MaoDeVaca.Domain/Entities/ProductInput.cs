@@ -7,10 +7,10 @@ public sealed record ProductInput
 {
     public int Id { get; init; }
     public string? CustomName { get; init; }
-    public decimal? Price { get; init; }
-    public decimal? Quantity { get; init; }
-    public string? Unit { get; init; }
-    public int? Rolls { get; init; }
-    public decimal? MetersPerRoll { get; init; }
-    public int? Layers { get; init; }
+    public int PriceCents { get; init; }
+    public string Qty { get; init; } = string.Empty;
+    public string Unit { get; init; } = "g";
+    public string Rolls { get; init; } = string.Empty;
+    public string Meters { get; init; } = string.Empty;
+    public int Layers { get; init; } = 1;
 }

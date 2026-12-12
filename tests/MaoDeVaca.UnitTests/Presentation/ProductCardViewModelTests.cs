@@ -1,3 +1,5 @@
+using MaoDeVaca.Domain.Entities;
+using MaoDeVaca.Domain.Enums;
 using MaoDeVaca.Presentation.ViewModels;
 
 namespace MaoDeVaca.UnitTests.Presentation;
@@ -58,5 +60,92 @@ public class ProductCardViewModelTests
         Assert.Contains(nameof(ProductCardViewModel.CardLabelAutomationId), changed);
         Assert.Contains(nameof(ProductCardViewModel.RemoveButtonAutomationId), changed);
         Assert.Contains(nameof(ProductCardViewModel.CanRemove), changed);
+    }
+
+    [Fact]
+    public void Constructor_ShouldExposeInputAutomationIdsAndUnitOptions()
+    {
+        var vm = new ProductCardViewModel(id: 1, index: 0, canRemove: false, onRemove: _ => { });
+
+        Assert.Equal("PriceEntry_0", vm.PriceAutomationId);
+        Assert.Equal("QtyEntry_0", vm.QtyAutomationId);
+        Assert.Equal("RollsEntry_0", vm.RollsAutomationId);
+        Assert.Equal("MetersEntry_0", vm.MetersAutomationId);
+        Assert.False(vm.IsPaper);
+        Assert.True(vm.ShowQuantityInput);
+        Assert.True(vm.ShowUnitSelector);
+        Assert.Equal(["UnitChip_0_g", "UnitChip_0_kg"], vm.UnitOptions.Select(u => u.AutomationId).ToArray());
+        Assert.True(vm.UnitOptions[0].IsSelected);
+        Assert.False(vm.UnitOptions[1].IsSelected);
+    }
+
+    [Fact]
+    public void PriceText_WhenDigitsTyped_ShouldFormatAsMoneyAndNotifyUpdateWithoutLoop()
+    {
+        ProductInputPatch? lastPatch = null;
+        var updateCalls = 0;
+        var vm = new ProductCardViewModel(
+            id: 1,
+            index: 0,
+            canRemove: false,
+            onRemove: _ => { },
+            onUpdate: (_, patch) =>
+            {
+                updateCalls++;
+                lastPatch = patch;
+            });
+
+        vm.PriceText = "1590";
+
+        Assert.Equal("15,90", vm.PriceText);
+        Assert.Equal(1590, lastPatch?.PriceCents);
+        Assert.Equal(1, updateCalls);
+
+        vm.PriceText = "15,90";
+        Assert.Equal(1, updateCalls);
+
+        vm.PriceText = string.Empty;
+        Assert.Equal(string.Empty, vm.PriceText);
+        Assert.Equal(0, lastPatch?.PriceCents);
+        Assert.Equal(2, updateCalls);
+    }
+
+    [Fact]
+    public void SelectUnit_AndPaperFields_ShouldInvokeUpdateCallback()
+    {
+        var patches = new List<ProductInputPatch>();
+        var vm = new ProductCardViewModel(
+            id: 2,
+            index: 1,
+            canRemove: false,
+            onRemove: _ => { },
+            onUpdate: (_, patch) => patches.Add(patch),
+            comparisonType: ComparisonType.Papel,
+            model: new ProductInput { Id = 2, Unit = "m" });
+
+        Assert.True(vm.IsPaper);
+        Assert.False(vm.ShowQuantityInput);
+        Assert.False(vm.ShowUnitSelector);
+
+        vm.Rolls = "12";
+        vm.Meters = "30";
+
+        Assert.Equal(2, patches.Count);
+        Assert.Equal("12", patches[0].Rolls);
+        Assert.Equal("30", patches[1].Meters);
+    }
+
+    [Fact]
+    public void UpdatingIndex_ShouldUpdateInputAndUnitChipAutomationIds()
+    {
+        var vm = new ProductCardViewModel(id: 3, index: 2, canRemove: true, onRemove: _ => { });
+
+        vm.Index = 1;
+
+        Assert.Equal("PriceEntry_1", vm.PriceAutomationId);
+        Assert.Equal("QtyEntry_1", vm.QtyAutomationId);
+        Assert.Equal("RollsEntry_1", vm.RollsAutomationId);
+        Assert.Equal("MetersEntry_1", vm.MetersAutomationId);
+        Assert.Equal(["UnitChip_1_g", "UnitChip_1_kg"], vm.UnitOptions.Select(u => u.AutomationId).ToArray());
     }
 }

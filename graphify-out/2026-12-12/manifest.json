@@ -1,387 +1,392 @@
 {
   ".agents/skills/openspec-apply-change/SKILL.md": {
-    "mtime": 1797055311.9364567,
-    "ast_hash": "08090bafc31146c608001dd3ad897dbe",
+    "mtime": 1796709268.5290663,
+    "ast_hash": "2a7b642acf041ec0a57971a2918d1024",
     "semantic_hash": ""
   },
   ".agents/skills/openspec-archive-change/SKILL.md": {
-    "mtime": 1797055311.9374871,
-    "ast_hash": "83cdd0d9184e777d3542e5c201279868",
+    "mtime": 1796709268.5300653,
+    "ast_hash": "509c9db380153313520562a5d32a81a9",
     "semantic_hash": ""
   },
   ".agents/skills/openspec-explore/SKILL.md": {
-    "mtime": 1797055311.9380107,
-    "ast_hash": "6e8d9087b9643487966584f4f4b0f518",
+    "mtime": 1796709268.528067,
+    "ast_hash": "6bc7cd130342152b2a76717008ef5219",
     "semantic_hash": ""
   },
   ".agents/skills/openspec-propose/SKILL.md": {
-    "mtime": 1797055311.939056,
-    "ast_hash": "a4374882536aca1959f6ac039a693369",
+    "mtime": 1796709268.531064,
+    "ast_hash": "d5cfc66341f894c76f7edff2c9f1d911",
     "semantic_hash": ""
   },
   ".agents/skills/openspec-sync-specs/SKILL.md": {
-    "mtime": 1797055311.9395795,
-    "ast_hash": "b47818e082e17e6a5661ccfb4b22f069",
+    "mtime": 1796709268.5290663,
+    "ast_hash": "45f9c1e24b8933a459211569d8e84b5e",
     "semantic_hash": ""
   },
   ".agents/skills/openspec/SKILL.md": {
-    "mtime": 1797055311.940603,
-    "ast_hash": "0b0e412b508a410dfebdd54a80cc0191",
+    "mtime": 1796709268.531064,
+    "ast_hash": "f8553b8f6ffd1f8209d8ebdec8899e8f",
     "semantic_hash": ""
   },
   ".agents/skills/openspec/references/answers.md": {
-    "mtime": 1797055311.9411256,
-    "ast_hash": "0b34a7cbeed7970351be455e17ac52a3",
+    "mtime": 1796709268.5320654,
+    "ast_hash": "bc98c42faa8b28130890d8c316f6cbbd",
     "semantic_hash": ""
   },
   ".agents/skills/openspec/references/where-things-stand.md": {
-    "mtime": 1797055311.9416358,
-    "ast_hash": "f858b465d66d166732a76b6235e01380",
+    "mtime": 1796709268.5320654,
+    "ast_hash": "dc3488faec560d203840f35d98783a51",
     "semantic_hash": ""
   },
   ".claude/skills/openspec-apply-change/SKILL.md": {
-    "mtime": 1797055311.9426808,
-    "ast_hash": "08090bafc31146c608001dd3ad897dbe",
+    "mtime": 1796709268.5290663,
+    "ast_hash": "2a7b642acf041ec0a57971a2918d1024",
     "semantic_hash": ""
   },
   ".claude/skills/openspec-archive-change/SKILL.md": {
-    "mtime": 1797055311.9431982,
-    "ast_hash": "83cdd0d9184e777d3542e5c201279868",
+    "mtime": 1796709268.5300653,
+    "ast_hash": "509c9db380153313520562a5d32a81a9",
     "semantic_hash": ""
   },
   ".claude/skills/openspec-explore/SKILL.md": {
-    "mtime": 1797055311.944788,
-    "ast_hash": "6e8d9087b9643487966584f4f4b0f518",
+    "mtime": 1796709268.528067,
+    "ast_hash": "6bc7cd130342152b2a76717008ef5219",
     "semantic_hash": ""
   },
   ".claude/skills/openspec-propose/SKILL.md": {
-    "mtime": 1797055311.9453044,
-    "ast_hash": "a4374882536aca1959f6ac039a693369",
+    "mtime": 1796709268.531064,
+    "ast_hash": "d5cfc66341f894c76f7edff2c9f1d911",
     "semantic_hash": ""
   },
   ".claude/skills/openspec-sync-specs/SKILL.md": {
-    "mtime": 1797055311.9463441,
-    "ast_hash": "b47818e082e17e6a5661ccfb4b22f069",
+    "mtime": 1796709268.5290663,
+    "ast_hash": "45f9c1e24b8933a459211569d8e84b5e",
     "semantic_hash": ""
   },
   ".claude/skills/openspec/SKILL.md": {
-    "mtime": 1797055311.9468734,
-    "ast_hash": "0b0e412b508a410dfebdd54a80cc0191",
+    "mtime": 1796709268.531064,
+    "ast_hash": "f8553b8f6ffd1f8209d8ebdec8899e8f",
     "semantic_hash": ""
   },
   ".claude/skills/openspec/references/answers.md": {
-    "mtime": 1797055311.9473987,
-    "ast_hash": "0b34a7cbeed7970351be455e17ac52a3",
+    "mtime": 1796709268.5320654,
+    "ast_hash": "bc98c42faa8b28130890d8c316f6cbbd",
     "semantic_hash": ""
   },
   ".claude/skills/openspec/references/where-things-stand.md": {
-    "mtime": 1797055311.9479206,
-    "ast_hash": "f858b465d66d166732a76b6235e01380",
+    "mtime": 1796709268.5320654,
+    "ast_hash": "dc3488faec560d203840f35d98783a51",
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1797056156.7322707,
+    "mtime": 1797056220.6522353,
     "ast_hash": "8725b81018121a01d5899a79a6c9cbf2",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797056156.684432,
+    "mtime": 1797056220.6537824,
     "ast_hash": "dd7378ec3d42e27eeab4bdc9ae8a282e",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
-    "mtime": 1797055311.9510162,
-    "ast_hash": "288abffe0fdf3bae7a76b1d0f0ad72d8",
+    "mtime": 1796709445.7444465,
+    "ast_hash": "e4e90f5929f1dee42e317f97560757f2",
     "semantic_hash": ""
   },
   "openspec/config.yaml": {
-    "mtime": 1797055311.9591196,
-    "ast_hash": "6638f870671886e99122cf6c20d1e290",
+    "mtime": 1796762256.216176,
+    "ast_hash": "d9f38b0296a3cc25aba11c7ceed1005b",
     "semantic_hash": ""
   },
   "MaoDeVaca.sln": {
-    "mtime": 1797055530.3858542,
-    "ast_hash": "2cd1c5d616cd627273a46dcd07d42e3b",
+    "mtime": 1797056220.653239,
+    "ast_hash": "0e7cd69f6ce2d9b333d3a095462d2132",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/App.xaml": {
-    "mtime": 1797055507.4463,
+    "mtime": 1797056220.6631503,
     "ast_hash": "da60e3e039403524b1b8cea74e652c31",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/App.xaml.cs": {
-    "mtime": 1797055844.4552953,
+    "mtime": 1797056220.6631503,
     "ast_hash": "7b087b8a9920bd455db665862203a769",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/AppShell.xaml": {
-    "mtime": 1797055691.87018,
-    "ast_hash": "4a9c3b8cc762e7e18beb3182dc9a3adf",
+    "mtime": 1797056220.6631503,
+    "ast_hash": "e1777e5d17cc2a26e3acac9ad229758c",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/AppShell.xaml.cs": {
-    "mtime": 1797055507.471096,
+    "mtime": 1797056220.6641488,
     "ast_hash": "db7f404c51c25f6509d5c282438ba6ea",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/MainPage.xaml": {
-    "mtime": 1797055691.7761405,
-    "ast_hash": "abbb1e1d428f2f5643bfe521c7d448c2",
+    "mtime": 1797056220.6641488,
+    "ast_hash": "ef4757f30daa54da1949f1de2079a62c",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/MainPage.xaml.cs": {
-    "mtime": 1797055691.8208826,
-    "ast_hash": "7070ae9e2cdd39f2e85c59bb6f88918a",
+    "mtime": 1797056220.6641488,
+    "ast_hash": "cfeea787b3a736f541ab3b3f26eec50c",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/MaoDeVaca.App.csproj": {
-    "mtime": 1797055519.92535,
-    "ast_hash": "ff099c372c33a32276f63de66e3178e8",
+    "mtime": 1797056220.665149,
+    "ast_hash": "4f6303323baef0349cf48a370edfc2c3",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/MauiProgram.cs": {
-    "mtime": 1797056018.552835,
-    "ast_hash": "666385c75a6b72aa5315d4671da21212",
+    "mtime": 1797056220.665149,
+    "ast_hash": "024de269864bf9ae682864a91ae56d51",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Platforms/Android/MainActivity.cs": {
-    "mtime": 1797055507.538296,
+    "mtime": 1797056220.6661494,
     "ast_hash": "9cbad93b101bd627cfd98e7530dc26bf",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Platforms/Android/MainApplication.cs": {
-    "mtime": 1797055507.5446203,
+    "mtime": 1797056220.6671498,
     "ast_hash": "69adcd3e5bfb66ae342c26b772807a51",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Properties/launchSettings.json": {
-    "mtime": 1797055507.6505296,
+    "mtime": 1797056220.6681502,
     "ast_hash": "4e57b643958c5bf8b3edc47dc24a9cec",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Resources/Styles/Colors.xaml": {
-    "mtime": 1797055691.629074,
-    "ast_hash": "eadf812f9396f54b1ae19fca6b0f7ccb",
+    "mtime": 1797056220.673642,
+    "ast_hash": "cb4812b19e3a885e7b493d751114f5c8",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Resources/Styles/Styles.xaml": {
-    "mtime": 1797055507.7430158,
+    "mtime": 1797056220.6741803,
     "ast_hash": "38c6a45ae66daacf75bb6551fd5eb19d",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Views/ProductCardView.xaml": {
-    "mtime": 1797055691.6767385,
-    "ast_hash": "cc7c091b2f56f124eb5c19228ffda129",
+    "mtime": 1797056220.6741803,
+    "ast_hash": "8e5d489de00f8522ee517c4e702be3d3",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Views/ProductCardView.xaml.cs": {
-    "mtime": 1797055691.7253525,
-    "ast_hash": "6fd50c0e0213132e8f0080ada6f8f704",
+    "mtime": 1797056220.6751914,
+    "ast_hash": "8bb9b0962bff34fa303ca50c62bb9cd5",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Application/Abstractions/IStateRepository.cs": {
-    "mtime": 1797055589.4967148,
-    "ast_hash": "cc4d1105070a23105f602ba1c1efdae6",
+    "mtime": 1797056220.6751914,
+    "ast_hash": "2e1786b37726bd1fc9e46882d6ac00db",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Application/MaoDeVaca.Application.csproj": {
-    "mtime": 1797055497.4775796,
-    "ast_hash": "92fc1e6a0069b18fb7bf0d5211f92c93",
+    "mtime": 1797056220.6761868,
+    "ast_hash": "8858cd2e5de24503e23c5ca458b7f356",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Application/Sessions/ComparatorSession.cs": {
-    "mtime": 1797055589.610567,
-    "ast_hash": "abd0526d136db94839a7c3bb1120d1c0",
+    "mtime": 1797056220.6761868,
+    "ast_hash": "53b34fdd0ceda346568313fff9c3934a",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Application/Sessions/IComparatorSession.cs": {
-    "mtime": 1797055589.542066,
-    "ast_hash": "ec2d135dd226653da8d52af6b97e01dd",
+    "mtime": 1797056220.6771872,
+    "ast_hash": "3d3d1db946a343b3261921de6f068eab",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Domain/ComparisonConstants.cs": {
-    "mtime": 1797055579.9949584,
-    "ast_hash": "f40b6658fb8af65cbd091e3211b28d8d",
+    "mtime": 1797056220.6771872,
+    "ast_hash": "c6f3748539251a3352fba2802a2b3f8d",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Domain/Entities/ProductInput.cs": {
-    "mtime": 1797055580.1695957,
-    "ast_hash": "f9fb9346eb553134e6441c4c4cd8e5a2",
+    "mtime": 1797056220.678187,
+    "ast_hash": "4325a999677868389019132637fd723b",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Domain/Enums/AppThemeMode.cs": {
-    "mtime": 1797055580.1352754,
-    "ast_hash": "bab5557601bd89aa437277b896bb2fb8",
+    "mtime": 1797056220.678187,
+    "ast_hash": "a95abda2b5136ef18844f1d762658c63",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Domain/Enums/CardStatus.cs": {
-    "mtime": 1797055580.061141,
-    "ast_hash": "0d259f9ba1da6ce5cdf9ca73e91a3e61",
+    "mtime": 1797056220.678187,
+    "ast_hash": "c2f167eb56003df299af620fd83acf44",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Domain/Enums/ComparisonType.cs": {
-    "mtime": 1797055580.027175,
-    "ast_hash": "cc8a4c103028c430c58959f68f4f48a5",
+    "mtime": 1797056220.678187,
+    "ast_hash": "e34b8cdbadf09cc300447a5a800995bc",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Domain/Enums/PaperMode.cs": {
-    "mtime": 1797055580.094071,
-    "ast_hash": "91b9049c3cbb6706bd03deb306f86055",
+    "mtime": 1797056220.6791854,
+    "ast_hash": "022e074001cbc544a67977a230c48528",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Domain/Formatting/ProductLabelFormatter.cs": {
-    "mtime": 1797055580.2083483,
-    "ast_hash": "f46309ae98186b842394c2144cfaedeb",
+    "mtime": 1797056220.6791854,
+    "ast_hash": "303f251accb1076529921329f8113339",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Domain/Helpers/ComparisonHelpers.cs": {
-    "mtime": 1797055580.2431645,
-    "ast_hash": "191608e463806a6e0c40ef6cc100193f",
+    "mtime": 1797056220.680184,
+    "ast_hash": "413f1ce7a6a77308ae174363db5c50a0",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Domain/MaoDeVaca.Domain.csproj": {
-    "mtime": 1797055497.4521227,
-    "ast_hash": "c036b50fe09d90a1c587cee89a48f6e5",
+    "mtime": 1797056220.680184,
+    "ast_hash": "9c233b6ac7e112ea02f81f647e9a56d3",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Infrastructure/DependencyInjection.cs": {
-    "mtime": 1797056018.5070217,
-    "ast_hash": "11925ea8418d3ae13ca100cffff24713",
+    "mtime": 1797056220.680184,
+    "ast_hash": "ca0a55c38d1878d26ebff466b500c4df",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Infrastructure/MaoDeVaca.Infrastructure.csproj": {
-    "mtime": 1797055646.7919867,
-    "ast_hash": "274f6d8079e107e04ff225323d1c082e",
+    "mtime": 1797056220.680184,
+    "ast_hash": "de7606216668032a827fe14055a7161a",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Infrastructure/Persistence/InMemoryStateRepository.cs": {
-    "mtime": 1797055589.679518,
-    "ast_hash": "368268b090099d83bbd8eb9eca20724c",
+    "mtime": 1797056220.6816895,
+    "ast_hash": "9b46d9e442261412f9ea0ec169a1a74f",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Presentation/MaoDeVaca.Presentation.csproj": {
-    "mtime": 1797055500.190017,
-    "ast_hash": "31e2a567a06d4f6389700b762a1a0481",
+    "mtime": 1797056220.6823452,
+    "ast_hash": "ba6d47ee7703101f4a2ff3ddac8bba2b",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Presentation/ViewModels/ComparatorViewModel.cs": {
-    "mtime": 1797055630.7505999,
-    "ast_hash": "2d9cde8d3ef008ceb0dc55e23ab1d592",
+    "mtime": 1797056220.6828623,
+    "ast_hash": "1cfef34a5f521c542e86b2bea8da1345",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Presentation/ViewModels/ProductCardViewModel.cs": {
-    "mtime": 1797055630.7147043,
-    "ast_hash": "de1335e54e74d5644af40275936dd46d",
+    "mtime": 1797056220.6833797,
+    "ast_hash": "f8ff43ae640cf7d2a03997428dfebf7f",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs": {
-    "mtime": 1797055731.6034484,
-    "ast_hash": "e0cf8a75dcc603f9ee626a75ccca306e",
+    "mtime": 1797056220.6844144,
+    "ast_hash": "1b6e73cb94da4e1f028c869ec025e058",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs": {
-    "mtime": 1797055731.6481621,
-    "ast_hash": "2852e7e0f805d03ec419b708b10e4207",
+    "mtime": 1797056220.6844144,
+    "ast_hash": "c26218103b24ad749b6f1b77b1420d60",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.E2ETests/MaoDeVaca.E2ETests.csproj": {
-    "mtime": 1797055500.2329051,
-    "ast_hash": "567a3e05e4711f556dc607554b354e42",
+    "mtime": 1797056220.6849456,
+    "ast_hash": "848099d71d54464905d2274ea1c3124e",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Application/ComparatorSessionTests.cs": {
-    "mtime": 1797055552.3572228,
-    "ast_hash": "a92913b88a5a6ed03fa71674cba16ea6",
+    "mtime": 1797056220.6859834,
+    "ast_hash": "edaa7384589229ab6225cfbfd80abb15",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Domain/ComparisonConstantsTests.cs": {
-    "mtime": 1797055552.2580335,
-    "ast_hash": "defa8ca286428b11823d3aa983769509",
+    "mtime": 1797056220.6864955,
+    "ast_hash": "91c32429e5b7128caa1b02abc67b8e77",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Domain/ComparisonHelpersTests.cs": {
-    "mtime": 1797055552.3320317,
-    "ast_hash": "2c81f52865f4a8bc97a57774c30246ef",
+    "mtime": 1797056220.6870086,
+    "ast_hash": "d8ab3c649b196415013fbd37528a0513",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Domain/DomainEnumsTests.cs": {
-    "mtime": 1797055552.281325,
-    "ast_hash": "b4b92f3deff52e6a81c95bf79d16f97d",
+    "mtime": 1797056220.6870086,
+    "ast_hash": "1a5588f8ad219de544b59bddf8dc051b",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Domain/ProductLabelFormatterTests.cs": {
-    "mtime": 1797055552.3071785,
-    "ast_hash": "a0ff745bdf0be01b9ffa38cb31585a0a",
+    "mtime": 1797056220.6875198,
+    "ast_hash": "a803f92e7960a6b3d024eaa98ca86ddf",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Infrastructure/DependencyInjectionTests.cs": {
-    "mtime": 1797055552.381593,
-    "ast_hash": "67cddea603b74fea982708b15e8b88ba",
+    "mtime": 1797056220.6885424,
+    "ast_hash": "90998856148b2d5d5ba0010cb89413ed",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/MaoDeVaca.UnitTests.csproj": {
-    "mtime": 1797055561.65776,
-    "ast_hash": "7d144e47ad522fdfa6161f3ae7fa5ee8",
+    "mtime": 1797056220.6885424,
+    "ast_hash": "fb45480e3582a8cb8838cf9a96b29d8a",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Presentation/ComparatorViewModelTests.cs": {
-    "mtime": 1797055614.696809,
-    "ast_hash": "bf7683a4da7b8260619209efe66bab6f",
+    "mtime": 1797056220.689062,
+    "ast_hash": "832f7d890e7b7eae0ef5e95350b9a175",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Presentation/ProductCardViewModelTests.cs": {
-    "mtime": 1797055614.6670835,
-    "ast_hash": "9955098a6dbb3b8a060fd52c7ae9e463",
-    "semantic_hash": ""
-  },
-  "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/.openspec.yaml": {
-    "mtime": 1797055312.816582,
-    "ast_hash": "0a6a1695dc412a7e9e8d14c45f9ca09f",
-    "semantic_hash": ""
-  },
-  "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md": {
-    "mtime": 1797055347.289374,
-    "ast_hash": "2d019da1bd3fbf0b4bab868b637ce792",
-    "semantic_hash": ""
-  },
-  "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md": {
-    "mtime": 1797055330.2283013,
-    "ast_hash": "48b0a6081cd8451bc355c878e37f9bff",
-    "semantic_hash": ""
-  },
-  "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md": {
-    "mtime": 1797055347.2364786,
-    "ast_hash": "062abe7ef90d453b0a29a5d7c8cb7c8d",
-    "semantic_hash": ""
-  },
-  "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md": {
-    "mtime": 1797056193.663786,
-    "ast_hash": "a9db046c3860b1a92284c2737f4905fe",
+    "mtime": 1797056220.6896205,
+    "ast_hash": "c638e44dc369b8210db788ad42f6f457",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Resources/Raw/AboutAssets.txt": {
-    "mtime": 1797055507.696776,
+    "mtime": 1797056220.6721509,
     "ast_hash": "f2a9b40b175b413ea2fc7421ee26c6a5",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Resources/AppIcon/appicon.svg": {
-    "mtime": 1797055507.6574364,
+    "mtime": 1797056220.6681502,
     "ast_hash": "5c7fce998bd02a44ecccee4b477919f8",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Resources/AppIcon/appiconfg.svg": {
-    "mtime": 1797055507.6631565,
+    "mtime": 1797056220.6691506,
     "ast_hash": "f90b41ec7837716bd7ed08c88114e060",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Resources/Images/dotnet_bot.png": {
-    "mtime": 1797055507.6917763,
+    "mtime": 1797056220.6721509,
     "ast_hash": "72139cd6f277e51299a45cdee2604340",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Resources/Splash/splash.svg": {
-    "mtime": 1797055507.702905,
+    "mtime": 1797056220.6721509,
     "ast_hash": "f90b41ec7837716bd7ed08c88114e060",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/.openspec.yaml": {
+    "mtime": 1797056220.6611497,
+    "ast_hash": "ce8ff17b8cdd30a706a15e0dd678f241",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md": {
+    "mtime": 1797056220.6611497,
+    "ast_hash": "03f74d218e6217d83fa31d4eb8cacb3c",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md": {
+    "mtime": 1797056220.6611497,
+    "ast_hash": "6f2c1206be13c4b0637c46f354c0059b",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md": {
+    "mtime": 1797056220.6621494,
+    "ast_hash": "a32f9ca6a39d92917910495bc3fbeb4c",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md": {
+    "mtime": 1797056220.6621494,
+    "ast_hash": "e607222a7aeca16b68012da013326270",
+    "semantic_hash": ""
+  },
+  "openspec/specs/card-management/spec.md": {
+    "mtime": 1797056222.5179567,
+    "ast_hash": "85d9199c5b4fab2835cbd0fa558d47fe",
     "semantic_hash": ""
   }
 }

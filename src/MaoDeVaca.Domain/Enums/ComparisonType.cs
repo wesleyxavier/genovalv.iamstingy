@@ -5,8 +5,9 @@ namespace MaoDeVaca.Domain.Enums;
 /// </summary>
 public enum ComparisonType
 {
-    Weight = 0,
-    Liquid = 1,
-    Unit = 2,
-    ToiletPaper = 3
+    Peso = 0,
+    Liquido = 1,
+    Unidade = 2,
+    Papel = 3,
+    Comprimento = 4
 }

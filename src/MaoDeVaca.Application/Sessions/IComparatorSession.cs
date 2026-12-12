@@ -1,12 +1,14 @@
 using MaoDeVaca.Domain.Entities;
+using MaoDeVaca.Domain.Enums;
 
 namespace MaoDeVaca.Application.Sessions;
 
 /// <summary>
-/// Gerencia a sessão ativa de comparação e as regras de adição/remoção de cartões.
+/// Gerencia a sessão ativa de comparação, o tipo selecionado e os cartões.
 /// </summary>
 public interface IComparatorSession
 {
+    ComparisonType CurrentType { get; }
     IReadOnlyList<ProductInput> Cards { get; }
     bool CanAdd { get; }
     event EventHandler? StateChanged;
@@ -15,4 +17,13 @@ public interface IComparatorSession
     bool CanRemove(int index);
     bool AddCard();
     bool RemoveCard(int id);
+    void SetType(ComparisonType type);
+    void UpdateCard(
+        int id,
+        int? priceCents = null,
+        string? qty = null,
+        string? unit = null,
+        string? rolls = null,
+        string? meters = null,
+        int? layers = null);
 }

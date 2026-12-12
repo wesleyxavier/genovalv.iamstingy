@@ -581,7 +581,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram",
-      "community": 64,
+      "community": 62,
       "norm_label": "mauiprogram.cs"
     },
     {
@@ -597,7 +597,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram",
-      "community": 64,
+      "community": 90,
       "norm_label": "mauiprogram"
     },
     {
@@ -613,7 +613,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram_createmauiapp",
-      "community": 64,
+      "community": 90,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -623,7 +623,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_cs_mauiapp",
-      "community": 64,
+      "community": 90,
       "norm_label": "mauiapp"
     },
     {
@@ -669,7 +669,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication",
-      "community": 64,
+      "community": 90,
       "norm_label": "mainapplication.cs"
     },
     {
@@ -685,7 +685,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication",
-      "community": 64,
+      "community": 90,
       "norm_label": "mainapplication"
     },
     {
@@ -695,7 +695,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "mauiapplication",
-      "community": 64,
+      "community": 90,
       "norm_label": "mauiapplication"
     },
     {
@@ -711,7 +711,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication_createmauiapp",
-      "community": 64,
+      "community": 90,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -721,7 +721,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_cs_mauiapp",
-      "community": 64,
+      "community": 90,
       "norm_label": "mauiapp"
     },
     {
@@ -1427,7 +1427,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer",
-      "community": 25,
+      "community": 30,
       "norm_label": "iundotimer.cs"
     },
     {
@@ -1443,7 +1443,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer",
-      "community": 25,
+      "community": 30,
       "norm_label": "iundotimer"
     },
     {
@@ -1459,7 +1459,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer_schedule",
-      "community": 25,
+      "community": 30,
       "norm_label": ".schedule()"
     },
     {
@@ -1469,7 +1469,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_cs_timespan",
-      "community": 25,
+      "community": 30,
       "norm_label": "timespan"
     },
     {
@@ -1479,7 +1479,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_cs_action",
-      "community": 25,
+      "community": 30,
       "norm_label": "action"
     },
     {
@@ -1495,7 +1495,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer_cancel",
-      "community": 25,
+      "community": 30,
       "norm_label": ".cancel()"
     },
     {
@@ -2027,7 +2027,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_setthememode",
-      "community": 56,
+      "community": 78,
       "norm_label": ".setthememode()"
     },
     {
@@ -2101,7 +2101,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants",
-      "community": 70,
+      "community": 63,
       "norm_label": "comparisonconstants.cs"
     },
     {
@@ -2116,7 +2116,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:f3bb7428d155c2fa",
-      "community": 70,
+      "community": 63,
       "norm_label": "maodevaca.domain"
     },
     {
@@ -2132,7 +2132,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_maodevaca_domain_comparisonconstants",
-      "community": 70,
+      "community": 63,
       "norm_label": "comparisonconstants"
     },
     {
@@ -2142,7 +2142,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_cs_int",
-      "community": 70,
+      "community": 63,
       "norm_label": "int"
     },
     {
@@ -2152,7 +2152,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_cs_decimal",
-      "community": 70,
+      "community": 63,
       "norm_label": "decimal"
     },
     {
@@ -2162,7 +2162,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog",
-      "community": 70,
+      "community": 84,
       "norm_label": "comparisontypecatalog.cs"
     },
     {
@@ -2178,7 +2178,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_maodevaca_domain_unitoption",
-      "community": 70,
+      "community": 84,
       "norm_label": "unitoption"
     },
     {
@@ -2194,7 +2194,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_maodevaca_domain_comparisontypemetadata",
-      "community": 21,
+      "community": 84,
       "norm_label": "comparisontypemetadata"
     },
     {
@@ -2210,7 +2210,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_maodevaca_domain_comparisontypecatalog",
-      "community": 21,
+      "community": 84,
       "norm_label": "comparisontypecatalog"
     },
     {
@@ -2220,7 +2220,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_cs_ireadonlylist",
-      "community": 21,
+      "community": 84,
       "norm_label": "ireadonlylist"
     },
     {
@@ -2230,7 +2230,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "dictionary",
-      "community": 21,
+      "community": 84,
       "norm_label": "dictionary"
     },
     {
@@ -2246,7 +2246,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_maodevaca_domain_comparisontypecatalog_get",
-      "community": 21,
+      "community": 84,
       "norm_label": ".get()"
     },
     {
@@ -2359,7 +2359,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels",
-      "community": 42,
+      "community": 37,
       "norm_label": "costmodels.cs"
     },
     {
@@ -2375,7 +2375,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_costline",
-      "community": 20,
+      "community": 37,
       "norm_label": "costline"
     },
     {
@@ -2423,7 +2423,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_comparisonresult",
-      "community": 66,
+      "community": 37,
       "norm_label": "comparisonresult"
     },
     {
@@ -2449,7 +2449,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costruleregistry",
-      "community": 63,
+      "community": 5,
       "norm_label": "costruleregistry.cs"
     },
     {
@@ -2804,7 +2804,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_appthememode",
-      "community": 56,
+      "community": 78,
       "norm_label": "appthememode.cs"
     },
     {
@@ -2819,7 +2819,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:8ad34920f721a0ac",
-      "community": 63,
+      "community": 5,
       "norm_label": "maodevaca.domain.enums"
     },
     {
@@ -2835,7 +2835,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_appthememode_maodevaca_domain_enums_appthememode",
-      "community": 56,
+      "community": 78,
       "norm_label": "appthememode"
     },
     {
@@ -2845,7 +2845,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus",
-      "community": 63,
+      "community": 5,
       "norm_label": "cardstatus.cs"
     },
     {
@@ -2861,7 +2861,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus_maodevaca_domain_enums_cardstatus",
-      "community": 63,
+      "community": 5,
       "norm_label": "cardstatus"
     },
     {
@@ -3519,7 +3519,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository",
-      "community": 56,
+      "community": 78,
       "norm_label": "inmemorystaterepository"
     },
     {
@@ -3529,7 +3529,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_cs_list",
-      "community": 56,
+      "community": 78,
       "norm_label": "list"
     },
     {
@@ -3545,7 +3545,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadcards",
-      "community": 56,
+      "community": 42,
       "norm_label": ".loadcards()"
     },
     {
@@ -3555,7 +3555,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_cs_ireadonlylist",
-      "community": 56,
+      "community": 42,
       "norm_label": "ireadonlylist"
     },
     {
@@ -3571,7 +3571,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savecards",
-      "community": 56,
+      "community": 42,
       "norm_label": ".savecards()"
     },
     {
@@ -3651,7 +3651,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadthememode",
-      "community": 56,
+      "community": 78,
       "norm_label": ".loadthememode()"
     },
     {
@@ -3667,7 +3667,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savethememode",
-      "community": 56,
+      "community": 78,
       "norm_label": ".savethememode()"
     },
     {
@@ -4445,7 +4445,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_findcardresult",
-      "community": 66,
+      "community": 37,
       "norm_label": ".findcardresult()"
     },
     {
@@ -6216,7 +6216,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer",
-      "community": 25,
+      "community": 30,
       "norm_label": "fakeundotimer"
     },
     {
@@ -6226,7 +6226,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_cs_timespan",
-      "community": 25,
+      "community": 30,
       "norm_label": "timespan"
     },
     {
@@ -6236,7 +6236,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_cs_action",
-      "community": 25,
+      "community": 30,
       "norm_label": "action"
     },
     {
@@ -6252,7 +6252,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer_schedule",
-      "community": 25,
+      "community": 30,
       "norm_label": ".schedule()"
     },
     {
@@ -6268,7 +6268,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer_cancel",
-      "community": 25,
+      "community": 30,
       "norm_label": ".cancel()"
     },
     {
@@ -6741,7 +6741,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests",
-      "community": 70,
+      "community": 63,
       "norm_label": "comparisontypecatalogtests.cs"
     },
     {
@@ -8634,7 +8634,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer",
-      "community": 25,
+      "community": 30,
       "norm_label": "fakeviewmodelundotimer"
     },
     {
@@ -8644,7 +8644,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_action",
-      "community": 25,
+      "community": 30,
       "norm_label": "action"
     },
     {
@@ -8660,7 +8660,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_schedule",
-      "community": 25,
+      "community": 30,
       "norm_label": ".schedule()"
     },
     {
@@ -8670,7 +8670,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_timespan",
-      "community": 25,
+      "community": 30,
       "norm_label": "timespan"
     },
     {
@@ -8686,7 +8686,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_cancel",
-      "community": 25,
+      "community": 30,
       "norm_label": ".cancel()"
     },
     {
@@ -8702,7 +8702,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_triggerelapsed",
-      "community": 25,
+      "community": 30,
       "norm_label": ".triggerelapsed()"
     },
     {
@@ -12254,6 +12254,656 @@
       "norm_label": "workflow follow-up"
     },
     {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design",
+      "community": 86,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design \u2014 Redesign Tela Comparar",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_design_redesign_tela_comparar",
+      "community": 86,
+      "norm_label": "design \u2014 redesign tela comparar"
+    },
+    {
+      "label": "Refer\u00eancia",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_refer\u00eancia",
+      "community": 86,
+      "norm_label": "referencia"
+    },
+    {
+      "label": "Estrutura do Layout",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_estrutura_do_layout",
+      "community": 86,
+      "norm_label": "estrutura do layout"
+    },
+    {
+      "label": "Temas (4)",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_temas_4",
+      "community": 86,
+      "norm_label": "temas (4)"
+    },
+    {
+      "label": "Tipografia",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L86",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_tipografia",
+      "community": 86,
+      "norm_label": "tipografia"
+    },
+    {
+      "label": "Componentes",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L102",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_componentes",
+      "community": 86,
+      "norm_label": "componentes"
+    },
+    {
+      "label": "Mascote SVG",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L104",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_mascote_svg",
+      "community": 86,
+      "norm_label": "mascote svg"
+    },
+    {
+      "label": "Product Cards",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L110",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_product_cards",
+      "community": 86,
+      "norm_label": "product cards"
+    },
+    {
+      "label": "Visor",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L119",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_visor",
+      "community": 86,
+      "norm_label": "visor"
+    },
+    {
+      "label": "Unidade",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L126",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_unidade",
+      "community": 86,
+      "norm_label": "unidade"
+    },
+    {
+      "label": "Teclado Num\u00e9rico",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L131",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_teclado_num\u00e9rico",
+      "community": 86,
+      "norm_label": "teclado numerico"
+    },
+    {
+      "label": "Cupom",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L138",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_cupom",
+      "community": 86,
+      "norm_label": "cupom"
+    },
+    {
+      "label": "Navega\u00e7\u00e3o Inferior",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L145",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_navega\u00e7\u00e3o_inferior",
+      "community": 86,
+      "norm_label": "navegacao inferior"
+    },
+    {
+      "label": "Modais",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L151",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_modais",
+      "community": 86,
+      "norm_label": "modais"
+    },
+    {
+      "label": "Celebra\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L153",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_celebra\u00e7\u00e3o",
+      "community": 86,
+      "norm_label": "celebracao"
+    },
+    {
+      "label": "Seletor de Tema",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L160",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_seletor_de_tema",
+      "community": 86,
+      "norm_label": "seletor de tema"
+    },
+    {
+      "label": "C\u00e1lculo",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L164",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_c\u00e1lculo",
+      "community": 86,
+      "norm_label": "calculo"
+    },
+    {
+      "label": "Confirma\u00e7\u00e3o (Limpar / Calcular sem)",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L168",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_confirma\u00e7\u00e3o_limpar_calcular_sem",
+      "community": 86,
+      "norm_label": "confirmacao (limpar / calcular sem)"
+    },
+    {
+      "label": "Toast",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L172",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_toast",
+      "community": 86,
+      "norm_label": "toast"
+    },
+    {
+      "label": "Anima\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L177",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_anima\u00e7\u00f5es",
+      "community": 86,
+      "norm_label": "animacoes"
+    },
+    {
+      "label": "Responsividade",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L187",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_design_responsividade",
+      "community": 86,
+      "norm_label": "responsividade"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal",
+      "community": 91,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_proposal",
+      "community": 91,
+      "norm_label": "proposal"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_why",
+      "community": 91,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_what_changes",
+      "community": 91,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_capabilities",
+      "community": 91,
+      "norm_label": "capabilities"
+    },
+    {
+      "label": "New Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_new_capabilities",
+      "community": 91,
+      "norm_label": "new capabilities"
+    },
+    {
+      "label": "Modified Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_modified_capabilities",
+      "community": 91,
+      "norm_label": "modified capabilities"
+    },
+    {
+      "label": "Impact",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_impact",
+      "community": 91,
+      "norm_label": "impact"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec",
+      "community": 89,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Spec: Redesign Tela Comparar",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_spec_redesign_tela_comparar",
+      "community": 89,
+      "norm_label": "spec: redesign tela comparar"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "community": 89,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "REQ-1: Temas Din\u00e2micos",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_1_temas_din\u00e2micos",
+      "community": 89,
+      "norm_label": "req-1: temas dinamicos"
+    },
+    {
+      "label": "REQ-2: Tipografia",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_2_tipografia",
+      "community": 89,
+      "norm_label": "req-2: tipografia"
+    },
+    {
+      "label": "REQ-3: Mascote SVG",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_3_mascote_svg",
+      "community": 89,
+      "norm_label": "req-3: mascote svg"
+    },
+    {
+      "label": "REQ-4: Product Cards Redesign",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_4_product_cards_redesign",
+      "community": 89,
+      "norm_label": "req-4: product cards redesign"
+    },
+    {
+      "label": "REQ-5: Visor Escuro",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L41",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_5_visor_escuro",
+      "community": 89,
+      "norm_label": "req-5: visor escuro"
+    },
+    {
+      "label": "REQ-6: Teclado Num\u00e9rico",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_6_teclado_num\u00e9rico",
+      "community": 89,
+      "norm_label": "req-6: teclado numerico"
+    },
+    {
+      "label": "REQ-7: Cupom/Recibo",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L57",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_7_cupom_recibo",
+      "community": 89,
+      "norm_label": "req-7: cupom/recibo"
+    },
+    {
+      "label": "REQ-8: Navega\u00e7\u00e3o Inferior",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L64",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_8_navega\u00e7\u00e3o_inferior",
+      "community": 89,
+      "norm_label": "req-8: navegacao inferior"
+    },
+    {
+      "label": "REQ-9: Modais",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L71",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_9_modais",
+      "community": 89,
+      "norm_label": "req-9: modais"
+    },
+    {
+      "label": "REQ-10: Toast",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L78",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_10_toast",
+      "community": 89,
+      "norm_label": "req-10: toast"
+    },
+    {
+      "label": "REQ-11: Anima\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L84",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_11_anima\u00e7\u00f5es",
+      "community": 89,
+      "norm_label": "req-11: animacoes"
+    },
+    {
+      "label": "Constraints",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L91",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_constraints",
+      "community": 89,
+      "norm_label": "constraints"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks",
+      "community": 88,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "community": 88,
+      "norm_label": "tasks"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_0_branch",
+      "community": 88,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Fontes e Recursos",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_1_fontes_e_recursos",
+      "community": 88,
+      "norm_label": "1. fontes e recursos"
+    },
+    {
+      "label": "2. Sistema de Temas",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_2_sistema_de_temas",
+      "community": 88,
+      "norm_label": "2. sistema de temas"
+    },
+    {
+      "label": "3. Mascote SVG e Header",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_3_mascote_svg_e_header",
+      "community": 88,
+      "norm_label": "3. mascote svg e header"
+    },
+    {
+      "label": "4. Product Cards Redesign",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_4_product_cards_redesign",
+      "community": 88,
+      "norm_label": "4. product cards redesign"
+    },
+    {
+      "label": "5. Visor Escuro",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_5_visor_escuro",
+      "community": 88,
+      "norm_label": "5. visor escuro"
+    },
+    {
+      "label": "6. Se\u00e7\u00e3o de Unidade",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_6_se\u00e7\u00e3o_de_unidade",
+      "community": 88,
+      "norm_label": "6. secao de unidade"
+    },
+    {
+      "label": "7. Teclado Num\u00e9rico",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_7_teclado_num\u00e9rico",
+      "community": 88,
+      "norm_label": "7. teclado numerico"
+    },
+    {
+      "label": "8. Cupom/Recibo",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L58",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_8_cupom_recibo",
+      "community": 88,
+      "norm_label": "8. cupom/recibo"
+    },
+    {
+      "label": "9. Navega\u00e7\u00e3o Inferior",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_9_navega\u00e7\u00e3o_inferior",
+      "community": 88,
+      "norm_label": "9. navegacao inferior"
+    },
+    {
+      "label": "10. Modais",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L72",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_10_modais",
+      "community": 88,
+      "norm_label": "10. modais"
+    },
+    {
+      "label": "11. Anima\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L80",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_11_anima\u00e7\u00f5es",
+      "community": 88,
+      "norm_label": "11. animacoes"
+    },
+    {
+      "label": "12. Integra\u00e7\u00e3o e Limpeza",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L89",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_12_integra\u00e7\u00e3o_e_limpeza",
+      "community": 88,
+      "norm_label": "12. integracao e limpeza"
+    },
+    {
+      "label": "13. Testes",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L97",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_13_testes",
+      "community": 88,
+      "norm_label": "13. testes"
+    },
+    {
+      "label": "14. Documenta\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L105",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_14_documenta\u00e7\u00e3o",
+      "community": 88,
+      "norm_label": "14. documentacao"
+    },
+    {
+      "label": "15. Pr\u00e9-PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L111",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_15_pr\u00e9_pr",
+      "community": 88,
+      "norm_label": "15. pre-pr"
+    },
+    {
+      "label": "16. PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L117",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_16_pr",
+      "community": 88,
+      "norm_label": "16. pr"
+    },
+    {
+      "label": "Workflow follow-up",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L121",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_workflow_follow_up",
+      "community": 88,
+      "norm_label": "workflow follow-up"
+    },
+    {
       "label": "spec.md",
       "file_type": "document",
       "source_file": "openspec/specs/card-management/spec.md",
@@ -12812,6 +13462,216 @@
       "id": "openspec_specs_price_comparison_ranking_spec_scenario_pre\u00e7o_digitado_pelo_teclado_num\u00e9rico",
       "community": 29,
       "norm_label": "scenario: preco digitado pelo teclado numerico"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec",
+      "community": 87,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "redesenho-tela-comparar Specification",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_redesenho_tela_comparar_specification",
+      "community": 87,
+      "norm_label": "redesenho-tela-comparar specification"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_purpose",
+      "community": 87,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_requirements",
+      "community": 87,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Requirement: Layout da tela principal com header, carrossel de produtos, visor, teclado num\u00e9rico e cupom",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_requirement_layout_da_tela_principal_com_header_carrossel_de_produtos_visor_teclado_num\u00e9rico_e_cupom",
+      "community": 87,
+      "norm_label": "requirement: layout da tela principal com header, carrossel de produtos, visor, teclado numerico e cupom"
+    },
+    {
+      "label": "Scenario: Tela inicial exibe header e carrossel vazio",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_scenario_tela_inicial_exibe_header_e_carrossel_vazio",
+      "community": 87,
+      "norm_label": "scenario: tela inicial exibe header e carrossel vazio"
+    },
+    {
+      "label": "Requirement: Design dos cart\u00f5es de produto em carrossel",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_requirement_design_dos_cart\u00f5es_de_produto_em_carrossel",
+      "community": 87,
+      "norm_label": "requirement: design dos cartoes de produto em carrossel"
+    },
+    {
+      "label": "Scenario: Cart\u00e3o vencedor exibe coroa e destaque",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_scenario_cart\u00e3o_vencedor_exibe_coroa_e_destaque",
+      "community": 87,
+      "norm_label": "scenario: cartao vencedor exibe coroa e destaque"
+    },
+    {
+      "label": "Requirement: Teclado num\u00e9rico na tela",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_requirement_teclado_num\u00e9rico_na_tela",
+      "community": 87,
+      "norm_label": "requirement: teclado numerico na tela"
+    },
+    {
+      "label": "Scenario: Digitar pre\u00e7o via teclado",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_scenario_digitar_pre\u00e7o_via_teclado",
+      "community": 87,
+      "norm_label": "scenario: digitar preco via teclado"
+    },
+    {
+      "label": "Requirement: Visor contextual (PRE\u00c7O / QUANTIDADE / ROLOS)",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L49",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_requirement_visor_contextual_pre\u00e7o_quantidade_rolos",
+      "community": 87,
+      "norm_label": "requirement: visor contextual (preco / quantidade / rolos)"
+    },
+    {
+      "label": "Scenario: Alternar campo ativo no visor",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L53",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_scenario_alternar_campo_ativo_no_visor",
+      "community": 87,
+      "norm_label": "scenario: alternar campo ativo no visor"
+    },
+    {
+      "label": "Requirement: Cupom com resultado da compara\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L57",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_requirement_cupom_com_resultado_da_compara\u00e7\u00e3o",
+      "community": 87,
+      "norm_label": "requirement: cupom com resultado da comparacao"
+    },
+    {
+      "label": "Scenario: Cupom exibe vencedor e perdedor",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_scenario_cupom_exibe_vencedor_e_perdedor",
+      "community": 87,
+      "norm_label": "scenario: cupom exibe vencedor e perdedor"
+    },
+    {
+      "label": "Requirement: Temas de cores",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L69",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_requirement_temas_de_cores",
+      "community": 87,
+      "norm_label": "requirement: temas de cores"
+    },
+    {
+      "label": "Scenario: Alterar tema para Vivo",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L73",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_scenario_alterar_tema_para_vivo",
+      "community": 87,
+      "norm_label": "scenario: alterar tema para vivo"
+    },
+    {
+      "label": "Requirement: Manter comportamento existente de sess\u00e3o e c\u00e1lculo",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L77",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_requirement_manter_comportamento_existente_de_sess\u00e3o_e_c\u00e1lculo",
+      "community": 87,
+      "norm_label": "requirement: manter comportamento existente de sessao e calculo"
+    },
+    {
+      "label": "Requirement: Valida\u00e7\u00e3o E2E do redesenho no emulador Android",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L86",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_requirement_valida\u00e7\u00e3o_e2e_do_redesenho_no_emulador_android",
+      "community": 87,
+      "norm_label": "requirement: validacao e2e do redesenho no emulador android"
+    },
+    {
+      "label": "Scenario: E2E digita pre\u00e7o e quantidade pelo teclado e v\u00ea o vencedor no cupom",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L91",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_scenario_e2e_digita_pre\u00e7o_e_quantidade_pelo_teclado_e_v\u00ea_o_vencedor_no_cupom",
+      "community": 87,
+      "norm_label": "scenario: e2e digita preco e quantidade pelo teclado e ve o vencedor no cupom"
+    },
+    {
+      "label": "Scenario: E2E navega pelo carrossel e troca o produto ativo",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L95",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_scenario_e2e_navega_pelo_carrossel_e_troca_o_produto_ativo",
+      "community": 87,
+      "norm_label": "scenario: e2e navega pelo carrossel e troca o produto ativo"
+    },
+    {
+      "label": "Out of Scope",
+      "file_type": "document",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L99",
+      "_origin": "ast",
+      "id": "openspec_specs_redesenho_tela_comparar_spec_out_of_scope",
+      "community": 87,
+      "norm_label": "out of scope"
     },
     {
       "label": "spec.md",
@@ -32537,6 +33397,616 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_design_redesign_tela_comparar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L177",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_design_redesign_tela_comparar",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_anima\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L102",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_design_redesign_tela_comparar",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_componentes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_design_redesign_tela_comparar",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_estrutura_do_layout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_design_redesign_tela_comparar",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_refer\u00eancia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L187",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_design_redesign_tela_comparar",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_responsividade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_design_redesign_tela_comparar",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_temas_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_design_redesign_tela_comparar",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_tipografia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L138",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_componentes",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_cupom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_componentes",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_mascote_svg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L151",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_componentes",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_modais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L145",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_componentes",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_navega\u00e7\u00e3o_inferior",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L110",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_componentes",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_product_cards",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L131",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_componentes",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_teclado_num\u00e9rico",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L172",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_componentes",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_toast",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L126",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_componentes",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_unidade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_componentes",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_visor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L153",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_modais",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_celebra\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L168",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_modais",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_confirma\u00e7\u00e3o_limpar_calcular_sem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L164",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_modais",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_c\u00e1lculo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/design.md",
+      "source_location": "L160",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_design_modais",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_design_seletor_de_tema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_proposal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_proposal",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_proposal",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_impact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_proposal",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_proposal",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_capabilities",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_modified_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_capabilities",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_proposal_new_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_spec_redesign_tela_comparar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_spec_redesign_tela_comparar",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_constraints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_spec_redesign_tela_comparar",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_10_toast",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_11_anima\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_1_temas_din\u00e2micos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_2_tipografia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_3_mascote_svg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_4_product_cards_redesign",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_5_visor_escuro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_6_teclado_num\u00e9rico",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_7_cupom_recibo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_8_navega\u00e7\u00e3o_inferior",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_requirements",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_specs_redesign_comparar_spec_req_9_modais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_10_modais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_11_anima\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_12_integra\u00e7\u00e3o_e_limpeza",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_13_testes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_14_documenta\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_15_pr\u00e9_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L117",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_16_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_1_fontes_e_recursos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_2_sistema_de_temas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_3_mascote_svg_e_header",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_4_product_cards_redesign",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_5_visor_escuro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_6_se\u00e7\u00e3o_de_unidade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_7_teclado_num\u00e9rico",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_8_cupom_recibo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_9_navega\u00e7\u00e3o_inferior",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md",
+      "source_location": "L121",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_tasks",
+      "target": "openspec_changes_c20261212120000_redesign_tela_comparar_tasks_workflow_follow_up",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/specs/card-management/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -33047,6 +34517,206 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_redesenho_tela_comparar_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_redesenho_tela_comparar_specification",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_out_of_scope",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_redesenho_tela_comparar_specification",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_redesenho_tela_comparar_specification",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirements",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_requirement_cupom_com_resultado_da_compara\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirements",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_requirement_design_dos_cart\u00f5es_de_produto_em_carrossel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirements",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_requirement_layout_da_tela_principal_com_header_carrossel_de_produtos_visor_teclado_num\u00e9rico_e_cupom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirements",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_requirement_manter_comportamento_existente_de_sess\u00e3o_e_c\u00e1lculo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirements",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_requirement_teclado_num\u00e9rico_na_tela",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirements",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_requirement_temas_de_cores",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirements",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_requirement_valida\u00e7\u00e3o_e2e_do_redesenho_no_emulador_android",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirements",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_requirement_visor_contextual_pre\u00e7o_quantidade_rolos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirement_layout_da_tela_principal_com_header_carrossel_de_produtos_visor_teclado_num\u00e9rico_e_cupom",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_scenario_tela_inicial_exibe_header_e_carrossel_vazio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirement_design_dos_cart\u00f5es_de_produto_em_carrossel",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_scenario_cart\u00e3o_vencedor_exibe_coroa_e_destaque",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirement_teclado_num\u00e9rico_na_tela",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_scenario_digitar_pre\u00e7o_via_teclado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirement_visor_contextual_pre\u00e7o_quantidade_rolos",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_scenario_alternar_campo_ativo_no_visor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirement_cupom_com_resultado_da_compara\u00e7\u00e3o",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_scenario_cupom_exibe_vencedor_e_perdedor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirement_temas_de_cores",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_scenario_alterar_tema_para_vivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirement_valida\u00e7\u00e3o_e2e_do_redesenho_no_emulador_android",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_scenario_e2e_digita_pre\u00e7o_e_quantidade_pelo_teclado_e_v\u00ea_o_vencedor_no_cupom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/redesenho-tela-comparar/spec.md",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "openspec_specs_redesenho_tela_comparar_spec_requirement_valida\u00e7\u00e3o_e2e_do_redesenho_no_emulador_android",
+      "target": "openspec_specs_redesenho_tela_comparar_spec_scenario_e2e_navega_pelo_carrossel_e_troca_o_produto_ativo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -33126,5 +34796,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "f6cc552584a890508220505c0ced5ecde7628a41"
+  "built_at_commit": "654b7d12b66384083ca36d1eb442d50c0631a0ac"
 }

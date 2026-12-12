@@ -32,6 +32,8 @@ public sealed class ComparatorSession : IComparatorSession
 
     public PaperMode PaperMode { get; private set; } = PaperMode.Camada;
 
+    public AppThemeMode ThemeMode { get; private set; } = AppThemeMode.Light;
+
     public IReadOnlyList<ProductInput> Cards => _cards.AsReadOnly();
 
     public ComparisonResult Result { get; private set; } = new(false, 0, []);
@@ -48,27 +50,66 @@ public sealed class ComparatorSession : IComparatorSession
         _snapshot = null;
         UndoVisible = false;
         _cards.Clear();
-        CurrentType = _stateRepository.LoadComparisonType();
-        var defaultUnit = ComparisonTypeCatalog.Get(CurrentType).DefaultUnit;
+
+        var loadedType = _stateRepository.LoadComparisonType();
+        CurrentType = Enum.IsDefined(loadedType) ? loadedType : ComparisonType.Peso;
+
+        var loadedPaperMode = _stateRepository.LoadPaperMode();
+        PaperMode = loadedPaperMode == PaperMode.Metro ? PaperMode.Metro : PaperMode.Camada;
+
+        var loadedThemeMode = _stateRepository.LoadThemeMode();
+        ThemeMode = Enum.IsDefined(loadedThemeMode) ? loadedThemeMode : AppThemeMode.Light;
+
+        var metadata = ComparisonTypeCatalog.Get(CurrentType);
+        var defaultUnit = metadata.DefaultUnit;
         var loaded = _stateRepository.LoadCards();
 
-        if (loaded.Count >= ComparisonConstants.MinCards)
-        {
-            foreach (var card in loaded.Take(ComparisonConstants.MaxCards))
-            {
-                _cards.Add(card);
-            }
+        var keptCards = loaded.Take(ComparisonConstants.MaxCards).ToList();
+        var needsSave = loaded.Count != keptCards.Count || loaded.Count < ComparisonConstants.MinCards;
 
-            _nextId = _cards.Max(c => c.Id) + 1;
+        var maxId = 0;
+        foreach (var card in keptCards)
+        {
+            if (card.Id > maxId)
+            {
+                maxId = card.Id;
+            }
         }
-        else
+
+        var usedIds = new HashSet<int>();
+        foreach (var card in keptCards)
         {
-            _nextId = 1;
-            for (var i = 0; i < ComparisonConstants.MinCards; i++)
+            var sanitizedId = card.Id > 0 && usedIds.Add(card.Id) ? card.Id : ++maxId;
+            usedIds.Add(sanitizedId);
+
+            var sanitizedCard = card with
             {
-                _cards.Add(CreateEmptyCard(_nextId++, defaultUnit));
+                Id = sanitizedId,
+                PriceCents = Math.Max(0, card.PriceCents),
+                Layers = card.Layers == 2 ? 2 : 1,
+                Unit = IsValidUnit(metadata, card.Unit) ? card.Unit : defaultUnit,
+                Qty = card.Qty ?? string.Empty,
+                Rolls = card.Rolls ?? string.Empty,
+                Meters = card.Meters ?? string.Empty
+            };
+
+            if (sanitizedCard != card)
+            {
+                needsSave = true;
             }
 
+            _cards.Add(sanitizedCard);
+        }
+
+        _nextId = maxId + 1;
+        while (_cards.Count < ComparisonConstants.MinCards)
+        {
+            _cards.Add(CreateEmptyCard(_nextId++, defaultUnit));
+            needsSave = true;
+        }
+
+        if (needsSave)
+        {
             _stateRepository.SaveCards([.. _cards]);
         }
 
@@ -142,7 +183,27 @@ public sealed class ComparatorSession : IComparatorSession
         }
 
         PaperMode = normalized;
+        _stateRepository.SavePaperMode(PaperMode);
         RecalculateAndNotify();
+    }
+
+    public void ToggleTheme()
+    {
+        var next = ThemeMode == AppThemeMode.Dark ? AppThemeMode.Light : AppThemeMode.Dark;
+        SetThemeMode(next);
+    }
+
+    public void SetThemeMode(AppThemeMode mode)
+    {
+        var normalized = Enum.IsDefined(mode) ? mode : AppThemeMode.Light;
+        if (normalized == ThemeMode)
+        {
+            return;
+        }
+
+        ThemeMode = normalized;
+        _stateRepository.SaveThemeMode(ThemeMode);
+        StateChanged?.Invoke(this, EventArgs.Empty);
     }
 
     public void UpdateCard(
@@ -195,6 +256,7 @@ public sealed class ComparatorSession : IComparatorSession
         }
 
         UndoVisible = true;
+        _stateRepository.SavePaperMode(PaperMode);
         _stateRepository.SaveCards([.. _cards]);
         RecalculateAndNotify();
         _undoTimer?.Schedule(UndoWindow, DismissUndo);
@@ -215,6 +277,7 @@ public sealed class ComparatorSession : IComparatorSession
         _nextId = snapshot.NextId;
 
         _stateRepository.SaveComparisonType(CurrentType);
+        _stateRepository.SavePaperMode(PaperMode);
         _stateRepository.SaveCards([.. _cards]);
         Result = ComparisonEngine.Compare(CurrentType, _cards, new RuleOptions(PaperMode));
         DismissUndo();
@@ -236,6 +299,29 @@ public sealed class ComparatorSession : IComparatorSession
     {
         Result = ComparisonEngine.Compare(CurrentType, _cards, new RuleOptions(PaperMode));
         StateChanged?.Invoke(this, EventArgs.Empty);
+    }
+
+    private static bool IsValidUnit(ComparisonTypeMetadata metadata, string? unit)
+    {
+        if (string.IsNullOrWhiteSpace(unit))
+        {
+            return false;
+        }
+
+        if (metadata.Units.Count == 0)
+        {
+            return string.Equals(unit, metadata.DefaultUnit, StringComparison.Ordinal);
+        }
+
+        for (var i = 0; i < metadata.Units.Count; i++)
+        {
+            if (string.Equals(metadata.Units[i].Value, unit, StringComparison.Ordinal))
+            {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     private static ProductInput CreateEmptyCard(int id, string defaultUnit)

@@ -12,11 +12,20 @@ namespace MaoDeVaca.Infrastructure;
 /// </summary>
 public static class DependencyInjection
 {
-    public static IServiceCollection AddInfrastructure(this IServiceCollection services)
+    public static IServiceCollection AddInfrastructure(
+        this IServiceCollection services,
+        string? sqliteDatabasePath = null)
     {
         ArgumentNullException.ThrowIfNull(services);
 
-        services.TryAddSingleton<IStateRepository>(_ => new InMemoryStateRepository());
+        if (!string.IsNullOrWhiteSpace(sqliteDatabasePath))
+        {
+            services.TryAddSingleton<IStateRepository>(_ => new SqliteStateRepository(sqliteDatabasePath));
+        }
+        else
+        {
+            services.TryAddSingleton<IStateRepository>(_ => new InMemoryStateRepository());
+        }
         services.TryAddSingleton<IUndoTimer, SystemUndoTimer>();
         services.TryAddSingleton<IComparatorSession>(
             sp => new ComparatorSession(

@@ -19,7 +19,7 @@ Cada `git commit`, `git push`, PR, merge, tag e release exige `sim` explícito.
 - [x] 2.2 Atualizar `CHANGELOG.md` e `README.md`; verificar que os textos citam apenas verificações executadas
 - [x] 2.3 Executar em Docker os testes unitários, o build E2E e o build do APK Release `android-arm64`; verificar 0 falhas, 0 erros e nenhum `NU1903`
 - [ ] 2.4 Instalar o APK em um celular Android e conferir persistência após reiniciar o app; se não houver celular, registrar a ausência no `CHANGELOG.md`
-- [ ] 2.5 `git commit` e `git push` do grupo, com autorização
+- [x] 2.5 `git commit` e `git push` do grupo, com autorização
 
 ## 3. Pré-PR e PR
 

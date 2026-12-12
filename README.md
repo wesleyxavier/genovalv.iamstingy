@@ -26,5 +26,6 @@ Resumo PRD MVP v1.2 + Fase 1:
 ## Arquitetura e Release
 - **Camadas:** `MaoDeVaca.Domain` → `MaoDeVaca.Application` → `MaoDeVaca.Infrastructure` / `MaoDeVaca.Presentation` → `MaoDeVaca.App`.
 - **Casos de uso entregues (OpenSpec):** UC01 (`card-management`), UC02 (`comparison-type-selection`), UC03 (`price-comparison-ranking`), UC04 (`toilet-paper-comparison`), UC05 (`clear-and-undo`), UC06 (`offline-persistence-and-theme`).
+- **Segurança:** `MaoDeVaca.Infrastructure` fixa as bibliotecas nativas do SQLite em `2.1.14` (`CVE-2025-6965`).
 - **Histórico:** veja [CHANGELOG.md](CHANGELOG.md).
 - **Nota E2E:** a suíte `MaoDeVaca.E2ETests` (`Appium.WebDriver`) exige emulador Android com `/dev/kvm` ou dispositivo físico Android conectado via ADB.

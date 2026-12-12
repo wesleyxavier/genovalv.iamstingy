@@ -19,7 +19,7 @@
       "source_file": "src",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc01_gerenciar_cartoes_src",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "community": 7,
       "norm_label": "src"
     },
@@ -79,7 +79,7 @@
       "source_file": "tests",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc01_gerenciar_cartoes_tests",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "community": 7,
       "norm_label": "tests"
     },
@@ -264,7 +264,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.App",
         "scope_chain": [
-          "s45"
+          "s47"
         ]
       },
       "_origin": "ast",
@@ -390,7 +390,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.App",
         "scope_chain": [
-          "s148"
+          "s153"
         ]
       },
       "_origin": "ast",
@@ -406,7 +406,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.App",
         "scope_chain": [
-          "s148"
+          "s153"
         ]
       },
       "_origin": "ast",
@@ -660,7 +660,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository",
-      "community": 23,
+      "community": 5,
       "norm_label": "istaterepository.cs"
     },
     {
@@ -686,7 +686,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Abstractions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -702,12 +702,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Abstractions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_maodevaca_application_abstractions_istaterepository_loadcards",
-      "community": 21,
+      "community": 23,
       "norm_label": ".loadcards()"
     },
     {
@@ -717,7 +717,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_cs_ireadonlylist",
-      "community": 21,
+      "community": 23,
       "norm_label": "ireadonlylist"
     },
     {
@@ -728,12 +728,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Abstractions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_maodevaca_application_abstractions_istaterepository_savecards",
-      "community": 21,
+      "community": 23,
       "norm_label": ".savecards()"
     },
     {
@@ -744,7 +744,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Abstractions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -760,7 +760,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Abstractions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -776,7 +776,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Abstractions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -792,7 +792,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Abstractions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -827,7 +827,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession",
-      "community": 5,
+      "community": 24,
       "norm_label": "comparatorsession.cs"
     },
     {
@@ -853,12 +853,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s132"
+          "s137"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession_maodevaca_application_sessions_comparatorsession",
-      "community": 21,
+      "community": 23,
       "norm_label": "comparatorsession"
     },
     {
@@ -868,7 +868,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession_cs_list",
-      "community": 21,
+      "community": 23,
       "norm_label": "list"
     },
     {
@@ -878,7 +878,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession_cs_int",
-      "community": 21,
+      "community": 23,
       "norm_label": "int"
     },
     {
@@ -888,7 +888,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession_cs_ireadonlylist",
-      "community": 21,
+      "community": 23,
       "norm_label": "ireadonlylist"
     },
     {
@@ -899,12 +899,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s132"
+          "s137"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession_maodevaca_application_sessions_comparatorsession_initialize",
-      "community": 21,
+      "community": 23,
       "norm_label": ".initialize()"
     },
     {
@@ -915,7 +915,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s132"
+          "s137"
         ]
       },
       "_origin": "ast",
@@ -931,7 +931,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s132"
+          "s137"
         ]
       },
       "_origin": "ast",
@@ -947,7 +947,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s132"
+          "s137"
         ]
       },
       "_origin": "ast",
@@ -973,7 +973,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s34"
+          "s36"
         ]
       },
       "_origin": "ast",
@@ -999,7 +999,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s34"
+          "s36"
         ]
       },
       "_origin": "ast",
@@ -1015,7 +1015,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s34"
+          "s36"
         ]
       },
       "_origin": "ast",
@@ -1031,7 +1031,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s34"
+          "s36"
         ]
       },
       "_origin": "ast",
@@ -1047,7 +1047,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s34"
+          "s36"
         ]
       },
       "_origin": "ast",
@@ -1062,7 +1062,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants",
-      "community": 5,
+      "community": 24,
       "norm_label": "comparisonconstants.cs"
     },
     {
@@ -1077,7 +1077,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:f3bb7428d155c2fa",
-      "community": 5,
+      "community": 24,
       "norm_label": "maodevaca.domain"
     },
     {
@@ -1093,7 +1093,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_maodevaca_domain_comparisonconstants",
-      "community": 5,
+      "community": 24,
       "norm_label": "comparisonconstants"
     },
     {
@@ -1103,7 +1103,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_cs_int",
-      "community": 5,
+      "community": 24,
       "norm_label": "int"
     },
     {
@@ -1113,7 +1113,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "decimal",
-      "community": 5,
+      "community": 24,
       "norm_label": "decimal"
     },
     {
@@ -1154,7 +1154,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_entities_productinput_maodevaca_domain_entities_productinput",
-      "community": 21,
+      "community": 23,
       "norm_label": "productinput"
     },
     {
@@ -1179,7 +1179,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:8ad34920f721a0ac",
-      "community": 23,
+      "community": 5,
       "norm_label": "maodevaca.domain.enums"
     },
     {
@@ -1205,7 +1205,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus",
-      "community": 23,
+      "community": 5,
       "norm_label": "cardstatus.cs"
     },
     {
@@ -1221,7 +1221,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus_maodevaca_domain_enums_cardstatus",
-      "community": 23,
+      "community": 5,
       "norm_label": "cardstatus"
     },
     {
@@ -1231,7 +1231,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_comparisontype",
-      "community": 23,
+      "community": 5,
       "norm_label": "comparisontype.cs"
     },
     {
@@ -1257,7 +1257,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_papermode",
-      "community": 23,
+      "community": 5,
       "norm_label": "papermode.cs"
     },
     {
@@ -1273,7 +1273,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_papermode_maodevaca_domain_enums_papermode",
-      "community": 23,
+      "community": 5,
       "norm_label": "papermode"
     },
     {
@@ -1355,7 +1355,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:6fc77031943ea6ee",
-      "community": 5,
+      "community": 24,
       "norm_label": "maodevaca.domain.helpers"
     },
     {
@@ -1459,7 +1459,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure",
         "scope_chain": [
-          "s232"
+          "s238"
         ]
       },
       "_origin": "ast",
@@ -1475,7 +1475,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure",
         "scope_chain": [
-          "s232"
+          "s238"
         ]
       },
       "_origin": "ast",
@@ -1546,7 +1546,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s106"
+          "s110"
         ]
       },
       "_origin": "ast",
@@ -1572,12 +1572,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s106"
+          "s110"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadcards",
-      "community": 21,
+      "community": 23,
       "norm_label": ".loadcards()"
     },
     {
@@ -1587,7 +1587,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_cs_ireadonlylist",
-      "community": 21,
+      "community": 23,
       "norm_label": "ireadonlylist"
     },
     {
@@ -1598,12 +1598,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s106"
+          "s110"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savecards",
-      "community": 21,
+      "community": 23,
       "norm_label": ".savecards()"
     },
     {
@@ -1614,7 +1614,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s106"
+          "s110"
         ]
       },
       "_origin": "ast",
@@ -1630,7 +1630,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s106"
+          "s110"
         ]
       },
       "_origin": "ast",
@@ -1646,7 +1646,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s106"
+          "s110"
         ]
       },
       "_origin": "ast",
@@ -1662,7 +1662,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s106"
+          "s110"
         ]
       },
       "_origin": "ast",
@@ -1733,7 +1733,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s156"
+          "s161"
         ]
       },
       "_origin": "ast",
@@ -1779,7 +1779,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s156"
+          "s161"
         ]
       },
       "_origin": "ast",
@@ -1805,7 +1805,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s156"
+          "s161"
         ]
       },
       "_origin": "ast",
@@ -1831,7 +1831,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s156"
+          "s161"
         ]
       },
       "_origin": "ast",
@@ -1857,7 +1857,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s115"
+          "s119"
         ]
       },
       "_origin": "ast",
@@ -1903,7 +1903,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s115"
+          "s119"
         ]
       },
       "_origin": "ast",
@@ -1954,7 +1954,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s126"
+          "s131"
         ]
       },
       "_origin": "ast",
@@ -2010,7 +2010,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s126"
+          "s131"
         ]
       },
       "_origin": "ast",
@@ -2026,7 +2026,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s126"
+          "s131"
         ]
       },
       "_origin": "ast",
@@ -2052,7 +2052,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s126"
+          "s131"
         ]
       },
       "_origin": "ast",
@@ -2068,7 +2068,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s126"
+          "s131"
         ]
       },
       "_origin": "ast",
@@ -2084,7 +2084,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s126"
+          "s131"
         ]
       },
       "_origin": "ast",
@@ -2100,7 +2100,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s126"
+          "s131"
         ]
       },
       "_origin": "ast",
@@ -2126,7 +2126,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -2152,7 +2152,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -2178,7 +2178,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -2194,7 +2194,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -2295,7 +2295,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Application",
         "scope_chain": [
-          "s149"
+          "s155"
         ]
       },
       "_origin": "ast",
@@ -2311,7 +2311,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Application",
         "scope_chain": [
-          "s149"
+          "s155"
         ]
       },
       "_origin": "ast",
@@ -2337,7 +2337,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Application",
         "scope_chain": [
-          "s149"
+          "s155"
         ]
       },
       "_origin": "ast",
@@ -2363,7 +2363,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Application",
         "scope_chain": [
-          "s149"
+          "s155"
         ]
       },
       "_origin": "ast",
@@ -2379,7 +2379,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Application",
         "scope_chain": [
-          "s149"
+          "s155"
         ]
       },
       "_origin": "ast",
@@ -2395,7 +2395,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Application",
         "scope_chain": [
-          "s149"
+          "s155"
         ]
       },
       "_origin": "ast",
@@ -2411,7 +2411,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Application",
         "scope_chain": [
-          "s149"
+          "s155"
         ]
       },
       "_origin": "ast",
@@ -2427,7 +2427,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Application",
         "scope_chain": [
-          "s149"
+          "s155"
         ]
       },
       "_origin": "ast",
@@ -2443,7 +2443,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Application",
         "scope_chain": [
-          "s149"
+          "s155"
         ]
       },
       "_origin": "ast",
@@ -2459,7 +2459,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Application",
         "scope_chain": [
-          "s149"
+          "s155"
         ]
       },
       "_origin": "ast",
@@ -2475,7 +2475,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Application",
         "scope_chain": [
-          "s149"
+          "s155"
         ]
       },
       "_origin": "ast",
@@ -2490,7 +2490,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonconstantstests",
-      "community": 5,
+      "community": 24,
       "norm_label": "comparisonconstantstests.cs"
     },
     {
@@ -2516,12 +2516,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s25"
+          "s27"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonconstantstests_maodevaca_unittests_domain_comparisonconstantstests",
-      "community": 5,
+      "community": 24,
       "norm_label": "comparisonconstantstests"
     },
     {
@@ -2532,12 +2532,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s25"
+          "s27"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonconstantstests_maodevaca_unittests_domain_comparisonconstantstests_constants_shouldhaveexpectedvalues",
-      "community": 5,
+      "community": 24,
       "norm_label": ".constants_shouldhaveexpectedvalues()"
     },
     {
@@ -2547,7 +2547,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonconstantstests_cs_fact",
-      "community": 5,
+      "community": 24,
       "norm_label": "fact"
     },
     {
@@ -2568,7 +2568,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s33"
+          "s35"
         ]
       },
       "_origin": "ast",
@@ -2584,7 +2584,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s33"
+          "s35"
         ]
       },
       "_origin": "ast",
@@ -2620,7 +2620,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s33"
+          "s35"
         ]
       },
       "_origin": "ast",
@@ -2646,7 +2646,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -2662,7 +2662,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -2688,7 +2688,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -2704,7 +2704,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -2730,7 +2730,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s36"
+          "s38"
         ]
       },
       "_origin": "ast",
@@ -2746,7 +2746,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s36"
+          "s38"
         ]
       },
       "_origin": "ast",
@@ -2782,7 +2782,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s36"
+          "s38"
         ]
       },
       "_origin": "ast",
@@ -2798,7 +2798,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s36"
+          "s38"
         ]
       },
       "_origin": "ast",
@@ -2849,7 +2849,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s161"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -2865,7 +2865,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s161"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -2996,12 +2996,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s192"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_comparatorviewmodeltests",
-      "community": 6,
+      "community": 30,
       "norm_label": "comparatorviewmodeltests"
     },
     {
@@ -3012,12 +3012,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s192"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_comparatorviewmodeltests_createrealviewmodel",
-      "community": 6,
+      "community": 30,
       "norm_label": ".createrealviewmodel()"
     },
     {
@@ -3028,12 +3028,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s192"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_comparatorviewmodeltests_constructor_nullsession_shouldthrowargumentnullexception",
-      "community": 6,
+      "community": 30,
       "norm_label": ".constructor_nullsession_shouldthrowargumentnullexception()"
     },
     {
@@ -3043,7 +3043,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_fact",
-      "community": 6,
+      "community": 30,
       "norm_label": "fact"
     },
     {
@@ -3054,12 +3054,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s192"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_comparatorviewmodeltests_constructor_shouldstartwithtwocardsandbrandtitle",
-      "community": 6,
+      "community": 30,
       "norm_label": ".constructor_shouldstartwithtwocardsandbrandtitle()"
     },
     {
@@ -3070,12 +3070,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s192"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_comparatorviewmodeltests_addcardcommand_shouldaddprodutocwithremovevisible",
-      "community": 6,
+      "community": 30,
       "norm_label": ".addcardcommand_shouldaddprodutocwithremovevisible()"
     },
     {
@@ -3086,12 +3086,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s192"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_comparatorviewmodeltests_addcardcommand_uptomaxcards_shouldlabeluptoprodutotanddisablecanadd",
-      "community": 6,
+      "community": 30,
       "norm_label": ".addcardcommand_uptomaxcards_shouldlabeluptoprodutotanddisablecanadd()"
     },
     {
@@ -3102,12 +3102,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s192"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_comparatorviewmodeltests_removecard_fromthirdcard_shouldreturntotwocardsandreenableaddifneeded",
-      "community": 6,
+      "community": 30,
       "norm_label": ".removecard_fromthirdcard_shouldreturntotwocardsandreenableaddifneeded()"
     },
     {
@@ -3118,12 +3118,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s192"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_comparatorviewmodeltests_removecard_intermediatecard_shouldreindexlabelsandautomationids",
-      "community": 6,
+      "community": 30,
       "norm_label": ".removecard_intermediatecard_shouldreindexlabelsandautomationids()"
     },
     {
@@ -3134,12 +3134,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s192"
+          "s199"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_comparatorviewmodeltests_statechanged_frommocksession_shouldsyncviewmodelanddelegatecommands",
-      "community": 6,
+      "community": 30,
       "norm_label": ".statechanged_frommocksession_shouldsyncviewmodelanddelegatecommands()"
     },
     {
@@ -3160,12 +3160,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s42"
+          "s44"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_productcardviewmodeltests_maodevaca_unittests_presentation_productcardviewmodeltests",
-      "community": 32,
+      "community": 5,
       "norm_label": "productcardviewmodeltests"
     },
     {
@@ -3176,12 +3176,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s42"
+          "s44"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_productcardviewmodeltests_maodevaca_unittests_presentation_productcardviewmodeltests_constructor_shouldsetinitialpropertiesandautomationids",
-      "community": 32,
+      "community": 5,
       "norm_label": ".constructor_shouldsetinitialpropertiesandautomationids()"
     },
     {
@@ -3191,7 +3191,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_productcardviewmodeltests_cs_fact",
-      "community": 32,
+      "community": 5,
       "norm_label": "fact"
     },
     {
@@ -3202,12 +3202,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s42"
+          "s44"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_productcardviewmodeltests_maodevaca_unittests_presentation_productcardviewmodeltests_removecommand_whencanremoveisfalse_cannotexecute",
-      "community": 32,
+      "community": 5,
       "norm_label": ".removecommand_whencanremoveisfalse_cannotexecute()"
     },
     {
@@ -3218,12 +3218,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s42"
+          "s44"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_productcardviewmodeltests_maodevaca_unittests_presentation_productcardviewmodeltests_removecommand_whenexecuted_shouldinvokecallbackwithid",
-      "community": 32,
+      "community": 5,
       "norm_label": ".removecommand_whenexecuted_shouldinvokecallbackwithid()"
     },
     {
@@ -3234,12 +3234,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Presentation",
         "scope_chain": [
-          "s42"
+          "s44"
         ]
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_productcardviewmodeltests_maodevaca_unittests_presentation_productcardviewmodeltests_updatingindexandcanremove_shouldraisepropertychangedforderivedproperties",
-      "community": 32,
+      "community": 5,
       "norm_label": ".updatingindexandcanremove_shouldraisepropertychangedforderivedproperties()"
     },
     {
@@ -3955,312 +3955,432 @@
     {
       "label": "design.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design",
-      "community": 31,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design",
+      "community": 34,
       "norm_label": "design.md"
     },
     {
       "label": "Design",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_design",
-      "community": 31,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_design",
+      "community": 34,
       "norm_label": "design"
     },
     {
       "label": "Context",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_context",
-      "community": 31,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_context",
+      "community": 34,
       "norm_label": "context"
     },
     {
       "label": "Goals / Non-Goals",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_goals_non_goals",
-      "community": 31,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_goals_non_goals",
+      "community": 34,
       "norm_label": "goals / non-goals"
     },
     {
       "label": "Decisions",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_decisions",
-      "community": 31,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_decisions",
+      "community": 34,
       "norm_label": "decisions"
     },
     {
       "label": "Risks / Trade-offs",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md",
       "source_location": "L34",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_risks_trade_offs",
-      "community": 31,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_risks_trade_offs",
+      "community": 34,
       "norm_label": "risks / trade-offs"
     },
     {
       "label": "proposal.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal",
-      "community": 28,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal",
+      "community": 31,
       "norm_label": "proposal.md"
     },
     {
       "label": "Proposal",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
-      "community": 28,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
+      "community": 31,
       "norm_label": "proposal"
     },
     {
       "label": "Why",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_why",
-      "community": 28,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_why",
+      "community": 31,
       "norm_label": "why"
     },
     {
       "label": "What Changes",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_what_changes",
-      "community": 28,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_what_changes",
+      "community": 31,
       "norm_label": "what changes"
     },
     {
       "label": "Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_capabilities",
-      "community": 28,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_capabilities",
+      "community": 31,
       "norm_label": "capabilities"
     },
     {
       "label": "New Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_new_capabilities",
-      "community": 28,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_new_capabilities",
+      "community": 31,
       "norm_label": "new capabilities"
     },
     {
       "label": "Modified Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L26",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_modified_capabilities",
-      "community": 28,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_modified_capabilities",
+      "community": 31,
       "norm_label": "modified capabilities"
     },
     {
       "label": "Impact",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L29",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_impact",
-      "community": 28,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_impact",
+      "community": 31,
       "norm_label": "impact"
     },
     {
       "label": "spec.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec",
-      "community": 27,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec",
+      "community": 28,
       "norm_label": "spec.md"
     },
     {
       "label": "ADDED Requirements",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_added_requirements",
-      "community": 27,
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_added_requirements",
+      "community": 28,
       "norm_label": "added requirements"
     },
     {
       "label": "Requirement: Inicializa\u00e7\u00e3o com quantidade m\u00ednima de cart\u00f5es",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_inicializa\u00e7\u00e3o_com_quantidade_m\u00ednima_de_cart\u00f5es",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_inicializa\u00e7\u00e3o_com_quantidade_m\u00ednima_de_cart\u00f5es",
+      "community": 28,
+      "norm_label": "requirement: inicializacao com quantidade minima de cartoes"
+    },
+    {
+      "label": "Scenario: Abertura inicial da tela de compara\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_abertura_inicial_da_tela_de_compara\u00e7\u00e3o",
+      "community": 28,
+      "norm_label": "scenario: abertura inicial da tela de comparacao"
+    },
+    {
+      "label": "Requirement: Adi\u00e7\u00e3o de cart\u00f5es at\u00e9 o limite m\u00e1ximo",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
+      "community": 28,
+      "norm_label": "requirement: adicao de cartoes ate o limite maximo"
+    },
+    {
+      "label": "Scenario: Adicionar terceiro cart\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_adicionar_terceiro_cart\u00e3o",
+      "community": 28,
+      "norm_label": "scenario: adicionar terceiro cartao"
+    },
+    {
+      "label": "Scenario: Atingir o limite m\u00e1ximo de 20 cart\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_atingir_o_limite_m\u00e1ximo_de_20_cart\u00f5es",
+      "community": 28,
+      "norm_label": "scenario: atingir o limite maximo de 20 cartoes"
+    },
+    {
+      "label": "Requirement: Remo\u00e7\u00e3o segura mantendo m\u00ednimo de 2 cart\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
+      "community": 28,
+      "norm_label": "requirement: remocao segura mantendo minimo de 2 cartoes"
+    },
+    {
+      "label": "Scenario: Remover cart\u00e3o na 3\u00aa posi\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_remover_cart\u00e3o_na_3a_posi\u00e7\u00e3o",
+      "community": 28,
+      "norm_label": "scenario: remover cartao na 3a posicao"
+    },
+    {
+      "label": "Scenario: Impedir remo\u00e7\u00e3o abaixo do m\u00ednimo",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_impedir_remo\u00e7\u00e3o_abaixo_do_m\u00ednimo",
+      "community": 28,
+      "norm_label": "scenario: impedir remocao abaixo do minimo"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks",
+      "community": 32,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
+      "community": 32,
+      "norm_label": "tasks"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_0_branch",
+      "community": 32,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Scaffold Clean Architecture e TDD de Dom\u00ednio/Aplica\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_1_scaffold_clean_architecture_e_tdd_de_dom\u00ednio_aplica\u00e7\u00e3o",
+      "community": 32,
+      "norm_label": "1. scaffold clean architecture e tdd de dominio/aplicacao"
+    },
+    {
+      "label": "2. Interface MAUI MVVM (UC01) e Testes Unit\u00e1rios de ViewModel",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_2_interface_maui_mvvm_uc01_e_testes_unit\u00e1rios_de_viewmodel",
+      "community": 32,
+      "norm_label": "2. interface maui mvvm (uc01) e testes unitarios de viewmodel"
+    },
+    {
+      "label": "3. Build Android e Testes E2E com Appium (UC01)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_3_build_android_e_testes_e2e_com_appium_uc01",
+      "community": 32,
+      "norm_label": "3. build android e testes e2e com appium (uc01)"
+    },
+    {
+      "label": "4. Pr\u00e9-PR e Fechamento",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_4_pr\u00e9_pr_e_fechamento",
+      "community": 32,
+      "norm_label": "4. pre-pr e fechamento"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_card_management_spec",
+      "community": 27,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "card-management Specification",
+      "file_type": "document",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_card_management_spec_card_management_specification",
+      "community": 27,
+      "norm_label": "card-management specification"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_specs_card_management_spec_purpose",
+      "community": 27,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_specs_card_management_spec_requirements",
+      "community": 27,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Requirement: Inicializa\u00e7\u00e3o com quantidade m\u00ednima de cart\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_specs_card_management_spec_requirement_inicializa\u00e7\u00e3o_com_quantidade_m\u00ednima_de_cart\u00f5es",
       "community": 27,
       "norm_label": "requirement: inicializacao com quantidade minima de cartoes"
     },
     {
       "label": "Scenario: Abertura inicial da tela de compara\u00e7\u00e3o",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
-      "source_location": "L6",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L12",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_abertura_inicial_da_tela_de_compara\u00e7\u00e3o",
+      "id": "openspec_specs_card_management_spec_scenario_abertura_inicial_da_tela_de_compara\u00e7\u00e3o",
       "community": 27,
       "norm_label": "scenario: abertura inicial da tela de comparacao"
     },
     {
       "label": "Requirement: Adi\u00e7\u00e3o de cart\u00f5es at\u00e9 o limite m\u00e1ximo",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
-      "source_location": "L10",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L16",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
+      "id": "openspec_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
       "community": 27,
       "norm_label": "requirement: adicao de cartoes ate o limite maximo"
     },
     {
       "label": "Scenario: Adicionar terceiro cart\u00e3o",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
-      "source_location": "L13",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L19",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_adicionar_terceiro_cart\u00e3o",
+      "id": "openspec_specs_card_management_spec_scenario_adicionar_terceiro_cart\u00e3o",
       "community": 27,
       "norm_label": "scenario: adicionar terceiro cartao"
     },
     {
       "label": "Scenario: Atingir o limite m\u00e1ximo de 20 cart\u00f5es",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
-      "source_location": "L17",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L23",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_atingir_o_limite_m\u00e1ximo_de_20_cart\u00f5es",
+      "id": "openspec_specs_card_management_spec_scenario_atingir_o_limite_m\u00e1ximo_de_20_cart\u00f5es",
       "community": 27,
       "norm_label": "scenario: atingir o limite maximo de 20 cartoes"
     },
     {
       "label": "Requirement: Remo\u00e7\u00e3o segura mantendo m\u00ednimo de 2 cart\u00f5es",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
-      "source_location": "L21",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L27",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
+      "id": "openspec_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
       "community": 27,
       "norm_label": "requirement: remocao segura mantendo minimo de 2 cartoes"
     },
     {
       "label": "Scenario: Remover cart\u00e3o na 3\u00aa posi\u00e7\u00e3o",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
-      "source_location": "L24",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L30",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_remover_cart\u00e3o_na_3a_posi\u00e7\u00e3o",
+      "id": "openspec_specs_card_management_spec_scenario_remover_cart\u00e3o_na_3a_posi\u00e7\u00e3o",
       "community": 27,
       "norm_label": "scenario: remover cartao na 3a posicao"
     },
     {
       "label": "Scenario: Impedir remo\u00e7\u00e3o abaixo do m\u00ednimo",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
-      "source_location": "L28",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L34",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_impedir_remo\u00e7\u00e3o_abaixo_do_m\u00ednimo",
+      "id": "openspec_specs_card_management_spec_scenario_impedir_remo\u00e7\u00e3o_abaixo_do_m\u00ednimo",
       "community": 27,
       "norm_label": "scenario: impedir remocao abaixo do minimo"
-    },
-    {
-      "label": "tasks.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks",
-      "community": 30,
-      "norm_label": "tasks.md"
-    },
-    {
-      "label": "Tasks",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
-      "community": 30,
-      "norm_label": "tasks"
-    },
-    {
-      "label": "0. Branch",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_0_branch",
-      "community": 30,
-      "norm_label": "0. branch"
-    },
-    {
-      "label": "1. Scaffold Clean Architecture e TDD de Dom\u00ednio/Aplica\u00e7\u00e3o",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_1_scaffold_clean_architecture_e_tdd_de_dom\u00ednio_aplica\u00e7\u00e3o",
-      "community": 30,
-      "norm_label": "1. scaffold clean architecture e tdd de dominio/aplicacao"
-    },
-    {
-      "label": "2. Interface MAUI MVVM (UC01) e Testes Unit\u00e1rios de ViewModel",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
-      "source_location": "L13",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_2_interface_maui_mvvm_uc01_e_testes_unit\u00e1rios_de_viewmodel",
-      "community": 30,
-      "norm_label": "2. interface maui mvvm (uc01) e testes unitarios de viewmodel"
-    },
-    {
-      "label": "3. Build Android e Testes E2E com Appium (UC01)",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
-      "source_location": "L18",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_3_build_android_e_testes_e2e_com_appium_uc01",
-      "community": 30,
-      "norm_label": "3. build android e testes e2e com appium (uc01)"
-    },
-    {
-      "label": "4. Pr\u00e9-PR e Fechamento",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
-      "source_location": "L24",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_4_pr\u00e9_pr_e_fechamento",
-      "community": 30,
-      "norm_label": "4. pre-pr e fechamento"
     }
   ],
   "links": [
@@ -4270,7 +4390,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc01_gerenciar_cartoes_src",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "confidence_score": 1.0
     },
     {
@@ -4279,7 +4399,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc01_gerenciar_cartoes_tests",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "confidence_score": 1.0
     },
     {
@@ -9416,274 +9536,384 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_design",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_design",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_design",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_context",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_context",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md",
       "source_location": "L19",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_design",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_decisions",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_decisions",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_design",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_goals_non_goals",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_goals_non_goals",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/design.md",
       "source_location": "L34",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_design",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_design_risks_trade_offs",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_design_risks_trade_offs",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L21",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L29",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_impact",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_impact",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_what_changes",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_what_changes",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_why",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_why",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L26",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_capabilities",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_modified_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_modified_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/proposal.md",
       "source_location": "L23",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_capabilities",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_proposal_new_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_proposal_new_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_added_requirements",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_added_requirements",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_added_requirements",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_added_requirements",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_inicializa\u00e7\u00e3o_com_quantidade_m\u00ednima_de_cart\u00f5es",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_inicializa\u00e7\u00e3o_com_quantidade_m\u00ednima_de_cart\u00f5es",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L21",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_added_requirements",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_inicializa\u00e7\u00e3o_com_quantidade_m\u00ednima_de_cart\u00f5es",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_abertura_inicial_da_tela_de_compara\u00e7\u00e3o",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_inicializa\u00e7\u00e3o_com_quantidade_m\u00ednima_de_cart\u00f5es",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_abertura_inicial_da_tela_de_compara\u00e7\u00e3o",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L13",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_adicionar_terceiro_cart\u00e3o",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_adicionar_terceiro_cart\u00e3o",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_atingir_o_limite_m\u00e1ximo_de_20_cart\u00f5es",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_atingir_o_limite_m\u00e1ximo_de_20_cart\u00f5es",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L28",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_impedir_remo\u00e7\u00e3o_abaixo_do_m\u00ednimo",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_impedir_remo\u00e7\u00e3o_abaixo_do_m\u00ednimo",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/specs/card-management/spec.md",
       "source_location": "L24",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_remover_cart\u00e3o_na_3a_posi\u00e7\u00e3o",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_specs_card_management_spec_scenario_remover_cart\u00e3o_na_3a_posi\u00e7\u00e3o",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_0_branch",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_0_branch",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_1_scaffold_clean_architecture_e_tdd_de_dom\u00ednio_aplica\u00e7\u00e3o",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_1_scaffold_clean_architecture_e_tdd_de_dom\u00ednio_aplica\u00e7\u00e3o",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
       "source_location": "L13",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_2_interface_maui_mvvm_uc01_e_testes_unit\u00e1rios_de_viewmodel",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_2_interface_maui_mvvm_uc01_e_testes_unit\u00e1rios_de_viewmodel",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
       "source_location": "L18",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_3_build_android_e_testes_e2e_com_appium_uc01",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_3_build_android_e_testes_e2e_com_appium_uc01",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212030200-uc01-gerenciar-cartoes/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212030200-uc01-gerenciar-cartoes/tasks.md",
       "source_location": "L24",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
-      "target": "openspec_changes_c20261212030200_uc01_gerenciar_cartoes_tasks_4_pr\u00e9_pr_e_fechamento",
+      "source": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212030200_uc01_gerenciar_cartoes_tasks_4_pr\u00e9_pr_e_fechamento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_specs_card_management_spec",
+      "target": "openspec_specs_card_management_spec_card_management_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_specs_card_management_spec_card_management_specification",
+      "target": "openspec_specs_card_management_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_specs_card_management_spec_card_management_specification",
+      "target": "openspec_specs_card_management_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_specs_card_management_spec_requirements",
+      "target": "openspec_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_specs_card_management_spec_requirements",
+      "target": "openspec_specs_card_management_spec_requirement_inicializa\u00e7\u00e3o_com_quantidade_m\u00ednima_de_cart\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "openspec_specs_card_management_spec_requirements",
+      "target": "openspec_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_specs_card_management_spec_requirement_inicializa\u00e7\u00e3o_com_quantidade_m\u00ednima_de_cart\u00f5es",
+      "target": "openspec_specs_card_management_spec_scenario_abertura_inicial_da_tela_de_compara\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
+      "target": "openspec_specs_card_management_spec_scenario_adicionar_terceiro_cart\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_specs_card_management_spec_requirement_adi\u00e7\u00e3o_de_cart\u00f5es_at\u00e9_o_limite_m\u00e1ximo",
+      "target": "openspec_specs_card_management_spec_scenario_atingir_o_limite_m\u00e1ximo_de_20_cart\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "openspec_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
+      "target": "openspec_specs_card_management_spec_scenario_impedir_remo\u00e7\u00e3o_abaixo_do_m\u00ednimo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/card-management/spec.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "openspec_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
+      "target": "openspec_specs_card_management_spec_scenario_remover_cart\u00e3o_na_3a_posi\u00e7\u00e3o",
       "confidence_score": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "aecd5ac1da9e1e4276829d1fc23132ac163308d4"
+  "built_at_commit": "d4f4dfa48fd71758e2857287b1b8d05997c92c92"
 }

@@ -1,4 +1,4 @@
-# Graph Report - release-v1-0-0  (2026-12-12)
+# Graph Report - genovalv.iamstingy  (2026-12-12)
 
 ## Corpus Check
 - 128 files · ~64,290 words
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f2c408d7`
+- Built from commit: `35929087`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 

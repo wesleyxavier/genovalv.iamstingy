@@ -31,6 +31,13 @@ public sealed partial class ComparatorViewModel : ObservableObject
     [ObservableProperty]
     private bool _undoVisible;
 
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsDarkTheme))]
+    [NotifyPropertyChangedFor(nameof(ThemeButtonText))]
+    [NotifyPropertyChangedFor(nameof(ThemeAccessibilityLabel))]
+    [NotifyPropertyChangedFor(nameof(ThemeToggleAccessibilityLabel))]
+    private AppThemeMode _themeMode = AppThemeMode.Light;
+
     public ComparatorViewModel(IComparatorSession session)
     {
         ArgumentNullException.ThrowIfNull(session);
@@ -55,6 +62,14 @@ public sealed partial class ComparatorViewModel : ObservableObject
     public bool IsCamadaMode => PaperMode == PaperMode.Camada;
 
     public bool IsMetroMode => PaperMode == PaperMode.Metro;
+
+    public bool IsDarkTheme => ThemeMode == AppThemeMode.Dark;
+
+    public string ThemeButtonText => IsDarkTheme ? "Claro" : "Escuro";
+
+    public string ThemeAccessibilityLabel => IsDarkTheme ? "Ativar tema claro" : "Ativar tema escuro";
+
+    public string ThemeToggleAccessibilityLabel => ThemeAccessibilityLabel;
 
     public ObservableCollection<ComparisonTypeOptionViewModel> TypeOptions { get; } = [];
 
@@ -81,6 +96,9 @@ public sealed partial class ComparatorViewModel : ObservableObject
     [RelayCommand]
     private void UndoClear() => _session.UndoClear();
 
+    [RelayCommand]
+    private void ToggleTheme() => _session.ToggleTheme();
+
     private void OnSessionStateChanged(object? sender, EventArgs e) => SyncFromSession();
 
     private void SyncFromSession()
@@ -89,6 +107,7 @@ public sealed partial class ComparatorViewModel : ObservableObject
         var paperMode = _session.PaperMode == PaperMode.Metro ? PaperMode.Metro : PaperMode.Camada;
         SelectedType = currentType;
         PaperMode = paperMode;
+        ThemeMode = _session.ThemeMode;
         UndoVisible = _session.UndoVisible;
         foreach (var option in TypeOptions)
         {

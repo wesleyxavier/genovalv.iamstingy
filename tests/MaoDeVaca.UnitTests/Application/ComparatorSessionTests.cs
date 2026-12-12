@@ -524,6 +524,146 @@ public class ComparatorSessionTests
         Assert.Equal(0, stateChangedCount);
     }
 
+    [Fact]
+    public void Initialize_ShouldLoadPaperModeAndThemeModeFromRepository()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        repoMock.Setup(r => r.LoadComparisonType()).Returns(ComparisonType.Papel);
+        repoMock.Setup(r => r.LoadPaperMode()).Returns(PaperMode.Metro);
+        repoMock.Setup(r => r.LoadThemeMode()).Returns(AppThemeMode.Dark);
+
+        var session = new ComparatorSession(repoMock.Object);
+
+        Assert.Equal(ComparisonType.Papel, session.CurrentType);
+        Assert.Equal(PaperMode.Metro, session.PaperMode);
+        Assert.Equal(AppThemeMode.Dark, session.ThemeMode);
+    }
+
+    [Fact]
+    public void Initialize_WhenRepositoryHasSingleInvalidCard_ShouldSanitizeAndCompleteToTwoCards()
+    {
+        var repoMock = new Mock<IStateRepository>();
+        repoMock.Setup(r => r.LoadComparisonType()).Returns(ComparisonType.Liquido);
+        repoMock.Setup(r => r.LoadPaperMode()).Returns((PaperMode)99);
+        repoMock.Setup(r => r.LoadThemeMode()).Returns((AppThemeMode)99);
+        repoMock.Setup(r => r.LoadCards()).Returns(
+        [
+            new ProductInput
+            {
+                Id = 7,
+                PriceCents = -250,
+                Qty = "2",
+                Unit = "kg", // inválida para Liquido
+                Layers = 5
+            }
+        ]);
+
+        var session = new ComparatorSession(repoMock.Object);
+
+        Assert.Equal(PaperMode.Camada, session.PaperMode);
+        Assert.Equal(AppThemeMode.Light, session.ThemeMode);
+        Assert.Equal(2, session.Cards.Count);
+
+        Assert.Equal(7, session.Cards[0].Id);
+        Assert.Equal(0, session.Cards[0].PriceCents);
+        Assert.Equal("ml", session.Cards[0].Unit);
+        Assert.Equal(1, session.Cards[0].Layers);
+
+        Assert.Equal(8, session.Cards[1].Id);
+        Assert.Equal("ml", session.Cards[1].Unit);
+        Assert.Equal(1, session.Cards[1].Layers);
+
+        repoMock.Verify(r => r.SaveCards(It.Is<IReadOnlyList<ProductInput>>(c => c.Count == 2)), Times.Once);
+    }
+
+    [Fact]
+    public void Initialize_WhenRepositoryExceedsMaxCards_ShouldTruncateToTwentyAndAdjustNextId()
+    {
+        var saved = Enumerable.Range(1, 25)
+            .Select(i => new ProductInput { Id = i * 2, PriceCents = 100 * i, Unit = "g", Layers = 1 })
+            .ToList();
+        var repoMock = new Mock<IStateRepository>();
+        repoMock.Setup(r => r.LoadComparisonType()).Returns(ComparisonType.Peso);
+        repoMock.Setup(r => r.LoadCards()).Returns(saved);
+
+        var session = new ComparatorSession(repoMock.Object);
+
+        Assert.Equal(ComparisonConstants.MaxCards, session.Cards.Count);
+        Assert.Equal(40, session.Cards[^1].Id);
+        Assert.False(session.CanAdd);
+        repoMock.Verify(r => r.SaveCards(It.Is<IReadOnlyList<ProductInput>>(c => c.Count == ComparisonConstants.MaxCards)), Times.Once);
+
+        session.RemoveCard(40);
+        Assert.True(session.AddCard());
+        Assert.Equal(41, session.Cards[^1].Id);
+    }
+
+    [Fact]
+    public void SetPaperMode_ClearAll_AndUndoClear_ShouldPersistPaperMode()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var timer = new FakeUndoTimer();
+        var session = new ComparatorSession(repoMock.Object, timer);
+
+        session.SetPaperMode(PaperMode.Metro);
+        repoMock.Verify(r => r.SavePaperMode(PaperMode.Metro), Times.Once);
+
+        session.ClearAll();
+        repoMock.Verify(r => r.SavePaperMode(PaperMode.Metro), Times.Exactly(2));
+
+        session.UndoClear();
+        repoMock.Verify(r => r.SavePaperMode(PaperMode.Metro), Times.Exactly(3));
+    }
+
+    [Fact]
+    public void ToggleTheme_AndSetThemeMode_ShouldPersistAndRaiseStateChanged()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        repoMock.Setup(r => r.LoadThemeMode()).Returns(AppThemeMode.Light);
+        var session = new ComparatorSession(repoMock.Object);
+        var stateChangedCount = 0;
+        session.StateChanged += (_, _) => stateChangedCount++;
+
+        Assert.Equal(AppThemeMode.Light, session.ThemeMode);
+
+        session.ToggleTheme();
+
+        Assert.Equal(AppThemeMode.Dark, session.ThemeMode);
+        Assert.Equal(1, stateChangedCount);
+        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.Dark), Times.Once);
+
+        session.ToggleTheme();
+
+        Assert.Equal(AppThemeMode.Light, session.ThemeMode);
+        Assert.Equal(2, stateChangedCount);
+        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.Light), Times.Once);
+
+        session.SetThemeMode(AppThemeMode.Light);
+        Assert.Equal(2, stateChangedCount);
+        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.Light), Times.Once);
+    }
+
+    [Fact]
+    public void Initialize_WhenRepositoryHasNonPositiveOrDuplicateIds_ShouldAssignUniqueIdsAndNextId()
+    {
+        var repoMock = new Mock<IStateRepository>();
+        repoMock.Setup(r => r.LoadComparisonType()).Returns(ComparisonType.Peso);
+        repoMock.Setup(r => r.LoadCards()).Returns(
+        [
+            new ProductInput { Id = 0, PriceCents = 100, Unit = "g", Layers = 1 },
+            new ProductInput { Id = 3, PriceCents = 200, Unit = "g", Layers = 1 },
+            new ProductInput { Id = 3, PriceCents = 300, Unit = "g", Layers = 1 }
+        ]);
+
+        var session = new ComparatorSession(repoMock.Object);
+
+        Assert.Equal(3, session.Cards.Count);
+        Assert.Equal(3, session.Cards.Select(c => c.Id).Distinct().Count());
+        Assert.All(session.Cards, c => Assert.True(c.Id > 0));
+        Assert.True(session.AddCard());
+        Assert.Equal(session.Cards.Take(3).Max(c => c.Id) + 1, session.Cards[3].Id);
+    }
+
     private sealed class FakeUndoTimer : IUndoTimer
     {
         private TimeSpan _remaining;

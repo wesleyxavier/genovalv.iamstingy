@@ -11,6 +11,7 @@ public sealed class InMemoryStateRepository : IStateRepository
 {
     private List<ProductInput> _cards = [];
     private ComparisonType _comparisonType = ComparisonType.Peso;
+    private PaperMode _paperMode = PaperMode.Camada;
     private AppThemeMode _themeMode = AppThemeMode.System;
 
     public IReadOnlyList<ProductInput> LoadCards() => _cards.ToList().AsReadOnly();
@@ -24,6 +25,11 @@ public sealed class InMemoryStateRepository : IStateRepository
     public ComparisonType LoadComparisonType() => _comparisonType;
 
     public void SaveComparisonType(ComparisonType comparisonType) => _comparisonType = comparisonType;
+
+    public PaperMode LoadPaperMode() => _paperMode;
+
+    public void SavePaperMode(PaperMode paperMode)
+        => _paperMode = paperMode == PaperMode.Metro ? PaperMode.Metro : PaperMode.Camada;
 
     public AppThemeMode LoadThemeMode() => _themeMode;
 

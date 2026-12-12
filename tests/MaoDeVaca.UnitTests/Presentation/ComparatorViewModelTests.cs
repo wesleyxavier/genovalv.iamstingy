@@ -405,6 +405,72 @@ public class ComparatorViewModelTests
         Assert.False(vm.UndoVisible);
     }
 
+    [Fact]
+    public void ToggleThemeCommand_ShouldUpdateThemeModeButtonTextAndAccessibilityLabels()
+    {
+        var repo = new InMemoryStateRepository();
+        repo.SaveThemeMode(AppThemeMode.Light);
+        var session = new ComparatorSession(repo);
+        var vm = new ComparatorViewModel(session);
+
+        var changedProperties = new List<string?>();
+        vm.PropertyChanged += (_, args) => changedProperties.Add(args.PropertyName);
+
+        Assert.Equal(AppThemeMode.Light, vm.ThemeMode);
+        Assert.False(vm.IsDarkTheme);
+        Assert.Equal("Escuro", vm.ThemeButtonText);
+        Assert.Equal("Ativar tema escuro", vm.ThemeAccessibilityLabel);
+        Assert.Equal("Ativar tema escuro", vm.ThemeToggleAccessibilityLabel);
+
+        vm.ToggleThemeCommand.Execute(null);
+
+        Assert.Equal(AppThemeMode.Dark, vm.ThemeMode);
+        Assert.True(vm.IsDarkTheme);
+        Assert.Equal("Claro", vm.ThemeButtonText);
+        Assert.Equal("Ativar tema claro", vm.ThemeAccessibilityLabel);
+        Assert.Equal("Ativar tema claro", vm.ThemeToggleAccessibilityLabel);
+        Assert.Contains(nameof(ComparatorViewModel.ThemeMode), changedProperties);
+        Assert.Contains(nameof(ComparatorViewModel.IsDarkTheme), changedProperties);
+        Assert.Contains(nameof(ComparatorViewModel.ThemeButtonText), changedProperties);
+        Assert.Contains(nameof(ComparatorViewModel.ThemeAccessibilityLabel), changedProperties);
+        Assert.Contains(nameof(ComparatorViewModel.ThemeToggleAccessibilityLabel), changedProperties);
+
+        vm.ToggleThemeCommand.Execute(null);
+
+        Assert.Equal(AppThemeMode.Light, vm.ThemeMode);
+        Assert.False(vm.IsDarkTheme);
+        Assert.Equal("Escuro", vm.ThemeButtonText);
+        Assert.Equal("Ativar tema escuro", vm.ThemeAccessibilityLabel);
+    }
+
+    [Fact]
+    public void ToggleThemeCommand_WithMockSession_ShouldDelegateAndSyncThemeMode()
+    {
+        var cards = new List<ProductInput>
+        {
+            new() { Id = 1 },
+            new() { Id = 2 }
+        };
+        var themeMode = AppThemeMode.Light;
+        var sessionMock = new Mock<IComparatorSession>();
+        sessionMock.SetupGet(s => s.Cards).Returns(() => cards.AsReadOnly());
+        sessionMock.SetupGet(s => s.ThemeMode).Returns(() => themeMode);
+        sessionMock.Setup(s => s.ToggleTheme()).Callback(() =>
+        {
+            themeMode = themeMode == AppThemeMode.Dark ? AppThemeMode.Light : AppThemeMode.Dark;
+            sessionMock.Raise(s => s.StateChanged += null, EventArgs.Empty);
+        });
+
+        var vm = new ComparatorViewModel(sessionMock.Object);
+        Assert.False(vm.IsDarkTheme);
+
+        vm.ToggleThemeCommand.Execute(null);
+
+        sessionMock.Verify(s => s.ToggleTheme(), Times.Once);
+        Assert.True(vm.IsDarkTheme);
+        Assert.Equal(AppThemeMode.Dark, vm.ThemeMode);
+    }
+
     private sealed class FakeViewModelUndoTimer : MaoDeVaca.Application.Abstractions.IUndoTimer
     {
         private Action? _onElapsed;

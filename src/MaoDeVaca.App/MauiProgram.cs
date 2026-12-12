@@ -18,7 +18,8 @@ public static class MauiProgram
                 fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
             });
 
-        builder.Services.AddInfrastructure();
+        var databasePath = Path.Combine(FileSystem.AppDataDirectory, "maodevaca.db3");
+        builder.Services.AddInfrastructure(databasePath);
         builder.Services.AddSingleton(
             sp => new ComparatorViewModel(sp.GetRequiredService<IComparatorSession>()));
         builder.Services.AddSingleton(

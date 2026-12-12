@@ -21,20 +21,38 @@
                        TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
             </VerticalStackLayout>
 
-            <Button Grid.Column="1"
-                    Text="Limpar Tudo"
-                    AutomationId="ClearAllButton"
-                    Command="{Binding ClearAllCommand}"
-                    VerticalOptions="Center"
-                    Padding="12,6"
-                    CornerRadius="18"
-                    FontSize="13"
-                    HeightRequest="38"
-                    MinimumHeightRequest="38"
-                    BorderWidth="1"
-                    BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
-                    BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
-                    TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+            <HorizontalStackLayout Grid.Column="1"
+                                   Spacing="8"
+                                   VerticalOptions="Center">
+                <Button Text="{Binding ThemeButtonText}"
+                        AutomationId="ThemeToggleButton"
+                        SemanticProperties.Hint="{Binding ThemeAccessibilityLabel}"
+                        Command="{Binding ToggleThemeCommand}"
+                        VerticalOptions="Center"
+                        Padding="12,6"
+                        CornerRadius="18"
+                        FontSize="13"
+                        HeightRequest="38"
+                        MinimumHeightRequest="38"
+                        BorderWidth="1"
+                        BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                        TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+
+                <Button Text="Limpar Tudo"
+                        AutomationId="ClearAllButton"
+                        Command="{Binding ClearAllCommand}"
+                        VerticalOptions="Center"
+                        Padding="12,6"
+                        CornerRadius="18"
+                        FontSize="13"
+                        HeightRequest="38"
+                        MinimumHeightRequest="38"
+                        BorderWidth="1"
+                        BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                        TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+            </HorizontalStackLayout>
         </Grid>
 
         <VerticalStackLayout Grid.Row="1" Spacing="8">

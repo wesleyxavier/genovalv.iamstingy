@@ -11,6 +11,7 @@ public interface IComparatorSession
 {
     ComparisonType CurrentType { get; }
     PaperMode PaperMode { get; }
+    AppThemeMode ThemeMode { get; }
     IReadOnlyList<ProductInput> Cards { get; }
     ComparisonResult Result { get; }
     bool CanAdd { get; }
@@ -23,6 +24,8 @@ public interface IComparatorSession
     bool RemoveCard(int id);
     void SetType(ComparisonType type);
     void SetPaperMode(PaperMode mode);
+    void ToggleTheme();
+    void SetThemeMode(AppThemeMode mode);
     void ClearAll();
     void UndoClear();
     void DismissUndo();

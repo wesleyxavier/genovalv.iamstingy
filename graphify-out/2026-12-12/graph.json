@@ -19,7 +19,7 @@
       "source_file": "src",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc06_persistencia_sqlite_tema_src",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "community": 7,
       "norm_label": "src"
     },
@@ -79,7 +79,7 @@
       "source_file": "tests",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc06_persistencia_sqlite_tema_tests",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "community": 7,
       "norm_label": "tests"
     },
@@ -136,12 +136,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.App",
         "scope_chain": [
-          "s72"
+          "s75"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_maodevaca_app_app",
-      "community": 6,
+      "community": 72,
       "norm_label": "app"
     },
     {
@@ -151,7 +151,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "application",
-      "community": 6,
+      "community": 72,
       "norm_label": "application"
     },
     {
@@ -162,12 +162,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.App",
         "scope_chain": [
-          "s72"
+          "s75"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_maodevaca_app_app_createwindow",
-      "community": 6,
+      "community": 72,
       "norm_label": ".createwindow()"
     },
     {
@@ -177,7 +177,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "iactivationstate",
-      "community": 6,
+      "community": 72,
       "norm_label": "iactivationstate"
     },
     {
@@ -187,7 +187,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "window",
-      "community": 6,
+      "community": 72,
       "norm_label": "window"
     },
     {
@@ -198,12 +198,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.App",
         "scope_chain": [
-          "s72"
+          "s75"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_maodevaca_app_app_onsessionstatechanged",
-      "community": 6,
+      "community": 72,
       "norm_label": ".onsessionstatechanged()"
     },
     {
@@ -213,7 +213,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_cs_eventargs",
-      "community": 6,
+      "community": 72,
       "norm_label": "eventargs"
     },
     {
@@ -224,12 +224,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.App",
         "scope_chain": [
-          "s72"
+          "s75"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_maodevaca_app_app_applytheme",
-      "community": 6,
+      "community": 72,
       "norm_label": ".applytheme()"
     },
     {
@@ -311,7 +311,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mainpage_xaml_maodevaca_app_mainpage",
-      "community": 35,
+      "community": 63,
       "norm_label": "mainpage"
     },
     {
@@ -521,7 +521,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_mainpage_xaml",
-      "community": 64,
+      "community": 63,
       "norm_label": "mainpage.xaml.cs"
     },
     {
@@ -597,7 +597,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram",
-      "community": 65,
+      "community": 64,
       "norm_label": "mauiprogram"
     },
     {
@@ -613,7 +613,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram_createmauiapp",
-      "community": 65,
+      "community": 64,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -623,7 +623,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_cs_mauiapp",
-      "community": 65,
+      "community": 64,
       "norm_label": "mauiapp"
     },
     {
@@ -669,7 +669,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication",
-      "community": 65,
+      "community": 64,
       "norm_label": "mainapplication.cs"
     },
     {
@@ -685,7 +685,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication",
-      "community": 65,
+      "community": 64,
       "norm_label": "mainapplication"
     },
     {
@@ -695,7 +695,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "mauiapplication",
-      "community": 65,
+      "community": 64,
       "norm_label": "mauiapplication"
     },
     {
@@ -711,7 +711,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication_createmauiapp",
-      "community": 65,
+      "community": 64,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -721,7 +721,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_cs_mauiapp",
-      "community": 65,
+      "community": 64,
       "norm_label": "mauiapp"
     },
     {
@@ -1222,7 +1222,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository",
-      "community": 5,
+      "community": 62,
       "norm_label": "istaterepository.cs"
     },
     {
@@ -1401,7 +1401,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer",
-      "community": 56,
+      "community": 30,
       "norm_label": "iundotimer.cs"
     },
     {
@@ -1417,7 +1417,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer",
-      "community": 56,
+      "community": 30,
       "norm_label": "iundotimer"
     },
     {
@@ -1433,7 +1433,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer_schedule",
-      "community": 56,
+      "community": 30,
       "norm_label": ".schedule()"
     },
     {
@@ -1443,7 +1443,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_cs_timespan",
-      "community": 56,
+      "community": 30,
       "norm_label": "timespan"
     },
     {
@@ -1453,7 +1453,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_cs_action",
-      "community": 56,
+      "community": 30,
       "norm_label": "action"
     },
     {
@@ -1469,7 +1469,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer_cancel",
-      "community": 56,
+      "community": 30,
       "norm_label": ".cancel()"
     },
     {
@@ -1863,7 +1863,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession",
-      "community": 6,
+      "community": 67,
       "norm_label": "icomparatorsession"
     },
     {
@@ -1873,7 +1873,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_cs_ireadonlylist",
-      "community": 6,
+      "community": 67,
       "norm_label": "ireadonlylist"
     },
     {
@@ -1889,7 +1889,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_initialize",
-      "community": 6,
+      "community": 67,
       "norm_label": ".initialize()"
     },
     {
@@ -1905,7 +1905,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_canremove",
-      "community": 6,
+      "community": 67,
       "norm_label": ".canremove()"
     },
     {
@@ -1937,7 +1937,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_removecard",
-      "community": 6,
+      "community": 67,
       "norm_label": ".removecard()"
     },
     {
@@ -1953,7 +1953,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_settype",
-      "community": 6,
+      "community": 56,
       "norm_label": ".settype()"
     },
     {
@@ -2001,7 +2001,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_setthememode",
-      "community": 6,
+      "community": 67,
       "norm_label": ".setthememode()"
     },
     {
@@ -2049,7 +2049,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_dismissundo",
-      "community": 6,
+      "community": 67,
       "norm_label": ".dismissundo()"
     },
     {
@@ -2065,7 +2065,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_updatecard",
-      "community": 6,
+      "community": 67,
       "norm_label": ".updatecard()"
     },
     {
@@ -2136,7 +2136,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog",
-      "community": 21,
+      "community": 52,
       "norm_label": "comparisontypecatalog.cs"
     },
     {
@@ -2152,7 +2152,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_maodevaca_domain_unitoption",
-      "community": 21,
+      "community": 52,
       "norm_label": "unitoption"
     },
     {
@@ -2168,7 +2168,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_maodevaca_domain_comparisontypemetadata",
-      "community": 21,
+      "community": 52,
       "norm_label": "comparisontypemetadata"
     },
     {
@@ -2184,7 +2184,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_maodevaca_domain_comparisontypecatalog",
-      "community": 21,
+      "community": 52,
       "norm_label": "comparisontypecatalog"
     },
     {
@@ -2194,7 +2194,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_cs_ireadonlylist",
-      "community": 21,
+      "community": 52,
       "norm_label": "ireadonlylist"
     },
     {
@@ -2204,7 +2204,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "dictionary",
-      "community": 21,
+      "community": 52,
       "norm_label": "dictionary"
     },
     {
@@ -2220,7 +2220,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_maodevaca_domain_comparisontypecatalog_get",
-      "community": 21,
+      "community": 52,
       "norm_label": ".get()"
     },
     {
@@ -2333,7 +2333,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels",
-      "community": 42,
+      "community": 37,
       "norm_label": "costmodels.cs"
     },
     {
@@ -2349,7 +2349,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_costline",
-      "community": 42,
+      "community": 37,
       "norm_label": "costline"
     },
     {
@@ -2397,7 +2397,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_comparisonresult",
-      "community": 6,
+      "community": 37,
       "norm_label": "comparisonresult"
     },
     {
@@ -2737,7 +2737,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_entities_productinput",
-      "community": 42,
+      "community": 5,
       "norm_label": "productinput.cs"
     },
     {
@@ -2778,7 +2778,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_appthememode",
-      "community": 6,
+      "community": 56,
       "norm_label": "appthememode.cs"
     },
     {
@@ -2809,7 +2809,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_appthememode_maodevaca_domain_enums_appthememode",
-      "community": 6,
+      "community": 56,
       "norm_label": "appthememode"
     },
     {
@@ -2819,7 +2819,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus",
-      "community": 5,
+      "community": 77,
       "norm_label": "cardstatus.cs"
     },
     {
@@ -2835,7 +2835,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus_maodevaca_domain_enums_cardstatus",
-      "community": 5,
+      "community": 77,
       "norm_label": "cardstatus"
     },
     {
@@ -2845,7 +2845,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_comparisontype",
-      "community": 6,
+      "community": 56,
       "norm_label": "comparisontype.cs"
     },
     {
@@ -2861,7 +2861,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_comparisontype_maodevaca_domain_enums_comparisontype",
-      "community": 6,
+      "community": 56,
       "norm_label": "comparisontype"
     },
     {
@@ -2871,7 +2871,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_papermode",
-      "community": 6,
+      "community": 69,
       "norm_label": "papermode.cs"
     },
     {
@@ -2887,7 +2887,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_papermode_maodevaca_domain_enums_papermode",
-      "community": 6,
+      "community": 69,
       "norm_label": "papermode"
     },
     {
@@ -3473,7 +3473,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository",
-      "community": 6,
+      "community": 56,
       "norm_label": "inmemorystaterepository"
     },
     {
@@ -3483,7 +3483,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_cs_list",
-      "community": 6,
+      "community": 56,
       "norm_label": "list"
     },
     {
@@ -3499,7 +3499,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadcards",
-      "community": 42,
+      "community": 56,
       "norm_label": ".loadcards()"
     },
     {
@@ -3509,7 +3509,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_cs_ireadonlylist",
-      "community": 42,
+      "community": 56,
       "norm_label": "ireadonlylist"
     },
     {
@@ -3525,7 +3525,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savecards",
-      "community": 42,
+      "community": 56,
       "norm_label": ".savecards()"
     },
     {
@@ -3541,7 +3541,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadcomparisontype",
-      "community": 6,
+      "community": 56,
       "norm_label": ".loadcomparisontype()"
     },
     {
@@ -3557,7 +3557,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savecomparisontype",
-      "community": 6,
+      "community": 56,
       "norm_label": ".savecomparisontype()"
     },
     {
@@ -3573,7 +3573,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadpapermode",
-      "community": 6,
+      "community": 69,
       "norm_label": ".loadpapermode()"
     },
     {
@@ -3589,7 +3589,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savepapermode",
-      "community": 6,
+      "community": 69,
       "norm_label": ".savepapermode()"
     },
     {
@@ -3605,7 +3605,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadthememode",
-      "community": 6,
+      "community": 56,
       "norm_label": ".loadthememode()"
     },
     {
@@ -3621,7 +3621,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savethememode",
-      "community": 6,
+      "community": 56,
       "norm_label": ".savethememode()"
     },
     {
@@ -3642,7 +3642,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3708,7 +3708,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3734,7 +3734,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3750,7 +3750,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3766,7 +3766,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3782,7 +3782,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3798,7 +3798,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3814,7 +3814,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3830,7 +3830,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3846,7 +3846,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3862,7 +3862,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3899,7 +3899,7 @@
         "is_nested_type": true,
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -3916,7 +3916,7 @@
         "is_nested_type": true,
         "namespace": "MaoDeVaca.Infrastructure.Persistence",
         "scope_chain": [
-          "s159"
+          "s165"
         ]
       },
       "_origin": "ast",
@@ -4183,7 +4183,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "observableobject",
-      "community": 6,
+      "community": 65,
       "norm_label": "observableobject"
     },
     {
@@ -4245,7 +4245,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_selecttype",
-      "community": 6,
+      "community": 56,
       "norm_label": ".selecttype()"
     },
     {
@@ -4357,7 +4357,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_onsessionstatechanged",
-      "community": 6,
+      "community": 67,
       "norm_label": ".onsessionstatechanged()"
     },
     {
@@ -4367,7 +4367,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_cs_eventargs",
-      "community": 6,
+      "community": 67,
       "norm_label": "eventargs"
     },
     {
@@ -4383,7 +4383,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_syncfromsession",
-      "community": 6,
+      "community": 67,
       "norm_label": ".syncfromsession()"
     },
     {
@@ -4399,7 +4399,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_findcardresult",
-      "community": 6,
+      "community": 37,
       "norm_label": ".findcardresult()"
     },
     {
@@ -4409,7 +4409,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel",
-      "community": 63,
+      "community": 65,
       "norm_label": "comparisontypeoptionviewmodel.cs"
     },
     {
@@ -4425,7 +4425,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel",
-      "community": 6,
+      "community": 65,
       "norm_label": "comparisontypeoptionviewmodel"
     },
     {
@@ -4435,7 +4435,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_cs_action",
-      "community": 6,
+      "community": 65,
       "norm_label": "action"
     },
     {
@@ -4445,7 +4445,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_cs_bool",
-      "community": 6,
+      "community": 65,
       "norm_label": "bool"
     },
     {
@@ -4461,7 +4461,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_select",
-      "community": 6,
+      "community": 65,
       "norm_label": ".select()"
     },
     {
@@ -4471,7 +4471,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_cs_relaycommand",
-      "community": 6,
+      "community": 65,
       "norm_label": "relaycommand"
     },
     {
@@ -4481,7 +4481,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel",
-      "community": 63,
+      "community": 5,
       "norm_label": "productcardviewmodel.cs"
     },
     {
@@ -4497,7 +4497,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productinputpatch",
-      "community": 63,
+      "community": 5,
       "norm_label": "productinputpatch"
     },
     {
@@ -4513,7 +4513,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel",
-      "community": 37,
+      "community": 66,
       "norm_label": "productcardviewmodel"
     },
     {
@@ -4523,7 +4523,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_action",
-      "community": 37,
+      "community": 66,
       "norm_label": "action"
     },
     {
@@ -4533,7 +4533,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_int",
-      "community": 37,
+      "community": 66,
       "norm_label": "int"
     },
     {
@@ -4543,7 +4543,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_bool",
-      "community": 37,
+      "community": 66,
       "norm_label": "bool"
     },
     {
@@ -4553,7 +4553,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_string",
-      "community": 37,
+      "community": 66,
       "norm_label": "string"
     },
     {
@@ -4563,7 +4563,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_observablecollection",
-      "community": 37,
+      "community": 66,
       "norm_label": "observablecollection"
     },
     {
@@ -4611,7 +4611,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_onindexchanged",
-      "community": 37,
+      "community": 66,
       "norm_label": ".onindexchanged()"
     },
     {
@@ -4627,7 +4627,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_remove",
-      "community": 37,
+      "community": 66,
       "norm_label": ".remove()"
     },
     {
@@ -4637,7 +4637,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_relaycommand",
-      "community": 37,
+      "community": 66,
       "norm_label": "relaycommand"
     },
     {
@@ -4653,7 +4653,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_selectunit",
-      "community": 37,
+      "community": 66,
       "norm_label": ".selectunit()"
     },
     {
@@ -4669,7 +4669,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_setlayers",
-      "community": 37,
+      "community": 66,
       "norm_label": ".setlayers()"
     },
     {
@@ -4685,7 +4685,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_setsimples",
-      "community": 37,
+      "community": 66,
       "norm_label": ".setsimples()"
     },
     {
@@ -4701,7 +4701,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_setdupla",
-      "community": 37,
+      "community": 66,
       "norm_label": ".setdupla()"
     },
     {
@@ -4711,7 +4711,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel",
-      "community": 37,
+      "community": 65,
       "norm_label": "unitoptionviewmodel.cs"
     },
     {
@@ -4727,7 +4727,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_maodevaca_presentation_viewmodels_unitoptionviewmodel",
-      "community": 37,
+      "community": 65,
       "norm_label": "unitoptionviewmodel"
     },
     {
@@ -4737,7 +4737,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_action",
-      "community": 37,
+      "community": 65,
       "norm_label": "action"
     },
     {
@@ -4747,7 +4747,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_int",
-      "community": 37,
+      "community": 65,
       "norm_label": "int"
     },
     {
@@ -4757,7 +4757,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_bool",
-      "community": 37,
+      "community": 65,
       "norm_label": "bool"
     },
     {
@@ -4773,7 +4773,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_maodevaca_presentation_viewmodels_unitoptionviewmodel_select",
-      "community": 37,
+      "community": 65,
       "norm_label": ".select()"
     },
     {
@@ -4783,7 +4783,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_relaycommand",
-      "community": 37,
+      "community": 65,
       "norm_label": "relaycommand"
     },
     {
@@ -5229,7 +5229,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -5245,7 +5245,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -5271,7 +5271,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -6090,7 +6090,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer",
-      "community": 56,
+      "community": 30,
       "norm_label": "fakeundotimer"
     },
     {
@@ -6100,7 +6100,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_cs_timespan",
-      "community": 56,
+      "community": 30,
       "norm_label": "timespan"
     },
     {
@@ -6110,7 +6110,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_cs_action",
-      "community": 56,
+      "community": 30,
       "norm_label": "action"
     },
     {
@@ -6126,7 +6126,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer_schedule",
-      "community": 56,
+      "community": 30,
       "norm_label": ".schedule()"
     },
     {
@@ -6142,7 +6142,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer_cancel",
-      "community": 56,
+      "community": 30,
       "norm_label": ".cancel()"
     },
     {
@@ -6949,7 +6949,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_domainenumstests",
-      "community": 5,
+      "community": 49,
       "norm_label": "domainenumstests.cs"
     },
     {
@@ -7646,7 +7646,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_infrastructure_dependencyinjectiontests_maodevaca_unittests_infrastructure_dependencyinjectiontests",
-      "community": 6,
+      "community": 69,
       "norm_label": "dependencyinjectiontests"
     },
     {
@@ -7662,7 +7662,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_infrastructure_dependencyinjectiontests_maodevaca_unittests_infrastructure_dependencyinjectiontests_addinfrastructure_withoutpath_shouldregisterinmemoryrepositorytimerandsession",
-      "community": 6,
+      "community": 69,
       "norm_label": ".addinfrastructure_withoutpath_shouldregisterinmemoryrepositorytimerandsession()"
     },
     {
@@ -7672,7 +7672,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_infrastructure_dependencyinjectiontests_cs_fact",
-      "community": 6,
+      "community": 69,
       "norm_label": "fact"
     },
     {
@@ -7688,7 +7688,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_infrastructure_dependencyinjectiontests_maodevaca_unittests_infrastructure_dependencyinjectiontests_addinfrastructure_withsqlitepath_shouldregistersqlitestaterepository",
-      "community": 6,
+      "community": 69,
       "norm_label": ".addinfrastructure_withsqlitepath_shouldregistersqlitestaterepository()"
     },
     {
@@ -7704,7 +7704,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_infrastructure_dependencyinjectiontests_maodevaca_unittests_infrastructure_dependencyinjectiontests_inmemorystaterepository_shouldpersistpapermode",
-      "community": 6,
+      "community": 69,
       "norm_label": ".inmemorystaterepository_shouldpersistpapermode()"
     },
     {
@@ -7725,7 +7725,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s160"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -7751,7 +7751,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s160"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -7767,7 +7767,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s160"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -7803,7 +7803,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s160"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -7829,7 +7829,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s160"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -7845,7 +7845,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s160"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -7861,7 +7861,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s160"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -7877,7 +7877,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s160"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -7893,7 +7893,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s160"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -7909,7 +7909,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s160"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -7925,7 +7925,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
-          "s160"
+          "s166"
         ]
       },
       "_origin": "ast",
@@ -8492,7 +8492,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer",
-      "community": 56,
+      "community": 30,
       "norm_label": "fakeviewmodelundotimer"
     },
     {
@@ -8502,7 +8502,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_action",
-      "community": 56,
+      "community": 30,
       "norm_label": "action"
     },
     {
@@ -8518,7 +8518,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_schedule",
-      "community": 56,
+      "community": 30,
       "norm_label": ".schedule()"
     },
     {
@@ -8528,7 +8528,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_timespan",
-      "community": 56,
+      "community": 30,
       "norm_label": "timespan"
     },
     {
@@ -8544,7 +8544,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_cancel",
-      "community": 56,
+      "community": 30,
       "norm_label": ".cancel()"
     },
     {
@@ -8560,7 +8560,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_triggerelapsed",
-      "community": 56,
+      "community": 30,
       "norm_label": ".triggerelapsed()"
     },
     {
@@ -10994,281 +10994,281 @@
     {
       "label": "design.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design",
-      "community": 69,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design",
+      "community": 76,
       "norm_label": "design.md"
     },
     {
       "label": "Design",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
-      "community": 69,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
+      "community": 76,
       "norm_label": "design"
     },
     {
       "label": "Context",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/design.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_context",
-      "community": 69,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_context",
+      "community": 76,
       "norm_label": "context"
     },
     {
       "label": "Goals / Non-Goals",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/design.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_goals_non_goals",
-      "community": 69,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_goals_non_goals",
+      "community": 76,
       "norm_label": "goals / non-goals"
     },
     {
       "label": "Decisions",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/design.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_decisions",
-      "community": 69,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_decisions",
+      "community": 76,
       "norm_label": "decisions"
     },
     {
       "label": "Risks / Trade-offs",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/design.md",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_risks_trade_offs",
-      "community": 69,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_risks_trade_offs",
+      "community": 76,
       "norm_label": "risks / trade-offs"
     },
     {
       "label": "proposal.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal",
+      "community": 73,
       "norm_label": "proposal.md"
     },
     {
       "label": "Proposal",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
+      "community": 73,
       "norm_label": "proposal"
     },
     {
       "label": "Why",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_why",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_why",
+      "community": 73,
       "norm_label": "why"
     },
     {
       "label": "What Changes",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_what_changes",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_what_changes",
+      "community": 73,
       "norm_label": "what changes"
     },
     {
       "label": "Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L15",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_capabilities",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_capabilities",
+      "community": 73,
       "norm_label": "capabilities"
     },
     {
       "label": "New Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_new_capabilities",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_new_capabilities",
+      "community": 73,
       "norm_label": "new capabilities"
     },
     {
       "label": "Modified Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_modified_capabilities",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_modified_capabilities",
+      "community": 73,
       "norm_label": "modified capabilities"
     },
     {
       "label": "Impact",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_impact",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_impact",
+      "community": 73,
       "norm_label": "impact"
     },
     {
       "label": "spec.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec",
-      "community": 67,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec",
+      "community": 74,
       "norm_label": "spec.md"
     },
     {
       "label": "ADDED Requirements",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_added_requirements",
-      "community": 67,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_added_requirements",
+      "community": 74,
       "norm_label": "added requirements"
     },
     {
       "label": "Requirement: Persist\u00eancia offline e restaura\u00e7\u00e3o sanitizada em SQLite",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
-      "community": 67,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
+      "community": 74,
       "norm_label": "requirement: persistencia offline e restauracao sanitizada em sqlite"
     },
     {
       "label": "Scenario: Persistir e restaurar compara\u00e7\u00e3o completa ap\u00f3s reiniciar",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_persistir_e_restaurar_compara\u00e7\u00e3o_completa_ap\u00f3s_reiniciar",
-      "community": 67,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_persistir_e_restaurar_compara\u00e7\u00e3o_completa_ap\u00f3s_reiniciar",
+      "community": 74,
       "norm_label": "scenario: persistir e restaurar comparacao completa apos reiniciar"
     },
     {
       "label": "Scenario: Sanitizar estado corrompido ou incompleto ao carregar",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_sanitizar_estado_corrompido_ou_incompleto_ao_carregar",
-      "community": 67,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_sanitizar_estado_corrompido_ou_incompleto_ao_carregar",
+      "community": 74,
       "norm_label": "scenario: sanitizar estado corrompido ou incompleto ao carregar"
     },
     {
       "label": "Requirement: Altern\u00e2ncia e persist\u00eancia de tema claro e escuro",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_altern\u00e2ncia_e_persist\u00eancia_de_tema_claro_e_escuro",
-      "community": 67,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_altern\u00e2ncia_e_persist\u00eancia_de_tema_claro_e_escuro",
+      "community": 74,
       "norm_label": "requirement: alternancia e persistencia de tema claro e escuro"
     },
     {
       "label": "Scenario: Alternar para tema escuro e persistir",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_alternar_para_tema_escuro_e_persistir",
-      "community": 67,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_alternar_para_tema_escuro_e_persistir",
+      "community": 74,
       "norm_label": "scenario: alternar para tema escuro e persistir"
     },
     {
       "label": "tasks.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks",
-      "community": 68,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks",
+      "community": 75,
       "norm_label": "tasks.md"
     },
     {
       "label": "Tasks",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
-      "community": 68,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
+      "community": 75,
       "norm_label": "tasks"
     },
     {
       "label": "0. Branch",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_0_branch",
-      "community": 68,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_0_branch",
+      "community": 75,
       "norm_label": "0. branch"
     },
     {
       "label": "1. Persist\u00eancia SQLite e Tema no Dom\u00ednio/Aplica\u00e7\u00e3o/Infra (TDD)",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_1_persist\u00eancia_sqlite_e_tema_no_dom\u00ednio_aplica\u00e7\u00e3o_infra_tdd",
-      "community": 68,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_1_persist\u00eancia_sqlite_e_tema_no_dom\u00ednio_aplica\u00e7\u00e3o_infra_tdd",
+      "community": 75,
       "norm_label": "1. persistencia sqlite e tema no dominio/aplicacao/infra (tdd)"
     },
     {
       "label": "2. Presentation MVVM e UI MAUI (TDD)",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_2_presentation_mvvm_e_ui_maui_tdd",
-      "community": 68,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_2_presentation_mvvm_e_ui_maui_tdd",
+      "community": 75,
       "norm_label": "2. presentation mvvm e ui maui (tdd)"
     },
     {
       "label": "3. Build Android e Testes E2E (UC06)",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_3_build_android_e_testes_e2e_uc06",
-      "community": 68,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_3_build_android_e_testes_e2e_uc06",
+      "community": 75,
       "norm_label": "3. build android e testes e2e (uc06)"
     },
     {
       "label": "4. Pr\u00e9-PR e Fechamento",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_4_pr\u00e9_pr_e_fechamento",
-      "community": 68,
+      "id": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_4_pr\u00e9_pr_e_fechamento",
+      "community": 75,
       "norm_label": "4. pre-pr e fechamento"
     },
     {
@@ -11604,6 +11604,96 @@
     {
       "label": "spec.md",
       "file_type": "document",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_offline_persistence_and_theme_spec",
+      "community": 68,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "offline-persistence-and-theme Specification",
+      "file_type": "document",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_offline_persistence_and_theme_spec_offline_persistence_and_theme_specification",
+      "community": 68,
+      "norm_label": "offline-persistence-and-theme specification"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_specs_offline_persistence_and_theme_spec_purpose",
+      "community": 68,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_specs_offline_persistence_and_theme_spec_requirements",
+      "community": 68,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Requirement: Persist\u00eancia offline e restaura\u00e7\u00e3o sanitizada em SQLite",
+      "file_type": "document",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
+      "community": 68,
+      "norm_label": "requirement: persistencia offline e restauracao sanitizada em sqlite"
+    },
+    {
+      "label": "Scenario: Persistir e restaurar compara\u00e7\u00e3o completa ap\u00f3s reiniciar",
+      "file_type": "document",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_specs_offline_persistence_and_theme_spec_scenario_persistir_e_restaurar_compara\u00e7\u00e3o_completa_ap\u00f3s_reiniciar",
+      "community": 68,
+      "norm_label": "scenario: persistir e restaurar comparacao completa apos reiniciar"
+    },
+    {
+      "label": "Scenario: Sanitizar estado corrompido ou incompleto ao carregar",
+      "file_type": "document",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_specs_offline_persistence_and_theme_spec_scenario_sanitizar_estado_corrompido_ou_incompleto_ao_carregar",
+      "community": 68,
+      "norm_label": "scenario: sanitizar estado corrompido ou incompleto ao carregar"
+    },
+    {
+      "label": "Requirement: Altern\u00e2ncia e persist\u00eancia de tema claro e escuro",
+      "file_type": "document",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "openspec_specs_offline_persistence_and_theme_spec_requirement_altern\u00e2ncia_e_persist\u00eancia_de_tema_claro_e_escuro",
+      "community": 68,
+      "norm_label": "requirement: alternancia e persistencia de tema claro e escuro"
+    },
+    {
+      "label": "Scenario: Alternar para tema escuro e persistir",
+      "file_type": "document",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_specs_offline_persistence_and_theme_spec_scenario_alternar_para_tema_escuro_e_persistir",
+      "community": 68,
+      "norm_label": "scenario: alternar para tema escuro e persistir"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
       "source_file": "openspec/specs/price-comparison-ranking/spec.md",
       "source_location": "L1",
       "_origin": "ast",
@@ -11819,7 +11909,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc06_persistencia_sqlite_tema_src",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "confidence_score": 1.0
     },
     {
@@ -11828,7 +11918,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc06_persistencia_sqlite_tema_tests",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "confidence_score": 1.0
     },
     {
@@ -30186,241 +30276,241 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/design.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/design.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_context",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_context",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/design.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_decisions",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_decisions",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/design.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_goals_non_goals",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_goals_non_goals",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/design.md",
       "source_location": "L30",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_design_risks_trade_offs",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_design_risks_trade_offs",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L15",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L23",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_impact",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_impact",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_what_changes",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_what_changes",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_why",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_why",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L20",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_capabilities",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_modified_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_modified_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/proposal.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_capabilities",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_proposal_new_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_proposal_new_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_added_requirements",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_added_requirements",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L14",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_added_requirements",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_altern\u00e2ncia_e_persist\u00eancia_de_tema_claro_e_escuro",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_altern\u00e2ncia_e_persist\u00eancia_de_tema_claro_e_escuro",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_added_requirements",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_persistir_e_restaurar_compara\u00e7\u00e3o_completa_ap\u00f3s_reiniciar",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_persistir_e_restaurar_compara\u00e7\u00e3o_completa_ap\u00f3s_reiniciar",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_sanitizar_estado_corrompido_ou_incompleto_ao_carregar",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_sanitizar_estado_corrompido_ou_incompleto_ao_carregar",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/specs/offline-persistence-and-theme/spec.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_altern\u00e2ncia_e_persist\u00eancia_de_tema_claro_e_escuro",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_alternar_para_tema_escuro_e_persistir",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_requirement_altern\u00e2ncia_e_persist\u00eancia_de_tema_claro_e_escuro",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_specs_offline_persistence_and_theme_spec_scenario_alternar_para_tema_escuro_e_persistir",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_0_branch",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_0_branch",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_1_persist\u00eancia_sqlite_e_tema_no_dom\u00ednio_aplica\u00e7\u00e3o_infra_tdd",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_1_persist\u00eancia_sqlite_e_tema_no_dom\u00ednio_aplica\u00e7\u00e3o_infra_tdd",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L12",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_2_presentation_mvvm_e_ui_maui_tdd",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_2_presentation_mvvm_e_ui_maui_tdd",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_3_build_android_e_testes_e2e_uc06",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_3_build_android_e_testes_e2e_uc06",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/tasks.md",
       "source_location": "L23",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
-      "target": "openspec_changes_c20261212040300_uc06_persistencia_sqlite_tema_tasks_4_pr\u00e9_pr_e_fechamento",
+      "source": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212040300_uc06_persistencia_sqlite_tema_tasks_4_pr\u00e9_pr_e_fechamento",
       "confidence_score": 1.0
     },
     {
@@ -30726,6 +30816,86 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_specs_offline_persistence_and_theme_spec",
+      "target": "openspec_specs_offline_persistence_and_theme_spec_offline_persistence_and_theme_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_specs_offline_persistence_and_theme_spec_offline_persistence_and_theme_specification",
+      "target": "openspec_specs_offline_persistence_and_theme_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_specs_offline_persistence_and_theme_spec_offline_persistence_and_theme_specification",
+      "target": "openspec_specs_offline_persistence_and_theme_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "openspec_specs_offline_persistence_and_theme_spec_requirements",
+      "target": "openspec_specs_offline_persistence_and_theme_spec_requirement_altern\u00e2ncia_e_persist\u00eancia_de_tema_claro_e_escuro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_specs_offline_persistence_and_theme_spec_requirements",
+      "target": "openspec_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
+      "target": "openspec_specs_offline_persistence_and_theme_spec_scenario_persistir_e_restaurar_compara\u00e7\u00e3o_completa_ap\u00f3s_reiniciar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_specs_offline_persistence_and_theme_spec_requirement_persist\u00eancia_offline_e_restaura\u00e7\u00e3o_sanitizada_em_sqlite",
+      "target": "openspec_specs_offline_persistence_and_theme_spec_scenario_sanitizar_estado_corrompido_ou_incompleto_ao_carregar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/offline-persistence-and-theme/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_specs_offline_persistence_and_theme_spec_requirement_altern\u00e2ncia_e_persist\u00eancia_de_tema_claro_e_escuro",
+      "target": "openspec_specs_offline_persistence_and_theme_spec_scenario_alternar_para_tema_escuro_e_persistir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/specs/price-comparison-ranking/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -30915,5 +31085,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "083e203609419ae123183c1ba19c6ee758a7edc3"
+  "built_at_commit": "6b16e431ab828e3be4164f8cb7e5d6999be4f811"
 }

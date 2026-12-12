@@ -10,6 +10,7 @@ public sealed class TypeSelectionE2ETests : IClassFixture<AppiumSessionFixture>
     public TypeSelectionE2ETests(AppiumSessionFixture fixture)
     {
         _fixture = fixture;
+        _fixture.ResetApp();
     }
 
     [Fact]
@@ -37,11 +38,9 @@ public sealed class TypeSelectionE2ETests : IClassFixture<AppiumSessionFixture>
         _fixture.RestartApp();
 
         var priceEntry = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceEntry.Click();
         priceEntry.SendKeys("590");
 
         var qtyEntry = _fixture.WaitForAccessibilityId("QtyEntry_0");
-        qtyEntry.Click();
         qtyEntry.SendKeys("2");
 
         _fixture.WaitForAccessibilityId("UnitChip_0_kg").Click();

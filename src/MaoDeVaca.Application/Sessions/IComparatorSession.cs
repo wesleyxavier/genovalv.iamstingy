@@ -10,6 +10,7 @@ namespace MaoDeVaca.Application.Sessions;
 public interface IComparatorSession
 {
     ComparisonType CurrentType { get; }
+    PaperMode PaperMode { get; }
     IReadOnlyList<ProductInput> Cards { get; }
     ComparisonResult Result { get; }
     bool CanAdd { get; }
@@ -20,6 +21,7 @@ public interface IComparatorSession
     bool AddCard();
     bool RemoveCard(int id);
     void SetType(ComparisonType type);
+    void SetPaperMode(PaperMode mode);
     void UpdateCard(
         int id,
         int? priceCents = null,

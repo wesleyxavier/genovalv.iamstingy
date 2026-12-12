@@ -240,4 +240,79 @@ public class ComparatorViewModelTests
         Assert.Equal("2º", vm.Cards[1].PositionText);
         Assert.Equal("+26,1% que o vencedor", vm.Cards[1].VerdictText);
     }
+
+    [Fact]
+    public void PaperMode_ShouldBeVisibleOnlyForPapelAndDefaultToCamada()
+    {
+        var vm = CreateRealViewModel();
+
+        Assert.False(vm.IsPaperModeVisible);
+        Assert.True(vm.IsCamadaMode);
+        Assert.False(vm.IsMetroMode);
+
+        vm.SelectTypeCommand.Execute(ComparisonType.Papel);
+
+        Assert.True(vm.IsPaperModeVisible);
+        Assert.True(vm.IsCamadaMode);
+        Assert.False(vm.IsMetroMode);
+        Assert.True(vm.Cards[0].ShowLayersSelector);
+        Assert.True(vm.Cards[1].ShowLayersSelector);
+
+        vm.SelectTypeCommand.Execute(ComparisonType.Comprimento);
+
+        Assert.False(vm.IsPaperModeVisible);
+        Assert.False(vm.Cards[0].ShowLayersSelector);
+    }
+
+    [Fact]
+    public void SetPaperModeCommands_ShouldToggleRankingAndLayersSelectorForPrdExample()
+    {
+        var vm = CreateRealViewModel();
+        vm.SelectTypeCommand.Execute(ComparisonType.Papel);
+
+        vm.Cards[0].PriceText = "2190";
+        vm.Cards[0].Rolls = "12";
+        vm.Cards[0].Meters = "30";
+        vm.Cards[0].SetSimplesCommand.Execute(null);
+
+        vm.Cards[1].PriceText = "1590";
+        vm.Cards[1].Rolls = "4";
+        vm.Cards[1].Meters = "60";
+        vm.Cards[1].SetDuplaCommand.Execute(null);
+
+        Assert.Equal("2º", vm.Cards[0].PositionText);
+        Assert.Equal("R$ 6,08/100 m de camada", vm.Cards[0].PrimaryCostText);
+        Assert.Equal("+83,6% que o vencedor", vm.Cards[0].VerdictText);
+
+        Assert.Equal("1º", vm.Cards[1].PositionText);
+        Assert.Equal("R$ 3,31/100 m de camada", vm.Cards[1].PrimaryCostText);
+        Assert.Equal("R$ 6,63/100 m", vm.Cards[1].SecondaryCostText);
+        Assert.Equal("COMPENSA MAIS!", vm.Cards[1].VerdictText);
+
+        vm.SetMetroModeCommand.Execute(null);
+
+        Assert.False(vm.IsCamadaMode);
+        Assert.True(vm.IsMetroMode);
+        Assert.False(vm.Cards[0].ShowLayersSelector);
+        Assert.False(vm.Cards[1].ShowLayersSelector);
+
+        Assert.Equal("1º", vm.Cards[0].PositionText);
+        Assert.Equal("R$ 6,08/100 m", vm.Cards[0].PrimaryCostText);
+        Assert.Equal("COMPENSA MAIS!", vm.Cards[0].VerdictText);
+
+        Assert.Equal("2º", vm.Cards[1].PositionText);
+        Assert.Equal("R$ 6,63/100 m", vm.Cards[1].PrimaryCostText);
+        Assert.Equal("R$ 3,31/100 m de camada", vm.Cards[1].SecondaryCostText);
+        Assert.Equal("+8,9% que o vencedor", vm.Cards[1].VerdictText);
+
+        vm.SetCamadaModeCommand.Execute(null);
+
+        Assert.True(vm.IsCamadaMode);
+        Assert.True(vm.Cards[0].ShowLayersSelector);
+        Assert.Equal("1º", vm.Cards[1].PositionText);
+
+        vm.SetPaperModeCommand.Execute(PaperMode.Metro);
+        Assert.True(vm.IsMetroMode);
+        Assert.Equal("1º", vm.Cards[0].PositionText);
+    }
 }

@@ -1,4 +1,3 @@
-using MaoDeVaca.Domain.Entities;
 using MaoDeVaca.Domain.Enums;
 
 namespace MaoDeVaca.Domain.Comparison;
@@ -31,7 +30,7 @@ public static class CostRuleRegistry
                 "/m",
                 alwaysSecondaryMultiplier: 100m,
                 alwaysSecondarySuffix: "/100 m"),
-            [ComparisonType.Papel] = new PapelPlaceholderCostRule()
+            [ComparisonType.Papel] = new PapelCostRule()
         };
 
     public static ICostRule Get(ComparisonType type)
@@ -42,14 +41,5 @@ public static class CostRuleRegistry
         }
 
         return rule;
-    }
-
-    private sealed class PapelPlaceholderCostRule : ICostRule
-    {
-        public ComparisonType Type => ComparisonType.Papel;
-
-        public bool IsComplete(ProductInput input) => false;
-
-        public Cost? Compute(ProductInput input, RuleOptions? options = null) => null;
     }
 }

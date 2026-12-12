@@ -49,3 +49,6 @@ build/
 .cxx/
 .externalNativeBuild/
 out/
+
+# MVP web (Angular) fora do grafo
+mvp/

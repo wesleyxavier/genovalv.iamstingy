@@ -288,4 +288,61 @@ public class ComparatorSessionTests
         Assert.Equal("m", session.Cards[2].Unit);
         Assert.Equal(1, session.Cards[2].Layers);
     }
+
+    [Fact]
+    public void Result_WhenInitializedWithCompleteSavedCards_ShouldCalculateImmediately()
+    {
+        var saved = new List<ProductInput>
+        {
+            new() { Id = 1, PriceCents = 833, Qty = "700", Unit = "g" },
+            new() { Id = 2, PriceCents = 1200, Qty = "1", Unit = "kg" }
+        };
+        var repoMock = new Mock<IStateRepository>();
+        repoMock.Setup(r => r.LoadComparisonType()).Returns(ComparisonType.Peso);
+        repoMock.Setup(r => r.LoadCards()).Returns(saved);
+
+        var session = new ComparatorSession(repoMock.Object);
+
+        Assert.True(session.Result.Ready);
+        Assert.Equal(2, session.Result.CompleteCount);
+        Assert.Equal(CardStatus.Winner, session.Result.Cards[0].Status);
+        Assert.Equal(CardStatus.Tie, session.Result.Cards[1].Status);
+    }
+
+    [Fact]
+    public void Result_ShouldRecalculateOnUpdateAddRemoveAndSetType()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var session = new ComparatorSession(repoMock.Object);
+
+        Assert.False(session.Result.Ready);
+        Assert.Equal(2, session.Result.Cards.Count);
+
+        session.UpdateCard(session.Cards[0].Id, priceCents: 833, qty: "700", unit: "g");
+        Assert.False(session.Result.Ready);
+        Assert.Equal(1, session.Result.CompleteCount);
+
+        session.UpdateCard(session.Cards[1].Id, priceCents: 1500, qty: "1", unit: "kg");
+        Assert.True(session.Result.Ready);
+        Assert.Equal(CardStatus.Winner, session.Result.Cards[0].Status);
+        Assert.Equal(CardStatus.Worse, session.Result.Cards[1].Status);
+
+        session.AddCard();
+        Assert.Equal(3, session.Result.Cards.Count);
+        Assert.Equal(CardStatus.Pending, session.Result.Cards[2].Status);
+
+        session.UpdateCard(session.Cards[2].Id, priceCents: 1000, qty: "1", unit: "kg");
+        Assert.Equal(1, session.Result.Cards[2].Position);
+        Assert.Equal(2, session.Result.Cards[0].Position);
+        Assert.Equal(3, session.Result.Cards[1].Position);
+
+        session.RemoveCard(session.Cards[2].Id);
+        Assert.Equal(2, session.Result.Cards.Count);
+        Assert.Equal(1, session.Result.Cards[0].Position);
+
+        session.SetType(ComparisonType.Liquido);
+        Assert.False(session.Result.Ready);
+        Assert.Equal(0, session.Result.CompleteCount);
+        Assert.All(session.Result.Cards, c => Assert.Equal(CardStatus.Pending, c.Status));
+    }
 }

@@ -19,7 +19,7 @@
       "source_file": "src",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc02_selecionar_tipo_src",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "community": 7,
       "norm_label": "src"
     },
@@ -79,7 +79,7 @@
       "source_file": "tests",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc02_selecionar_tipo_tests",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "community": 7,
       "norm_label": "tests"
     },
@@ -110,7 +110,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml",
-      "community": 40,
+      "community": 35,
       "norm_label": "app.xaml.cs"
     },
     {
@@ -125,7 +125,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:f1c6472687bcabf7",
-      "community": 5,
+      "community": 35,
       "norm_label": "maodevaca.app"
     },
     {
@@ -141,7 +141,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_maodevaca_app_app",
-      "community": 40,
+      "community": 35,
       "norm_label": "app"
     },
     {
@@ -151,7 +151,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "application",
-      "community": 40,
+      "community": 35,
       "norm_label": "application"
     },
     {
@@ -167,7 +167,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_maodevaca_app_app_createwindow",
-      "community": 40,
+      "community": 35,
       "norm_label": ".createwindow()"
     },
     {
@@ -177,7 +177,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "iactivationstate",
-      "community": 40,
+      "community": 35,
       "norm_label": "iactivationstate"
     },
     {
@@ -187,7 +187,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "window",
-      "community": 40,
+      "community": 35,
       "norm_label": "window"
     },
     {
@@ -197,7 +197,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_appshell",
-      "community": 5,
+      "community": 35,
       "norm_label": "appshell.xaml"
     },
     {
@@ -207,7 +207,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_appshell_shell",
-      "community": 5,
+      "community": 35,
       "norm_label": "shell"
     },
     {
@@ -223,7 +223,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_appshell_xaml_maodevaca_app_appshell",
-      "community": 5,
+      "community": 35,
       "norm_label": "appshell"
     },
     {
@@ -233,7 +233,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_appshell_xaml",
-      "community": 5,
+      "community": 35,
       "norm_label": "appshell.xaml.cs"
     },
     {
@@ -269,7 +269,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mainpage_xaml_maodevaca_app_mainpage",
-      "community": 5,
+      "community": 35,
       "norm_label": "mainpage"
     },
     {
@@ -369,7 +369,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_mainpage_xaml",
-      "community": 5,
+      "community": 35,
       "norm_label": "mainpage.xaml.cs"
     },
     {
@@ -445,7 +445,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram",
-      "community": 20,
+      "community": 35,
       "norm_label": "mauiprogram"
     },
     {
@@ -461,7 +461,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram_createmauiapp",
-      "community": 20,
+      "community": 35,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -471,7 +471,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_cs_mauiapp",
-      "community": 20,
+      "community": 35,
       "norm_label": "mauiapp"
     },
     {
@@ -481,7 +481,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainactivity",
-      "community": 5,
+      "community": 35,
       "norm_label": "mainactivity.cs"
     },
     {
@@ -497,7 +497,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainactivity_maodevaca_app_mainactivity",
-      "community": 5,
+      "community": 35,
       "norm_label": "mainactivity"
     },
     {
@@ -507,7 +507,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "mauiappcompatactivity",
-      "community": 5,
+      "community": 35,
       "norm_label": "mauiappcompatactivity"
     },
     {
@@ -517,7 +517,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication",
-      "community": 20,
+      "community": 35,
       "norm_label": "mainapplication.cs"
     },
     {
@@ -533,7 +533,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication",
-      "community": 20,
+      "community": 35,
       "norm_label": "mainapplication"
     },
     {
@@ -543,7 +543,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "mauiapplication",
-      "community": 20,
+      "community": 35,
       "norm_label": "mauiapplication"
     },
     {
@@ -559,7 +559,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication_createmauiapp",
-      "community": 20,
+      "community": 35,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -569,7 +569,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_cs_mauiapp",
-      "community": 20,
+      "community": 35,
       "norm_label": "mauiapp"
     },
     {
@@ -891,7 +891,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_maodevaca_application_abstractions_istaterepository",
-      "community": 6,
+      "community": 20,
       "norm_label": "istaterepository"
     },
     {
@@ -907,7 +907,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_maodevaca_application_abstractions_istaterepository_loadcards",
-      "community": 21,
+      "community": 20,
       "norm_label": ".loadcards()"
     },
     {
@@ -917,7 +917,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_cs_ireadonlylist",
-      "community": 21,
+      "community": 20,
       "norm_label": "ireadonlylist"
     },
     {
@@ -949,7 +949,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_maodevaca_application_abstractions_istaterepository_loadcomparisontype",
-      "community": 6,
+      "community": 20,
       "norm_label": ".loadcomparisontype()"
     },
     {
@@ -965,7 +965,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_maodevaca_application_abstractions_istaterepository_savecomparisontype",
-      "community": 6,
+      "community": 20,
       "norm_label": ".savecomparisontype()"
     },
     {
@@ -981,7 +981,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_maodevaca_application_abstractions_istaterepository_loadthememode",
-      "community": 6,
+      "community": 20,
       "norm_label": ".loadthememode()"
     },
     {
@@ -997,7 +997,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_maodevaca_application_abstractions_istaterepository_savethememode",
-      "community": 6,
+      "community": 20,
       "norm_label": ".savethememode()"
     },
     {
@@ -1053,12 +1053,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s162"
+          "s168"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession_maodevaca_application_sessions_comparatorsession",
-      "community": 21,
+      "community": 20,
       "norm_label": "comparatorsession"
     },
     {
@@ -1068,7 +1068,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession_cs_list",
-      "community": 21,
+      "community": 20,
       "norm_label": "list"
     },
     {
@@ -1078,7 +1078,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession_cs_int",
-      "community": 21,
+      "community": 20,
       "norm_label": "int"
     },
     {
@@ -1088,7 +1088,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession_cs_ireadonlylist",
-      "community": 21,
+      "community": 20,
       "norm_label": "ireadonlylist"
     },
     {
@@ -1099,12 +1099,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s162"
+          "s168"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession_maodevaca_application_sessions_comparatorsession_initialize",
-      "community": 21,
+      "community": 20,
       "norm_label": ".initialize()"
     },
     {
@@ -1115,7 +1115,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s162"
+          "s168"
         ]
       },
       "_origin": "ast",
@@ -1131,7 +1131,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s162"
+          "s168"
         ]
       },
       "_origin": "ast",
@@ -1147,7 +1147,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s162"
+          "s168"
         ]
       },
       "_origin": "ast",
@@ -1163,7 +1163,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s162"
+          "s168"
         ]
       },
       "_origin": "ast",
@@ -1179,7 +1179,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s162"
+          "s168"
         ]
       },
       "_origin": "ast",
@@ -1195,12 +1195,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s162"
+          "s168"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_comparatorsession_maodevaca_application_sessions_comparatorsession_createemptycard",
-      "community": 21,
+      "community": 20,
       "norm_label": ".createemptycard()"
     },
     {
@@ -1221,7 +1221,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -1247,7 +1247,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -1263,7 +1263,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -1279,7 +1279,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -1295,7 +1295,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -1311,7 +1311,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -1327,7 +1327,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Application.Sessions",
         "scope_chain": [
-          "s64"
+          "s67"
         ]
       },
       "_origin": "ast",
@@ -1414,7 +1414,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -1430,7 +1430,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -1446,7 +1446,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -1482,7 +1482,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -1497,7 +1497,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_entities_productinput",
-      "community": 21,
+      "community": 20,
       "norm_label": "productinput.cs"
     },
     {
@@ -1528,7 +1528,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_entities_productinput_maodevaca_domain_entities_productinput",
-      "community": 21,
+      "community": 20,
       "norm_label": "productinput"
     },
     {
@@ -1538,7 +1538,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_appthememode",
-      "community": 6,
+      "community": 20,
       "norm_label": "appthememode.cs"
     },
     {
@@ -1569,7 +1569,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_appthememode_maodevaca_domain_enums_appthememode",
-      "community": 6,
+      "community": 20,
       "norm_label": "appthememode"
     },
     {
@@ -1605,7 +1605,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_comparisontype",
-      "community": 6,
+      "community": 20,
       "norm_label": "comparisontype.cs"
     },
     {
@@ -1621,7 +1621,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_comparisontype_maodevaca_domain_enums_comparisontype",
-      "community": 6,
+      "community": 20,
       "norm_label": "comparisontype"
     },
     {
@@ -1683,7 +1683,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain.Formatting",
         "scope_chain": [
-          "s29"
+          "s31"
         ]
       },
       "_origin": "ast",
@@ -1709,7 +1709,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain.Formatting",
         "scope_chain": [
-          "s29"
+          "s31"
         ]
       },
       "_origin": "ast",
@@ -1725,7 +1725,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain.Formatting",
         "scope_chain": [
-          "s29"
+          "s31"
         ]
       },
       "_origin": "ast",
@@ -1993,7 +1993,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository",
-      "community": 6,
+      "community": 20,
       "norm_label": "inmemorystaterepository"
     },
     {
@@ -2003,7 +2003,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_cs_list",
-      "community": 6,
+      "community": 20,
       "norm_label": "list"
     },
     {
@@ -2019,7 +2019,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadcards",
-      "community": 21,
+      "community": 20,
       "norm_label": ".loadcards()"
     },
     {
@@ -2029,7 +2029,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_cs_ireadonlylist",
-      "community": 21,
+      "community": 20,
       "norm_label": "ireadonlylist"
     },
     {
@@ -2045,7 +2045,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savecards",
-      "community": 21,
+      "community": 20,
       "norm_label": ".savecards()"
     },
     {
@@ -2061,7 +2061,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadcomparisontype",
-      "community": 6,
+      "community": 20,
       "norm_label": ".loadcomparisontype()"
     },
     {
@@ -2077,7 +2077,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savecomparisontype",
-      "community": 6,
+      "community": 20,
       "norm_label": ".savecomparisontype()"
     },
     {
@@ -2093,7 +2093,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadthememode",
-      "community": 6,
+      "community": 20,
       "norm_label": ".loadthememode()"
     },
     {
@@ -2109,7 +2109,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savethememode",
-      "community": 6,
+      "community": 20,
       "norm_label": ".savethememode()"
     },
     {
@@ -2175,7 +2175,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s210"
+          "s217"
         ]
       },
       "_origin": "ast",
@@ -2221,7 +2221,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s210"
+          "s217"
         ]
       },
       "_origin": "ast",
@@ -2247,7 +2247,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s210"
+          "s217"
         ]
       },
       "_origin": "ast",
@@ -2263,7 +2263,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s210"
+          "s217"
         ]
       },
       "_origin": "ast",
@@ -2289,7 +2289,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s210"
+          "s217"
         ]
       },
       "_origin": "ast",
@@ -2315,7 +2315,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s110"
+          "s114"
         ]
       },
       "_origin": "ast",
@@ -2351,7 +2351,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s110"
+          "s114"
         ]
       },
       "_origin": "ast",
@@ -2387,7 +2387,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s240"
+          "s248"
         ]
       },
       "_origin": "ast",
@@ -2403,12 +2403,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s240"
+          "s248"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel",
-      "community": 23,
+      "community": 6,
       "norm_label": "productcardviewmodel"
     },
     {
@@ -2418,7 +2418,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_action",
-      "community": 23,
+      "community": 6,
       "norm_label": "action"
     },
     {
@@ -2428,7 +2428,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_bool",
-      "community": 23,
+      "community": 6,
       "norm_label": "bool"
     },
     {
@@ -2438,7 +2438,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_int",
-      "community": 23,
+      "community": 6,
       "norm_label": "int"
     },
     {
@@ -2448,7 +2448,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_string",
-      "community": 23,
+      "community": 6,
       "norm_label": "string"
     },
     {
@@ -2458,7 +2458,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_observablecollection",
-      "community": 23,
+      "community": 6,
       "norm_label": "observablecollection"
     },
     {
@@ -2469,7 +2469,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s240"
+          "s248"
         ]
       },
       "_origin": "ast",
@@ -2485,12 +2485,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s240"
+          "s248"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_onindexchanged",
-      "community": 23,
+      "community": 6,
       "norm_label": ".onindexchanged()"
     },
     {
@@ -2501,12 +2501,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s240"
+          "s248"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_remove",
-      "community": 23,
+      "community": 6,
       "norm_label": ".remove()"
     },
     {
@@ -2516,7 +2516,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_relaycommand",
-      "community": 23,
+      "community": 6,
       "norm_label": "relaycommand"
     },
     {
@@ -2527,12 +2527,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s240"
+          "s248"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_selectunit",
-      "community": 23,
+      "community": 6,
       "norm_label": ".selectunit()"
     },
     {
@@ -2542,7 +2542,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel",
-      "community": 23,
+      "community": 6,
       "norm_label": "unitoptionviewmodel.cs"
     },
     {
@@ -2553,12 +2553,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s80"
+          "s83"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_maodevaca_presentation_viewmodels_unitoptionviewmodel",
-      "community": 23,
+      "community": 6,
       "norm_label": "unitoptionviewmodel"
     },
     {
@@ -2568,7 +2568,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_action",
-      "community": 23,
+      "community": 6,
       "norm_label": "action"
     },
     {
@@ -2578,7 +2578,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_int",
-      "community": 23,
+      "community": 6,
       "norm_label": "int"
     },
     {
@@ -2588,7 +2588,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_bool",
-      "community": 23,
+      "community": 6,
       "norm_label": "bool"
     },
     {
@@ -2599,12 +2599,12 @@
       "metadata": {
         "namespace": "MaoDeVaca.Presentation.ViewModels",
         "scope_chain": [
-          "s80"
+          "s83"
         ]
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_maodevaca_presentation_viewmodels_unitoptionviewmodel_select",
-      "community": 23,
+      "community": 6,
       "norm_label": ".select()"
     },
     {
@@ -2614,7 +2614,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_relaycommand",
-      "community": 23,
+      "community": 6,
       "norm_label": "relaycommand"
     },
     {
@@ -3506,7 +3506,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s55"
+          "s58"
         ]
       },
       "_origin": "ast",
@@ -3522,7 +3522,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s55"
+          "s58"
         ]
       },
       "_origin": "ast",
@@ -3548,7 +3548,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s55"
+          "s58"
         ]
       },
       "_origin": "ast",
@@ -3584,7 +3584,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s55"
+          "s58"
         ]
       },
       "_origin": "ast",
@@ -3610,7 +3610,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -3626,7 +3626,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -3652,7 +3652,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -3668,7 +3668,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -3694,7 +3694,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s36"
+          "s38"
         ]
       },
       "_origin": "ast",
@@ -3710,7 +3710,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s36"
+          "s38"
         ]
       },
       "_origin": "ast",
@@ -3746,7 +3746,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s36"
+          "s38"
         ]
       },
       "_origin": "ast",
@@ -5419,310 +5419,310 @@
     {
       "label": "design.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design",
-      "community": 41,
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design",
+      "community": 40,
       "norm_label": "design.md"
     },
     {
       "label": "Design",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_design",
-      "community": 41,
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_design",
+      "community": 40,
       "norm_label": "design"
     },
     {
       "label": "Context",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/design.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_context",
-      "community": 41,
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_context",
+      "community": 40,
       "norm_label": "context"
     },
     {
       "label": "Goals / Non-Goals",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/design.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_goals_non_goals",
-      "community": 41,
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_goals_non_goals",
+      "community": 40,
       "norm_label": "goals / non-goals"
     },
     {
       "label": "Decisions",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/design.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_decisions",
-      "community": 41,
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_decisions",
+      "community": 40,
       "norm_label": "decisions"
     },
     {
       "label": "Risks / Trade-offs",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/design.md",
       "source_location": "L29",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_risks_trade_offs",
-      "community": 41,
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_risks_trade_offs",
+      "community": 40,
       "norm_label": "risks / trade-offs"
     },
     {
       "label": "proposal.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal",
       "community": 38,
       "norm_label": "proposal.md"
     },
     {
       "label": "Proposal",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
       "community": 38,
       "norm_label": "proposal"
     },
     {
       "label": "Why",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_why",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_why",
       "community": 38,
       "norm_label": "why"
     },
     {
       "label": "What Changes",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_what_changes",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_what_changes",
       "community": 38,
       "norm_label": "what changes"
     },
     {
       "label": "Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L15",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_capabilities",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_capabilities",
       "community": 38,
       "norm_label": "capabilities"
     },
     {
       "label": "New Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_new_capabilities",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_new_capabilities",
       "community": 38,
       "norm_label": "new capabilities"
     },
     {
       "label": "Modified Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_modified_capabilities",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_modified_capabilities",
       "community": 38,
       "norm_label": "modified capabilities"
     },
     {
       "label": "Impact",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_impact",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_impact",
       "community": 38,
       "norm_label": "impact"
     },
     {
       "label": "spec.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec",
       "community": 36,
       "norm_label": "spec.md"
     },
     {
       "label": "ADDED Requirements",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_added_requirements",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_added_requirements",
       "community": 36,
       "norm_label": "added requirements"
     },
     {
       "label": "Requirement: Exibi\u00e7\u00e3o e sele\u00e7\u00e3o dos cinco tipos de compara\u00e7\u00e3o",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_exibi\u00e7\u00e3o_e_sele\u00e7\u00e3o_dos_cinco_tipos_de_compara\u00e7\u00e3o",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_exibi\u00e7\u00e3o_e_sele\u00e7\u00e3o_dos_cinco_tipos_de_compara\u00e7\u00e3o",
       "community": 36,
       "norm_label": "requirement: exibicao e selecao dos cinco tipos de comparacao"
     },
     {
       "label": "Scenario: Estado inicial do seletor de tipos",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_estado_inicial_do_seletor_de_tipos",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_estado_inicial_do_seletor_de_tipos",
       "community": 36,
       "norm_label": "scenario: estado inicial do seletor de tipos"
     },
     {
       "label": "Requirement: Adapta\u00e7\u00e3o de unidades e campos conforme o tipo selecionado",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
       "community": 36,
       "norm_label": "requirement: adaptacao de unidades e campos conforme o tipo selecionado"
     },
     {
       "label": "Scenario: Alternar para L\u00edquido e depois Unidade e Comprimento",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_alternar_para_l\u00edquido_e_depois_unidade_e_comprimento",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_alternar_para_l\u00edquido_e_depois_unidade_e_comprimento",
       "community": 36,
       "norm_label": "scenario: alternar para liquido e depois unidade e comprimento"
     },
     {
       "label": "Scenario: Alternar para Papel higi\u00eanico",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_alternar_para_papel_higi\u00eanico",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_alternar_para_papel_higi\u00eanico",
       "community": 36,
       "norm_label": "scenario: alternar para papel higienico"
     },
     {
       "label": "Requirement: Preserva\u00e7\u00e3o de pre\u00e7o e limpeza de medidas ao trocar de tipo",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
       "community": 36,
       "norm_label": "requirement: preservacao de preco e limpeza de medidas ao trocar de tipo"
     },
     {
       "label": "Scenario: Trocar de Peso para L\u00edquido com cart\u00e3o preenchido",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L24",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_trocar_de_peso_para_l\u00edquido_com_cart\u00e3o_preenchido",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_trocar_de_peso_para_l\u00edquido_com_cart\u00e3o_preenchido",
       "community": 36,
       "norm_label": "scenario: trocar de peso para liquido com cartao preenchido"
     },
     {
       "label": "Scenario: Selecionar novamente o tipo j\u00e1 ativo",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L28",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_selecionar_novamente_o_tipo_j\u00e1_ativo",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_selecionar_novamente_o_tipo_j\u00e1_ativo",
       "community": 36,
       "norm_label": "scenario: selecionar novamente o tipo ja ativo"
     },
     {
       "label": "tasks.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks",
       "community": 39,
       "norm_label": "tasks.md"
     },
     {
       "label": "Tasks",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
       "community": 39,
       "norm_label": "tasks"
     },
     {
       "label": "0. Branch",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_0_branch",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_0_branch",
       "community": 39,
       "norm_label": "0. branch"
     },
     {
       "label": "1. Dom\u00ednio e Aplica\u00e7\u00e3o (TDD)",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_1_dom\u00ednio_e_aplica\u00e7\u00e3o_tdd",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_1_dom\u00ednio_e_aplica\u00e7\u00e3o_tdd",
       "community": 39,
       "norm_label": "1. dominio e aplicacao (tdd)"
     },
     {
       "label": "2. Presentation MVVM e UI MAUI (TDD)",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_2_presentation_mvvm_e_ui_maui_tdd",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_2_presentation_mvvm_e_ui_maui_tdd",
       "community": 39,
       "norm_label": "2. presentation mvvm e ui maui (tdd)"
     },
     {
       "label": "3. Build Android e Testes E2E (UC02)",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_3_build_android_e_testes_e2e_uc02",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_3_build_android_e_testes_e2e_uc02",
       "community": 39,
       "norm_label": "3. build android e testes e2e (uc02)"
     },
     {
       "label": "4. Pr\u00e9-PR e Fechamento",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_4_pr\u00e9_pr_e_fechamento",
+      "id": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_4_pr\u00e9_pr_e_fechamento",
       "community": 39,
       "norm_label": "4. pre-pr e fechamento"
     },
@@ -5845,6 +5845,126 @@
       "id": "openspec_specs_card_management_spec_scenario_impedir_remo\u00e7\u00e3o_abaixo_do_m\u00ednimo",
       "community": 27,
       "norm_label": "scenario: impedir remocao abaixo do minimo"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec",
+      "community": 23,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "comparison-type-selection Specification",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec_comparison_type_selection_specification",
+      "community": 23,
+      "norm_label": "comparison-type-selection specification"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec_purpose",
+      "community": 23,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec_requirements",
+      "community": 23,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Requirement: Exibi\u00e7\u00e3o e sele\u00e7\u00e3o dos cinco tipos de compara\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec_requirement_exibi\u00e7\u00e3o_e_sele\u00e7\u00e3o_dos_cinco_tipos_de_compara\u00e7\u00e3o",
+      "community": 23,
+      "norm_label": "requirement: exibicao e selecao dos cinco tipos de comparacao"
+    },
+    {
+      "label": "Scenario: Estado inicial do seletor de tipos",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec_scenario_estado_inicial_do_seletor_de_tipos",
+      "community": 23,
+      "norm_label": "scenario: estado inicial do seletor de tipos"
+    },
+    {
+      "label": "Requirement: Adapta\u00e7\u00e3o de unidades e campos conforme o tipo selecionado",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
+      "community": 23,
+      "norm_label": "requirement: adaptacao de unidades e campos conforme o tipo selecionado"
+    },
+    {
+      "label": "Scenario: Alternar para L\u00edquido e depois Unidade e Comprimento",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec_scenario_alternar_para_l\u00edquido_e_depois_unidade_e_comprimento",
+      "community": 23,
+      "norm_label": "scenario: alternar para liquido e depois unidade e comprimento"
+    },
+    {
+      "label": "Scenario: Alternar para Papel higi\u00eanico",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec_scenario_alternar_para_papel_higi\u00eanico",
+      "community": 23,
+      "norm_label": "scenario: alternar para papel higienico"
+    },
+    {
+      "label": "Requirement: Preserva\u00e7\u00e3o de pre\u00e7o e limpeza de medidas ao trocar de tipo",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
+      "community": 23,
+      "norm_label": "requirement: preservacao de preco e limpeza de medidas ao trocar de tipo"
+    },
+    {
+      "label": "Scenario: Trocar de Peso para L\u00edquido com cart\u00e3o preenchido",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec_scenario_trocar_de_peso_para_l\u00edquido_com_cart\u00e3o_preenchido",
+      "community": 23,
+      "norm_label": "scenario: trocar de peso para liquido com cartao preenchido"
+    },
+    {
+      "label": "Scenario: Selecionar novamente o tipo j\u00e1 ativo",
+      "file_type": "document",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "openspec_specs_comparison_type_selection_spec_scenario_selecionar_novamente_o_tipo_j\u00e1_ativo",
+      "community": 23,
+      "norm_label": "scenario: selecionar novamente o tipo ja ativo"
     }
   ],
   "links": [
@@ -5854,7 +5974,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc02_selecionar_tipo_src",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "confidence_score": 1.0
     },
     {
@@ -5863,7 +5983,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc02_selecionar_tipo_tests",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "confidence_score": 1.0
     },
     {
@@ -13505,271 +13625,271 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/design.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_design",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_design",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/design.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_design",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_context",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_context",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/design.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_design",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_decisions",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_decisions",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/design.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_design",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_goals_non_goals",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_goals_non_goals",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/design.md",
       "source_location": "L29",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_design",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_design_risks_trade_offs",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_design_risks_trade_offs",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L15",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L23",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_impact",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_impact",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_what_changes",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_what_changes",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_why",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_why",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L20",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_capabilities",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_modified_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_modified_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/proposal.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_capabilities",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_proposal_new_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_proposal_new_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_added_requirements",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_added_requirements",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_added_requirements",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_added_requirements",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_exibi\u00e7\u00e3o_e_sele\u00e7\u00e3o_dos_cinco_tipos_de_compara\u00e7\u00e3o",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_exibi\u00e7\u00e3o_e_sele\u00e7\u00e3o_dos_cinco_tipos_de_compara\u00e7\u00e3o",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L21",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_added_requirements",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_exibi\u00e7\u00e3o_e_sele\u00e7\u00e3o_dos_cinco_tipos_de_compara\u00e7\u00e3o",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_estado_inicial_do_seletor_de_tipos",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_exibi\u00e7\u00e3o_e_sele\u00e7\u00e3o_dos_cinco_tipos_de_compara\u00e7\u00e3o",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_estado_inicial_do_seletor_de_tipos",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L13",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_alternar_para_l\u00edquido_e_depois_unidade_e_comprimento",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_alternar_para_l\u00edquido_e_depois_unidade_e_comprimento",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_alternar_para_papel_higi\u00eanico",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_alternar_para_papel_higi\u00eanico",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L28",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_selecionar_novamente_o_tipo_j\u00e1_ativo",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_selecionar_novamente_o_tipo_j\u00e1_ativo",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/specs/comparison-type-selection/spec.md",
       "source_location": "L24",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_trocar_de_peso_para_l\u00edquido_com_cart\u00e3o_preenchido",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_specs_comparison_type_selection_spec_scenario_trocar_de_peso_para_l\u00edquido_com_cart\u00e3o_preenchido",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_0_branch",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_0_branch",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_1_dom\u00ednio_e_aplica\u00e7\u00e3o_tdd",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_1_dom\u00ednio_e_aplica\u00e7\u00e3o_tdd",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L12",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_2_presentation_mvvm_e_ui_maui_tdd",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_2_presentation_mvvm_e_ui_maui_tdd",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_3_build_android_e_testes_e2e_uc02",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_3_build_android_e_testes_e2e_uc02",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212031800-uc02-selecionar-tipo/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212031800-uc02-selecionar-tipo/tasks.md",
       "source_location": "L23",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
-      "target": "openspec_changes_c20261212031800_uc02_selecionar_tipo_tasks_4_pr\u00e9_pr_e_fechamento",
+      "source": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212031800_uc02_selecionar_tipo_tasks_4_pr\u00e9_pr_e_fechamento",
       "confidence_score": 1.0
     },
     {
@@ -13881,8 +14001,118 @@
       "source": "openspec_specs_card_management_spec_requirement_remo\u00e7\u00e3o_segura_mantendo_m\u00ednimo_de_2_cart\u00f5es",
       "target": "openspec_specs_card_management_spec_scenario_remover_cart\u00e3o_na_3a_posi\u00e7\u00e3o",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_specs_comparison_type_selection_spec",
+      "target": "openspec_specs_comparison_type_selection_spec_comparison_type_selection_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_specs_comparison_type_selection_spec_comparison_type_selection_specification",
+      "target": "openspec_specs_comparison_type_selection_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_specs_comparison_type_selection_spec_comparison_type_selection_specification",
+      "target": "openspec_specs_comparison_type_selection_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_specs_comparison_type_selection_spec_requirements",
+      "target": "openspec_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_specs_comparison_type_selection_spec_requirements",
+      "target": "openspec_specs_comparison_type_selection_spec_requirement_exibi\u00e7\u00e3o_e_sele\u00e7\u00e3o_dos_cinco_tipos_de_compara\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "openspec_specs_comparison_type_selection_spec_requirements",
+      "target": "openspec_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_specs_comparison_type_selection_spec_requirement_exibi\u00e7\u00e3o_e_sele\u00e7\u00e3o_dos_cinco_tipos_de_compara\u00e7\u00e3o",
+      "target": "openspec_specs_comparison_type_selection_spec_scenario_estado_inicial_do_seletor_de_tipos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
+      "target": "openspec_specs_comparison_type_selection_spec_scenario_alternar_para_l\u00edquido_e_depois_unidade_e_comprimento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_specs_comparison_type_selection_spec_requirement_adapta\u00e7\u00e3o_de_unidades_e_campos_conforme_o_tipo_selecionado",
+      "target": "openspec_specs_comparison_type_selection_spec_scenario_alternar_para_papel_higi\u00eanico",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "openspec_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
+      "target": "openspec_specs_comparison_type_selection_spec_scenario_selecionar_novamente_o_tipo_j\u00e1_ativo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/comparison-type-selection/spec.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "openspec_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
+      "target": "openspec_specs_comparison_type_selection_spec_scenario_trocar_de_peso_para_l\u00edquido_com_cart\u00e3o_preenchido",
+      "confidence_score": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "8a7f5f966c996fdd5bc11c1a9511cb1f61b0f884"
+  "built_at_commit": "816c8c189e15c407c01bd70c88e533a73af2e0f9"
 }

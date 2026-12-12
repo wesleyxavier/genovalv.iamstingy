@@ -1,3 +1,4 @@
+using MaoDeVaca.Domain.Comparison;
 using MaoDeVaca.Domain.Entities;
 using MaoDeVaca.Domain.Enums;
 using MaoDeVaca.Presentation.ViewModels;
@@ -146,6 +147,101 @@ public class ProductCardViewModelTests
         Assert.Equal("QtyEntry_1", vm.QtyAutomationId);
         Assert.Equal("RollsEntry_1", vm.RollsAutomationId);
         Assert.Equal("MetersEntry_1", vm.MetersAutomationId);
+        Assert.Equal("CardPosition_1", vm.CardPositionAutomationId);
+        Assert.Equal("CardPrimaryCost_1", vm.CardPrimaryCostAutomationId);
+        Assert.Equal("CardSecondaryCost_1", vm.CardSecondaryCostAutomationId);
+        Assert.Equal("CardVerdict_1", vm.CardVerdictAutomationId);
+        Assert.Equal("CardHint_1", vm.CardHintAutomationId);
         Assert.Equal(["UnitChip_1_g", "UnitChip_1_kg"], vm.UnitOptions.Select(u => u.AutomationId).ToArray());
+    }
+
+    [Fact]
+    public void RankingProperties_WhenNotReady_ShouldShowDotAndHint()
+    {
+        var vm = new ProductCardViewModel(id: 1, index: 0, canRemove: false, onRemove: _ => { });
+
+        Assert.Equal("CardPosition_0", vm.CardPositionAutomationId);
+        Assert.Equal("CardPrimaryCost_0", vm.CardPrimaryCostAutomationId);
+        Assert.Equal("CardSecondaryCost_0", vm.CardSecondaryCostAutomationId);
+        Assert.Equal("CardVerdict_0", vm.CardVerdictAutomationId);
+        Assert.Equal("CardHint_0", vm.CardHintAutomationId);
+
+        Assert.False(vm.IsReady);
+        Assert.False(vm.IsReadyWithCost);
+        Assert.True(vm.ShowHint);
+        Assert.Equal("•", vm.PositionText);
+        Assert.False(vm.IsWinner);
+        Assert.False(vm.IsTie);
+        Assert.False(vm.HasSecondaryCost);
+        Assert.Equal(string.Empty, vm.PrimaryCostText);
+        Assert.Equal(string.Empty, vm.SecondaryCostText);
+        Assert.Equal(string.Empty, vm.VerdictText);
+        Assert.Equal("Preencha os campos", vm.HintText);
+    }
+
+    [Fact]
+    public void RankingProperties_WhenWinnerTieWorseAndPending_ShouldFormatCorrectly()
+    {
+        var vm = new ProductCardViewModel(id: 1, index: 0, canRemove: false, onRemove: _ => { });
+        var model = new ProductInput { Id = 1, PriceCents = 833, Qty = "700", Unit = "g" };
+
+        var winnerResult = new CardResult(
+            1,
+            CardStatus.Winner,
+            1,
+            new Cost(new CostLine(11.9m, "/kg"), new CostLine(1.19m, "/100g")),
+            0m);
+
+        vm.SyncFromModel(model, ComparisonType.Peso, winnerResult, comparisonReady: true);
+
+        Assert.True(vm.IsReady);
+        Assert.True(vm.IsReadyWithCost);
+        Assert.False(vm.ShowHint);
+        Assert.Equal("1º", vm.PositionText);
+        Assert.True(vm.IsWinner);
+        Assert.False(vm.IsTie);
+        Assert.Equal("R$ 11,90/kg", vm.PrimaryCostText);
+        Assert.Equal("R$ 1,19/100g", vm.SecondaryCostText);
+        Assert.True(vm.HasSecondaryCost);
+        Assert.Equal("COMPENSA MAIS!", vm.VerdictText);
+
+        var tieResult = new CardResult(
+            1,
+            CardStatus.Tie,
+            2,
+            new Cost(new CostLine(12m, "/kg"), null),
+            0.84m);
+
+        vm.SyncFromModel(model, ComparisonType.Peso, tieResult, comparisonReady: true);
+
+        Assert.Equal("2º", vm.PositionText);
+        Assert.False(vm.IsWinner);
+        Assert.True(vm.IsTie);
+        Assert.False(vm.HasSecondaryCost);
+        Assert.Equal(string.Empty, vm.SecondaryCostText);
+        Assert.Equal("EMPATADO", vm.VerdictText);
+
+        var worseResult = new CardResult(
+            1,
+            CardStatus.Worse,
+            3,
+            new Cost(new CostLine(10m, "/kg"), null),
+            5.9322m);
+
+        vm.SyncFromModel(model, ComparisonType.Peso, worseResult, comparisonReady: true);
+
+        Assert.Equal("3º", vm.PositionText);
+        Assert.False(vm.IsWinner);
+        Assert.False(vm.IsTie);
+        Assert.Equal("+5,9% que o vencedor", vm.VerdictText);
+
+        var pendingResult = new CardResult(1, CardStatus.Pending, null, null, null);
+        vm.SyncFromModel(model, ComparisonType.Peso, pendingResult, comparisonReady: true);
+
+        Assert.True(vm.IsReady);
+        Assert.False(vm.IsReadyWithCost);
+        Assert.True(vm.ShowHint);
+        Assert.Equal("•", vm.PositionText);
+        Assert.Equal(string.Empty, vm.VerdictText);
     }
 }

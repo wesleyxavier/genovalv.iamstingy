@@ -6,10 +6,10 @@
 
 ## Delegation Rule (For Parent Agent)
 
-Always pass the absolute path of the current repository in `workspace_path` when calling `delegate_local_executor or hydrogen-executor`.
+Always pass the absolute path of the current repository in `workspace_path` when calling `delegate_local_executor or agent-minimal-executor`.
 
 Sempre que for executar em um workspace filho, use um subagente para delegar a execução, passando o caminho absoluto do repositório atual em `workspace_path`. Isso garante que o subagente tenha contexto completo do ambiente e das dependências necessárias para a execução correta das tarefas
-usando no gemini o comando `hydrogen-executor`, já no claude use `delegate_local_executor` com sonnet 5.5 effort medium.
+usando no gemini o comando `agent-minimal-executor`, já no claude use `delegate_local_executor` com sonnet 5.5 effort medium.
 
 ## Mão de Vaca (genovalv.iamstingy) — Instruções para Agentes de IA
 
@@ -30,9 +30,9 @@ App mobile offline-first que mostra em segundos qual produto compensa mais no co
 | Ação | Comando |
 | ---- | ------- |
 | Imagem | `docker compose build` |
-| Build | A definir (após scaffold — 1ª change) |
-| Testes | A definir (após scaffold — 1ª change) |
-| Executar | A definir (após scaffold — 1ª change) |
+| Build APK | `docker compose run --rm -e USER=root -e LOGNAME=root android-build bash -c "dotnet build src/MaoDeVaca.App/MaoDeVaca.App.csproj -f net11.0-android37 -c Release -r android-arm64 -p:AndroidPackageFormat=apk"` |
+| Testes Unit | `docker compose run --rm -e USER=root -e LOGNAME=root android-build bash -c "dotnet test tests/MaoDeVaca.UnitTests/MaoDeVaca.UnitTests.csproj"` |
+| Testes E2E | `docker compose run --rm -e USER=root -e LOGNAME=root --network androidemulator_default android-build bash -c "dotnet test tests/MaoDeVaca.E2ETests/MaoDeVaca.E2ETests.csproj"` |
 
 ## Regras de operação
 1. **Regra Zero:** nunca presuma. Requisito ambíguo vira pergunta curta ao usuário.

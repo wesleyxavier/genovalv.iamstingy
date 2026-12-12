@@ -480,3 +480,7 @@ google-services.json
 
 worktrees/
 graphify-out/cache/
+mvp/
+
+# Local Netlify folder
+.netlify

@@ -1,0 +1,215 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:MaoDeVaca.Presentation.ViewModels;assembly=MaoDeVaca.Presentation"
+             xmlns:views="clr-namespace:MaoDeVaca.App.Views"
+             x:Class="MaoDeVaca.App.MainPage"
+             x:DataType="vm:ComparatorViewModel"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}">
+
+    <Grid RowDefinitions="Auto,Auto,*,Auto,Auto" Padding="16,20,16,16" RowSpacing="12">
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto" ColumnSpacing="12">
+            <VerticalStackLayout Grid.Column="0" Spacing="4">
+                <Label Text="{Binding BrandTitle}"
+                       AutomationId="BrandTitle"
+                       FontSize="26"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                <Label Text="Compare embalagens em segundos"
+                       FontSize="14"
+                       TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+            </VerticalStackLayout>
+
+            <HorizontalStackLayout Grid.Column="1"
+                                   Spacing="8"
+                                   VerticalOptions="Center">
+                <Button Text="{Binding ThemeButtonText}"
+                        AutomationId="ThemeToggleButton"
+                        SemanticProperties.Hint="{Binding ThemeAccessibilityLabel}"
+                        Command="{Binding ToggleThemeCommand}"
+                        VerticalOptions="Center"
+                        Padding="12,6"
+                        CornerRadius="18"
+                        FontSize="13"
+                        HeightRequest="38"
+                        MinimumHeightRequest="38"
+                        BorderWidth="1"
+                        BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                        TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+
+                <Button Text="Limpar Tudo"
+                        AutomationId="ClearAllButton"
+                        Command="{Binding ClearAllCommand}"
+                        VerticalOptions="Center"
+                        Padding="12,6"
+                        CornerRadius="18"
+                        FontSize="13"
+                        HeightRequest="38"
+                        MinimumHeightRequest="38"
+                        BorderWidth="1"
+                        BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                        TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+            </HorizontalStackLayout>
+        </Grid>
+
+        <VerticalStackLayout Grid.Row="1" Spacing="8">
+            <FlexLayout Wrap="Wrap"
+                        JustifyContent="Start"
+                        AlignItems="Center"
+                        BindableLayout.ItemsSource="{Binding TypeOptions}">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="vm:ComparisonTypeOptionViewModel">
+                        <Button Text="{Binding Label}"
+                                AutomationId="{Binding AutomationId}"
+                                Command="{Binding SelectCommand}"
+                                Margin="0,0,8,8"
+                                Padding="12,6"
+                                CornerRadius="18"
+                                FontSize="13"
+                                HeightRequest="38"
+                                MinimumHeightRequest="38"
+                                BorderWidth="1"
+                                BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                                BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                                TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
+                            <Button.Triggers>
+                                <DataTrigger TargetType="Button"
+                                             Binding="{Binding IsSelected}"
+                                             Value="True">
+                                    <Setter Property="BackgroundColor"
+                                            Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                                    <Setter Property="TextColor"
+                                            Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
+                                    <Setter Property="FontAttributes"
+                                            Value="Bold" />
+                                    <Setter Property="BorderColor"
+                                            Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                                </DataTrigger>
+                            </Button.Triggers>
+                        </Button>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </FlexLayout>
+
+            <HorizontalStackLayout Spacing="8"
+                                   IsVisible="{Binding IsPaperModeVisible}">
+                <Label Text="Comparar por:"
+                       VerticalOptions="Center"
+                       FontSize="13"
+                       TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+                <Button Text="Camada"
+                        AutomationId="PaperModeCamadaButton"
+                        Command="{Binding SetCamadaModeCommand}"
+                        Padding="12,4"
+                        CornerRadius="16"
+                        FontSize="13"
+                        HeightRequest="38"
+                        MinimumHeightRequest="38"
+                        BorderWidth="1"
+                        BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                        TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
+                    <Button.Triggers>
+                        <DataTrigger TargetType="Button"
+                                     Binding="{Binding IsCamadaMode}"
+                                     Value="True">
+                            <Setter Property="BackgroundColor"
+                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                            <Setter Property="TextColor"
+                                    Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
+                            <Setter Property="FontAttributes"
+                                    Value="Bold" />
+                            <Setter Property="BorderColor"
+                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                        </DataTrigger>
+                    </Button.Triggers>
+                </Button>
+                <Button Text="Metro"
+                        AutomationId="PaperModeMetroButton"
+                        Command="{Binding SetMetroModeCommand}"
+                        Padding="12,4"
+                        CornerRadius="16"
+                        FontSize="13"
+                        HeightRequest="38"
+                        MinimumHeightRequest="38"
+                        BorderWidth="1"
+                        BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                        TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
+                    <Button.Triggers>
+                        <DataTrigger TargetType="Button"
+                                     Binding="{Binding IsMetroMode}"
+                                     Value="True">
+                            <Setter Property="BackgroundColor"
+                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                            <Setter Property="TextColor"
+                                    Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
+                            <Setter Property="FontAttributes"
+                                    Value="Bold" />
+                            <Setter Property="BorderColor"
+                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                        </DataTrigger>
+                    </Button.Triggers>
+                </Button>
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+
+        <ScrollView Grid.Row="2">
+            <VerticalStackLayout Spacing="12"
+                                 BindableLayout.ItemsSource="{Binding Cards}">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="vm:ProductCardViewModel">
+                        <views:ProductCardView />
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Button Grid.Row="3"
+                Text="Adicionar produto"
+                AutomationId="AddProductButton"
+                IsVisible="{Binding CanAdd}"
+                IsEnabled="{Binding CanAdd}"
+                Command="{Binding AddCardCommand}"
+                BackgroundColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}"
+                TextColor="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}"
+                FontAttributes="Bold"
+                FontSize="16"
+                CornerRadius="12"
+                HeightRequest="50"
+                HorizontalOptions="Fill" />
+
+        <Border Grid.Row="4"
+                AutomationId="UndoSnackbar"
+                IsVisible="{Binding UndoVisible}"
+                BackgroundColor="{AppThemeBinding Light={StaticResource Gray900}, Dark={StaticResource SurfaceDark}}"
+                Stroke="{AppThemeBinding Light={StaticResource Gray900}, Dark={StaticResource CardBorderDark}}"
+                StrokeThickness="1"
+                StrokeShape="RoundRectangle 12"
+                Padding="14,10">
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                <Label Grid.Column="0"
+                       Text="Cartões limpos"
+                       AutomationId="UndoSnackbarLabel"
+                       TextColor="{StaticResource White}"
+                       FontSize="14"
+                       VerticalOptions="Center" />
+                <Button Grid.Column="1"
+                        Text="Desfazer"
+                        AutomationId="UndoClearButton"
+                        Command="{Binding UndoClearCommand}"
+                        BackgroundColor="Transparent"
+                        TextColor="{StaticResource PrimaryDark}"
+                        FontAttributes="Bold"
+                        FontSize="14"
+                        Padding="8,4"
+                        HeightRequest="36"
+                        MinimumHeightRequest="36" />
+            </Grid>
+        </Border>
+    </Grid>
+
+</ContentPage>

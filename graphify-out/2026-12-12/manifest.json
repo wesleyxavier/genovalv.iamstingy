@@ -1,0 +1,102 @@
+{
+  ".agents/skills/openspec-apply-change/SKILL.md": {
+    "mtime": 1796709268.5290663,
+    "ast_hash": "2a7b642acf041ec0a57971a2918d1024",
+    "semantic_hash": ""
+  },
+  ".agents/skills/openspec-archive-change/SKILL.md": {
+    "mtime": 1796709268.5300653,
+    "ast_hash": "509c9db380153313520562a5d32a81a9",
+    "semantic_hash": ""
+  },
+  ".agents/skills/openspec-explore/SKILL.md": {
+    "mtime": 1796709268.528067,
+    "ast_hash": "6bc7cd130342152b2a76717008ef5219",
+    "semantic_hash": ""
+  },
+  ".agents/skills/openspec-propose/SKILL.md": {
+    "mtime": 1796709268.531064,
+    "ast_hash": "d5cfc66341f894c76f7edff2c9f1d911",
+    "semantic_hash": ""
+  },
+  ".agents/skills/openspec-sync-specs/SKILL.md": {
+    "mtime": 1796709268.5290663,
+    "ast_hash": "45f9c1e24b8933a459211569d8e84b5e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/openspec/SKILL.md": {
+    "mtime": 1796709268.531064,
+    "ast_hash": "f8553b8f6ffd1f8209d8ebdec8899e8f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/openspec/references/answers.md": {
+    "mtime": 1796709268.5320654,
+    "ast_hash": "bc98c42faa8b28130890d8c316f6cbbd",
+    "semantic_hash": ""
+  },
+  ".agents/skills/openspec/references/where-things-stand.md": {
+    "mtime": 1796709268.5320654,
+    "ast_hash": "dc3488faec560d203840f35d98783a51",
+    "semantic_hash": ""
+  },
+  ".claude/skills/openspec-apply-change/SKILL.md": {
+    "mtime": 1796709268.5290663,
+    "ast_hash": "2a7b642acf041ec0a57971a2918d1024",
+    "semantic_hash": ""
+  },
+  ".claude/skills/openspec-archive-change/SKILL.md": {
+    "mtime": 1796709268.5300653,
+    "ast_hash": "509c9db380153313520562a5d32a81a9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/openspec-explore/SKILL.md": {
+    "mtime": 1796709268.528067,
+    "ast_hash": "6bc7cd130342152b2a76717008ef5219",
+    "semantic_hash": ""
+  },
+  ".claude/skills/openspec-propose/SKILL.md": {
+    "mtime": 1796709268.531064,
+    "ast_hash": "d5cfc66341f894c76f7edff2c9f1d911",
+    "semantic_hash": ""
+  },
+  ".claude/skills/openspec-sync-specs/SKILL.md": {
+    "mtime": 1796709268.5290663,
+    "ast_hash": "45f9c1e24b8933a459211569d8e84b5e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/openspec/SKILL.md": {
+    "mtime": 1796709268.531064,
+    "ast_hash": "f8553b8f6ffd1f8209d8ebdec8899e8f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/openspec/references/answers.md": {
+    "mtime": 1796709268.5320654,
+    "ast_hash": "bc98c42faa8b28130890d8c316f6cbbd",
+    "semantic_hash": ""
+  },
+  ".claude/skills/openspec/references/where-things-stand.md": {
+    "mtime": 1796709268.5320654,
+    "ast_hash": "dc3488faec560d203840f35d98783a51",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1797002824.081953,
+    "ast_hash": "610565a056578fa3adbcc21929bb6893",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796762256.130157,
+    "ast_hash": "4f3bba04f9c7b51af9683038803bcc29",
+    "semantic_hash": ""
+  },
+  "docker-compose.yml": {
+    "mtime": 1796709445.7444465,
+    "ast_hash": "e4e90f5929f1dee42e317f97560757f2",
+    "semantic_hash": ""
+  },
+  "openspec/config.yaml": {
+    "mtime": 1796762256.216176,
+    "ast_hash": "d9f38b0296a3cc25aba11c7ceed1005b",
+    "semantic_hash": ""
+  }
+}

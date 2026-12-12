@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:MaoDeVaca.Presentation.ViewModels;assembly=MaoDeVaca.Presentation"
+             x:Class="MaoDeVaca.App.Views.ProductCardView"
+             x:DataType="vm:ProductCardViewModel">
+    <Border Padding="16"
+            StrokeThickness="1"
+            Stroke="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+            BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceLight}, Dark={StaticResource SurfaceDark}}"
+            StrokeShape="RoundRectangle 12">
+        <VerticalStackLayout Spacing="8">
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                <Label Grid.Column="0"
+                       Text="{Binding Label}"
+                       AutomationId="{Binding CardLabelAutomationId}"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light={StaticResource Gray900}, Dark={StaticResource White}}"
+                       VerticalOptions="Center" />
+                <Button Grid.Column="1"
+                        Text="Remover"
+                        AutomationId="{Binding RemoveButtonAutomationId}"
+                        IsVisible="{Binding CanRemove}"
+                        Command="{Binding RemoveCommand}"
+                        BackgroundColor="{StaticResource Danger}"
+                        TextColor="White"
+                        CornerRadius="8"
+                        Padding="12,6"
+                        FontSize="13"
+                        MinimumHeightRequest="36" />
+            </Grid>
+            <Label Text="Informe os dados do produto para comparar."
+                   FontSize="13"
+                   TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+        </VerticalStackLayout>
+    </Border>
+</ContentView>

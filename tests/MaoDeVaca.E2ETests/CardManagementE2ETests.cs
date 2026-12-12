@@ -12,6 +12,7 @@ public sealed class CardManagementE2ETests : IClassFixture<AppiumSessionFixture>
     public CardManagementE2ETests(AppiumSessionFixture fixture)
     {
         _fixture = fixture;
+        _fixture.ResetApp();
     }
 
     [Fact]
@@ -51,8 +52,8 @@ public sealed class CardManagementE2ETests : IClassFixture<AppiumSessionFixture>
         removeC.Click();
         _fixture.WaitUntilAbsent("CardLabel_2");
 
-        Assert.True(_fixture.IsDisplayed("CardLabel_0"));
-        Assert.True(_fixture.IsDisplayed("CardLabel_1"));
+        Assert.True(_fixture.WaitForAccessibilityId("CardLabel_0").Displayed);
+        Assert.True(_fixture.WaitForAccessibilityId("CardLabel_1").Displayed);
         Assert.False(_fixture.IsDisplayed("RemoveCardButton_0"));
         Assert.False(_fixture.IsDisplayed("RemoveCardButton_1"));
         Assert.True(_fixture.WaitForAccessibilityId("AddProductButton").Displayed);

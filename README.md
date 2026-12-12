@@ -13,8 +13,23 @@ Acabar com a conta de cabeça entre embalagens diferentes (700 g vs 1 kg; 12 rol
 docker compose build
 docker compose run --rm -e USER=root -e LOGNAME=root android-build bash -c "dotnet test tests/MaoDeVaca.UnitTests/MaoDeVaca.UnitTests.csproj"
 docker compose run --rm -e USER=root -e LOGNAME=root android-build bash -c "dotnet build src/MaoDeVaca.App/MaoDeVaca.App.csproj -f net11.0-android37 -c Release -r android-arm64 -p:AndroidPackageFormat=apk"
-docker compose run --rm -e USER=root -e LOGNAME=root android-build bash -c "dotnet test tests/MaoDeVaca.E2ETests/MaoDeVaca.E2ETests.csproj"
 ```
+
+### Testes E2E
+O emulador vem de `docker-composes/AndroidEmulator`, fora deste repositório. O serviço `kvm-init` dele é obrigatório.
+
+```bash
+docker compose -f ../../../../../docker-composes/AndroidEmulator/docker-compose.yml up -d
+docker compose run --rm -e USER=root -e LOGNAME=root android-build bash -c "dotnet build src/MaoDeVaca.App/MaoDeVaca.App.csproj -f net11.0-android37 -c Release -r android-x64 -p:AndroidPackageFormat=apk"
+docker cp src/MaoDeVaca.App/bin/Release/net11.0-android37/android-x64/com.genovalv.maodevaca-Signed.apk android-emulator:/tmp/maodevaca.apk
+docker exec android-emulator adb uninstall com.genovalv.maodevaca
+docker run --rm --network androidemulator_default -v "${PWD}:/src" -v maodevaca-nuget:/root/.nuget/packages maodevaca-android-build dotnet test tests/MaoDeVaca.E2ETests/MaoDeVaca.E2ETests.csproj
+```
+
+- Espere o Android terminar o boot (tela inicial em `http://localhost:6080`).
+- O `adb uninstall` falha quando o app não está instalado; ignore o erro.
+- A assinatura de debug muda a cada container, por isso a desinstalação.
+- Os comandos valem no checkout principal. Num worktree, ajuste o `-f` e use `docker compose -p genovalviamstingy run` para reaproveitar o volume do Android SDK.
 
 ## Regras de domínio
 Resumo PRD MVP v1.2 + Fase 1:
@@ -28,4 +43,4 @@ Resumo PRD MVP v1.2 + Fase 1:
 - **Casos de uso entregues (OpenSpec):** UC01 (`card-management`), UC02 (`comparison-type-selection`), UC03 (`price-comparison-ranking`), UC04 (`toilet-paper-comparison`), UC05 (`clear-and-undo`), UC06 (`offline-persistence-and-theme`).
 - **Segurança:** `MaoDeVaca.Infrastructure` fixa as bibliotecas nativas do SQLite em `2.1.14` (`CVE-2025-6965`).
 - **Histórico:** veja [CHANGELOG.md](CHANGELOG.md).
-- **Nota E2E:** a suíte `MaoDeVaca.E2ETests` (`Appium.WebDriver`) exige emulador Android com `/dev/kvm` ou dispositivo físico Android conectado via ADB.
+- **Nota E2E:** a suíte `MaoDeVaca.E2ETests` (`Appium.WebDriver`) exige emulador Android com `/dev/kvm`; veja "Testes E2E".

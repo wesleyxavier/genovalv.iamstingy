@@ -19,7 +19,7 @@
       "source_file": "src",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_fix_crash_preco_v1_0_2_src",
       "community": 7,
       "norm_label": "src"
     },
@@ -79,7 +79,7 @@
       "source_file": "tests",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_fix_crash_preco_v1_0_2_tests",
       "community": 7,
       "norm_label": "tests"
     },
@@ -581,7 +581,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram",
-      "community": 64,
+      "community": 62,
       "norm_label": "mauiprogram.cs"
     },
     {
@@ -597,7 +597,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram",
-      "community": 64,
+      "community": 52,
       "norm_label": "mauiprogram"
     },
     {
@@ -613,7 +613,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram_createmauiapp",
-      "community": 64,
+      "community": 52,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -623,7 +623,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_cs_mauiapp",
-      "community": 64,
+      "community": 52,
       "norm_label": "mauiapp"
     },
     {
@@ -669,7 +669,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication",
-      "community": 64,
+      "community": 52,
       "norm_label": "mainapplication.cs"
     },
     {
@@ -685,7 +685,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication",
-      "community": 64,
+      "community": 52,
       "norm_label": "mainapplication"
     },
     {
@@ -695,7 +695,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "mauiapplication",
-      "community": 64,
+      "community": 52,
       "norm_label": "mauiapplication"
     },
     {
@@ -711,7 +711,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication_createmauiapp",
-      "community": 64,
+      "community": 52,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -721,7 +721,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_cs_mauiapp",
-      "community": 64,
+      "community": 52,
       "norm_label": "mauiapp"
     },
     {
@@ -871,10 +871,26 @@
       "norm_label": "pricetext"
     },
     {
+      "label": ".OnPriceTextChanged()",
+      "file_type": "code",
+      "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml.cs",
+      "source_location": "L11",
+      "metadata": {
+        "namespace": "MaoDeVaca.App.Views",
+        "scope_chain": [
+          "s0"
+        ]
+      },
+      "_origin": "ast",
+      "id": "src_maodevaca_app_views_productcardview_xaml_maodevaca_app_views_productcardview_onpricetextchanged",
+      "community": 26,
+      "norm_label": ".onpricetextchanged()"
+    },
+    {
       "label": "PriceAutomationId",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L84",
+      "source_location": "L85",
       "_origin": "ast",
       "id": "binding_priceautomationid",
       "community": 26,
@@ -884,7 +900,7 @@
       "label": "ShowQuantityInput",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L92",
+      "source_location": "L93",
       "_origin": "ast",
       "id": "binding_showquantityinput",
       "community": 26,
@@ -894,7 +910,7 @@
       "label": "Qty",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L103",
+      "source_location": "L104",
       "_origin": "ast",
       "id": "binding_qty",
       "community": 26,
@@ -904,7 +920,7 @@
       "label": "QtyAutomationId",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L104",
+      "source_location": "L105",
       "_origin": "ast",
       "id": "binding_qtyautomationid",
       "community": 26,
@@ -914,7 +930,7 @@
       "label": "ShowUnitSelector",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L111",
+      "source_location": "L112",
       "_origin": "ast",
       "id": "binding_showunitselector",
       "community": 26,
@@ -924,7 +940,7 @@
       "label": "UnitOptions",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L112",
+      "source_location": "L113",
       "_origin": "ast",
       "id": "binding_unitoptions",
       "community": 26,
@@ -934,7 +950,7 @@
       "label": "AutomationId",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L116",
+      "source_location": "L117",
       "_origin": "ast",
       "id": "src_maodevaca_app_views_productcardview_xaml_binding_automationid",
       "community": 26,
@@ -944,7 +960,7 @@
       "label": "SelectCommand",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L117",
+      "source_location": "L118",
       "_origin": "ast",
       "id": "src_maodevaca_app_views_productcardview_xaml_binding_selectcommand",
       "community": 26,
@@ -954,7 +970,7 @@
       "label": "IsSelected",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L130",
+      "source_location": "L131",
       "_origin": "ast",
       "id": "src_maodevaca_app_views_productcardview_xaml_binding_isselected",
       "community": 26,
@@ -964,7 +980,7 @@
       "label": "IsPaper",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L151",
+      "source_location": "L152",
       "_origin": "ast",
       "id": "binding_ispaper",
       "community": 26,
@@ -974,7 +990,7 @@
       "label": "Rolls",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L161",
+      "source_location": "L162",
       "_origin": "ast",
       "id": "binding_rolls",
       "community": 26,
@@ -984,7 +1000,7 @@
       "label": "RollsAutomationId",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L162",
+      "source_location": "L163",
       "_origin": "ast",
       "id": "binding_rollsautomationid",
       "community": 26,
@@ -994,7 +1010,7 @@
       "label": "Meters",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L177",
+      "source_location": "L178",
       "_origin": "ast",
       "id": "binding_meters",
       "community": 26,
@@ -1004,7 +1020,7 @@
       "label": "MetersAutomationId",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L178",
+      "source_location": "L179",
       "_origin": "ast",
       "id": "binding_metersautomationid",
       "community": 26,
@@ -1014,7 +1030,7 @@
       "label": "ShowLayersSelector",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L187",
+      "source_location": "L188",
       "_origin": "ast",
       "id": "binding_showlayersselector",
       "community": 26,
@@ -1024,7 +1040,7 @@
       "label": "LayersSimplesAutomationId",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L193",
+      "source_location": "L194",
       "_origin": "ast",
       "id": "binding_layerssimplesautomationid",
       "community": 26,
@@ -1034,7 +1050,7 @@
       "label": "SetSimplesCommand",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L194",
+      "source_location": "L195",
       "_origin": "ast",
       "id": "binding_setsimplescommand",
       "community": 26,
@@ -1044,7 +1060,7 @@
       "label": "IsSimples",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L206",
+      "source_location": "L207",
       "_origin": "ast",
       "id": "binding_issimples",
       "community": 26,
@@ -1054,7 +1070,7 @@
       "label": "LayersDuplaAutomationId",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L220",
+      "source_location": "L221",
       "_origin": "ast",
       "id": "binding_layersduplaautomationid",
       "community": 26,
@@ -1064,7 +1080,7 @@
       "label": "SetDuplaCommand",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L221",
+      "source_location": "L222",
       "_origin": "ast",
       "id": "binding_setduplacommand",
       "community": 26,
@@ -1074,7 +1090,7 @@
       "label": "IsDupla",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L233",
+      "source_location": "L234",
       "_origin": "ast",
       "id": "binding_isdupla",
       "community": 26,
@@ -1084,7 +1100,7 @@
       "label": "HintText",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L252",
+      "source_location": "L253",
       "_origin": "ast",
       "id": "binding_hinttext",
       "community": 26,
@@ -1094,7 +1110,7 @@
       "label": "CardHintAutomationId",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L253",
+      "source_location": "L254",
       "_origin": "ast",
       "id": "binding_cardhintautomationid",
       "community": 26,
@@ -1104,7 +1120,7 @@
       "label": "ShowHint",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L254",
+      "source_location": "L255",
       "_origin": "ast",
       "id": "binding_showhint",
       "community": 26,
@@ -1114,7 +1130,7 @@
       "label": "IsReadyWithCost",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L260",
+      "source_location": "L261",
       "_origin": "ast",
       "id": "binding_isreadywithcost",
       "community": 26,
@@ -1124,7 +1140,7 @@
       "label": "PrimaryCostText",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L262",
+      "source_location": "L263",
       "_origin": "ast",
       "id": "binding_primarycosttext",
       "community": 26,
@@ -1134,7 +1150,7 @@
       "label": "CardPrimaryCostAutomationId",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L263",
+      "source_location": "L264",
       "_origin": "ast",
       "id": "binding_cardprimarycostautomationid",
       "community": 26,
@@ -1144,7 +1160,7 @@
       "label": "SecondaryCostText",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L268",
+      "source_location": "L269",
       "_origin": "ast",
       "id": "binding_secondarycosttext",
       "community": 26,
@@ -1154,7 +1170,7 @@
       "label": "CardSecondaryCostAutomationId",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L269",
+      "source_location": "L270",
       "_origin": "ast",
       "id": "binding_cardsecondarycostautomationid",
       "community": 26,
@@ -1164,7 +1180,7 @@
       "label": "HasSecondaryCost",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L270",
+      "source_location": "L271",
       "_origin": "ast",
       "id": "binding_hassecondarycost",
       "community": 26,
@@ -1174,7 +1190,7 @@
       "label": "VerdictText",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L289",
+      "source_location": "L290",
       "_origin": "ast",
       "id": "binding_verdicttext",
       "community": 26,
@@ -1184,7 +1200,7 @@
       "label": "CardVerdictAutomationId",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L290",
+      "source_location": "L291",
       "_origin": "ast",
       "id": "binding_cardverdictautomationid",
       "community": 26,
@@ -1214,6 +1230,16 @@
       "id": "csharp_namespace:04c0b8636312e794",
       "community": 26,
       "norm_label": "maodevaca.app.views"
+    },
+    {
+      "label": "TextChangedEventArgs",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "textchangedeventargs",
+      "community": 26,
+      "norm_label": "textchangedeventargs"
     },
     {
       "label": "IStateRepository.cs",
@@ -1401,7 +1427,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer",
-      "community": 30,
+      "community": 41,
       "norm_label": "iundotimer.cs"
     },
     {
@@ -1417,7 +1443,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer",
-      "community": 30,
+      "community": 41,
       "norm_label": "iundotimer"
     },
     {
@@ -1433,7 +1459,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer_schedule",
-      "community": 30,
+      "community": 41,
       "norm_label": ".schedule()"
     },
     {
@@ -1443,7 +1469,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_cs_timespan",
-      "community": 30,
+      "community": 41,
       "norm_label": "timespan"
     },
     {
@@ -1453,7 +1479,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_cs_action",
-      "community": 30,
+      "community": 41,
       "norm_label": "action"
     },
     {
@@ -1469,7 +1495,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer_cancel",
-      "community": 30,
+      "community": 41,
       "norm_label": ".cancel()"
     },
     {
@@ -1953,7 +1979,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_settype",
-      "community": 77,
+      "community": 56,
       "norm_label": ".settype()"
     },
     {
@@ -2075,7 +2101,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants",
-      "community": 70,
+      "community": 63,
       "norm_label": "comparisonconstants.cs"
     },
     {
@@ -2090,7 +2116,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:f3bb7428d155c2fa",
-      "community": 70,
+      "community": 63,
       "norm_label": "maodevaca.domain"
     },
     {
@@ -2106,7 +2132,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_maodevaca_domain_comparisonconstants",
-      "community": 70,
+      "community": 63,
       "norm_label": "comparisonconstants"
     },
     {
@@ -2116,7 +2142,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_cs_int",
-      "community": 70,
+      "community": 63,
       "norm_label": "int"
     },
     {
@@ -2126,7 +2152,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_cs_decimal",
-      "community": 70,
+      "community": 63,
       "norm_label": "decimal"
     },
     {
@@ -2136,7 +2162,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog",
-      "community": 70,
+      "community": 21,
       "norm_label": "comparisontypecatalog.cs"
     },
     {
@@ -2152,7 +2178,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_maodevaca_domain_unitoption",
-      "community": 70,
+      "community": 21,
       "norm_label": "unitoption"
     },
     {
@@ -2261,7 +2287,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_comparisonengine_maodevaca_domain_comparison_comparisonengine",
-      "community": 41,
+      "community": 20,
       "norm_label": "comparisonengine"
     },
     {
@@ -2271,7 +2297,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_comparisonengine_cs_string",
-      "community": 41,
+      "community": 20,
       "norm_label": "string"
     },
     {
@@ -2287,7 +2313,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_comparisonengine_maodevaca_domain_comparison_comparisonengine_checktypecompatibility",
-      "community": 41,
+      "community": 20,
       "norm_label": ".checktypecompatibility()"
     },
     {
@@ -2297,7 +2323,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "ienumerable",
-      "community": 41,
+      "community": 20,
       "norm_label": "ienumerable"
     },
     {
@@ -2313,7 +2339,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_comparisonengine_maodevaca_domain_comparison_comparisonengine_compare",
-      "community": 41,
+      "community": 20,
       "norm_label": ".compare()"
     },
     {
@@ -2323,7 +2349,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_comparisonengine_cs_ireadonlylist",
-      "community": 41,
+      "community": 20,
       "norm_label": "ireadonlylist"
     },
     {
@@ -2333,7 +2359,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels",
-      "community": 42,
+      "community": 85,
       "norm_label": "costmodels.cs"
     },
     {
@@ -2349,7 +2375,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_costline",
-      "community": 20,
+      "community": 85,
       "norm_label": "costline"
     },
     {
@@ -2381,7 +2407,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_cardresult",
-      "community": 37,
+      "community": 85,
       "norm_label": "cardresult"
     },
     {
@@ -2397,7 +2423,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_comparisonresult",
-      "community": 66,
+      "community": 85,
       "norm_label": "comparisonresult"
     },
     {
@@ -2423,7 +2449,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costruleregistry",
-      "community": 63,
+      "community": 5,
       "norm_label": "costruleregistry.cs"
     },
     {
@@ -2793,7 +2819,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:8ad34920f721a0ac",
-      "community": 63,
+      "community": 5,
       "norm_label": "maodevaca.domain.enums"
     },
     {
@@ -2819,7 +2845,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus",
-      "community": 63,
+      "community": 5,
       "norm_label": "cardstatus.cs"
     },
     {
@@ -2835,7 +2861,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus_maodevaca_domain_enums_cardstatus",
-      "community": 63,
+      "community": 5,
       "norm_label": "cardstatus"
     },
     {
@@ -2845,7 +2871,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_comparisontype",
-      "community": 77,
+      "community": 56,
       "norm_label": "comparisontype.cs"
     },
     {
@@ -2861,7 +2887,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_comparisontype_maodevaca_domain_enums_comparisontype",
-      "community": 77,
+      "community": 56,
       "norm_label": "comparisontype"
     },
     {
@@ -3002,7 +3028,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_formatting_costformatter_maodevaca_domain_formatting_costformatter_formatdiffpct",
-      "community": 41,
+      "community": 20,
       "norm_label": ".formatdiffpct()"
     },
     {
@@ -3132,7 +3158,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_formatting_moneyinputhelper",
-      "community": 65,
+      "community": 37,
       "norm_label": "moneyinputhelper.cs"
     },
     {
@@ -3148,7 +3174,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_formatting_moneyinputhelper_maodevaca_domain_formatting_moneyinputhelper",
-      "community": 65,
+      "community": 37,
       "norm_label": "moneyinputhelper"
     },
     {
@@ -3158,7 +3184,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_formatting_moneyinputhelper_cs_int",
-      "community": 65,
+      "community": 37,
       "norm_label": "int"
     },
     {
@@ -3174,7 +3200,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_formatting_moneyinputhelper_maodevaca_domain_formatting_moneyinputhelper_pricecentsfrominput",
-      "community": 65,
+      "community": 37,
       "norm_label": ".pricecentsfrominput()"
     },
     {
@@ -3190,7 +3216,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_formatting_moneyinputhelper_maodevaca_domain_formatting_moneyinputhelper_formatcentsfield",
-      "community": 65,
+      "community": 37,
       "norm_label": ".formatcentsfield()"
     },
     {
@@ -4265,7 +4291,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_selecttype",
-      "community": 77,
+      "community": 56,
       "norm_label": ".selecttype()"
     },
     {
@@ -4419,7 +4445,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_findcardresult",
-      "community": 66,
+      "community": 85,
       "norm_label": ".findcardresult()"
     },
     {
@@ -4820,7 +4846,7 @@
       "label": "MaoDeVaca.E2ETests",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L6",
+      "source_location": "L9",
       "type": "namespace",
       "metadata": {
         "kind": "csharp_namespace",
@@ -4835,11 +4861,11 @@
       "label": "AppiumSessionFixture",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L11",
+      "source_location": "L14",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s131"
+          "s275"
         ]
       },
       "_origin": "ast",
@@ -4878,14 +4904,30 @@
       "norm_label": "androiddriver"
     },
     {
-      "label": ".RestartApp()",
+      "label": ".ResetApp()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L47",
+      "source_location": "L50",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s131"
+          "s275"
+        ]
+      },
+      "_origin": "ast",
+      "id": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_resetapp",
+      "community": 22,
+      "norm_label": ".resetapp()"
+    },
+    {
+      "label": ".RestartApp()",
+      "file_type": "code",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L58",
+      "metadata": {
+        "namespace": "MaoDeVaca.E2ETests",
+        "scope_chain": [
+          "s275"
         ]
       },
       "_origin": "ast",
@@ -4897,11 +4939,11 @@
       "label": ".WaitForAccessibilityId()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L54",
+      "source_location": "L69",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s131"
+          "s275"
         ]
       },
       "_origin": "ast",
@@ -4923,11 +4965,11 @@
       "label": ".WaitUntilAbsent()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L65",
+      "source_location": "L76",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s131"
+          "s275"
         ]
       },
       "_origin": "ast",
@@ -4939,11 +4981,11 @@
       "label": ".IsDisplayed()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L71",
+      "source_location": "L83",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s131"
+          "s275"
         ]
       },
       "_origin": "ast",
@@ -4955,11 +4997,11 @@
       "label": ".ScrollToAccessibilityId()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L74",
+      "source_location": "L86",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s131"
+          "s275"
         ]
       },
       "_origin": "ast",
@@ -4968,14 +5010,62 @@
       "norm_label": ".scrolltoaccessibilityid()"
     },
     {
-      "label": ".Dispose()",
+      "label": ".ResourceId()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L81",
+      "source_location": "L95",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s131"
+          "s275"
+        ]
+      },
+      "_origin": "ast",
+      "id": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_resourceid",
+      "community": 22,
+      "norm_label": ".resourceid()"
+    },
+    {
+      "label": ".FindVisible()",
+      "file_type": "code",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L97",
+      "metadata": {
+        "namespace": "MaoDeVaca.E2ETests",
+        "scope_chain": [
+          "s275"
+        ]
+      },
+      "_origin": "ast",
+      "id": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_findvisible",
+      "community": 22,
+      "norm_label": ".findvisible()"
+    },
+    {
+      "label": ".TryScroll()",
+      "file_type": "code",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L100",
+      "metadata": {
+        "namespace": "MaoDeVaca.E2ETests",
+        "scope_chain": [
+          "s275"
+        ]
+      },
+      "_origin": "ast",
+      "id": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_tryscroll",
+      "community": 22,
+      "norm_label": ".tryscroll()"
+    },
+    {
+      "label": ".Dispose()",
+      "file_type": "code",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L112",
+      "metadata": {
+        "namespace": "MaoDeVaca.E2ETests",
+        "scope_chain": [
+          "s275"
         ]
       },
       "_origin": "ast",
@@ -5023,7 +5113,7 @@
       "label": ".OpeningApp_ShouldDisplayTwoInitialCardsWithoutRemoveButtonsAndAddEnabled()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5049,7 +5139,7 @@
       "label": ".AddAndRemoveThirdCard_ShouldShowProdutoCAndReturnToTwoCards()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L35",
+      "source_location": "L36",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5065,7 +5155,7 @@
       "label": ".AddingUpToTwentyCards_ShouldDisplayProdutoTAndHideAddButton()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L61",
+      "source_location": "L62",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5107,7 +5197,7 @@
       "label": ".FindOrScroll()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5133,7 +5223,7 @@
       "label": ".ClearAllAndUndo_ShouldResetToTwoEmptyCardsShowSnackbarAndRestoreThreeCards()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L22",
+      "source_location": "L23",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5159,7 +5249,7 @@
       "label": ".ClearAll_WithoutUndo_ShouldAutoDismissSnackbarAfterFiveSeconds()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L76",
+      "source_location": "L71",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5261,7 +5351,7 @@
       "label": ".FindOrScroll()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5287,7 +5377,7 @@
       "label": ".ComparisonAndDarkTheme_ShouldPersistAcrossAppRestart()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L22",
+      "source_location": "L23",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5336,10 +5426,10 @@
       "norm_label": "pricecomparisonrankinge2etests"
     },
     {
-      "label": ".FillingOnlyOneCard_ShouldKeepDotPositionAndHint()",
+      "label": ".TypingPriceWithKeyEvents_ShouldFormCentsAndKeepAppOpen()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L15",
+      "source_location": "L16",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5347,9 +5437,9 @@
         ]
       },
       "_origin": "ast",
-      "id": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_fillingonlyonecard_shouldkeepdotpositionandhint",
+      "id": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_typingpricewithkeyevents_shouldformcentsandkeepappopen",
       "community": 22,
-      "norm_label": ".fillingonlyonecard_shouldkeepdotpositionandhint()"
+      "norm_label": ".typingpricewithkeyevents_shouldformcentsandkeepappopen()"
     },
     {
       "label": "Fact",
@@ -5362,10 +5452,26 @@
       "norm_label": "fact"
     },
     {
+      "label": ".FillingOnlyOneCard_ShouldKeepDotPositionAndHint()",
+      "file_type": "code",
+      "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
+      "source_location": "L33",
+      "metadata": {
+        "namespace": "MaoDeVaca.E2ETests",
+        "scope_chain": [
+          "s0"
+        ]
+      },
+      "_origin": "ast",
+      "id": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_fillingonlyonecard_shouldkeepdotpositionandhint",
+      "community": 22,
+      "norm_label": ".fillingonlyonecard_shouldkeepdotpositionandhint()"
+    },
+    {
       "label": ".Comparing700gVs1kg_AndUpdatingPrice_ShouldUpdateRankingTieAndDiffWithoutReordering()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L38",
+      "source_location": "L54",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5381,7 +5487,7 @@
       "label": ".Comprimento_ShouldShowPerMeterAndPer100MetersRanking()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L85",
+      "source_location": "L96",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5423,7 +5529,7 @@
       "label": ".FindOrScroll()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5449,7 +5555,7 @@
       "label": ".PapelHigienico_CamadaVsMetro_ShouldRankAndToggleLayersSelector()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L22",
+      "source_location": "L23",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5475,7 +5581,7 @@
       "label": ".PapelHigienico_EmptyRollsShouldTieWithOneRollAndModeHiddenOutsidePapel()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L90",
+      "source_location": "L85",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5517,7 +5623,7 @@
       "label": ".OpeningApp_ShouldShowAllFiveTypesAndPesoUnits()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L15",
+      "source_location": "L16",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -5543,7 +5649,7 @@
       "label": ".SwitchingTypes_ShouldPreservePriceClearQtyAndAdaptFieldsAndUnits()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L34",
+      "source_location": "L35",
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
@@ -6110,7 +6216,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer",
-      "community": 30,
+      "community": 41,
       "norm_label": "fakeundotimer"
     },
     {
@@ -6120,7 +6226,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_cs_timespan",
-      "community": 30,
+      "community": 41,
       "norm_label": "timespan"
     },
     {
@@ -6130,7 +6236,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_cs_action",
-      "community": 30,
+      "community": 41,
       "norm_label": "action"
     },
     {
@@ -6146,7 +6252,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer_schedule",
-      "community": 30,
+      "community": 41,
       "norm_label": ".schedule()"
     },
     {
@@ -6162,7 +6268,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer_cancel",
-      "community": 30,
+      "community": 41,
       "norm_label": ".cancel()"
     },
     {
@@ -6271,7 +6377,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests",
-      "community": 41,
+      "community": 20,
       "norm_label": "comparisonenginetests"
     },
     {
@@ -6281,7 +6387,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_cs_int",
-      "community": 41,
+      "community": 20,
       "norm_label": "int"
     },
     {
@@ -6297,7 +6403,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_card",
-      "community": 41,
+      "community": 20,
       "norm_label": ".card()"
     },
     {
@@ -6313,7 +6419,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_ranking_shouldpicklowestcostwithoutreorderingcards_rn04",
-      "community": 41,
+      "community": 20,
       "norm_label": ".ranking_shouldpicklowestcostwithoutreorderingcards_rn04()"
     },
     {
@@ -6323,7 +6429,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_cs_fact",
-      "community": 41,
+      "community": 20,
       "norm_label": "fact"
     },
     {
@@ -6339,7 +6445,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_diffpct_shouldcomputeexpectedpercentage_rn05",
-      "community": 41,
+      "community": 20,
       "norm_label": ".diffpct_shouldcomputeexpectedpercentage_rn05()"
     },
     {
@@ -6355,7 +6461,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_compare700gvs1kg_shouldmarkwinnerandtiebelow1pct",
-      "community": 41,
+      "community": 20,
       "norm_label": ".compare700gvs1kg_shouldmarkwinnerandtiebelow1pct()"
     },
     {
@@ -6371,7 +6477,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_tiethreshold_shouldbestrictlybelowonepercent_rn06_rn09",
-      "community": 41,
+      "community": 20,
       "norm_label": ".tiethreshold_shouldbestrictlybelowonepercent_rn06_rn09()"
     },
     {
@@ -6387,7 +6493,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_identicalcosts_shouldpreservecardorderwithfirstwinnerandsecondtie_rn06",
-      "community": 41,
+      "community": 20,
       "norm_label": ".identicalcosts_shouldpreservecardorderwithfirstwinnerandsecondtie_rn06()"
     },
     {
@@ -6403,7 +6509,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_lessthantwocompletecards_shouldreturnnotreadyandallpending_rn07",
-      "community": 41,
+      "community": 20,
       "norm_label": ".lessthantwocompletecards_shouldreturnnotreadyandallpending_rn07()"
     },
     {
@@ -6419,7 +6525,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_incompletecardamongthree_shouldstaypendingwithoutposition_rn07",
-      "community": 41,
+      "community": 20,
       "norm_label": ".incompletecardamongthree_shouldstaypendingwithoutposition_rn07()"
     },
     {
@@ -6435,7 +6541,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_liquidounidadeandcomprimento_shouldrankcorrectly",
-      "community": 41,
+      "community": 20,
       "norm_label": ".liquidounidadeandcomprimento_shouldrankcorrectly()"
     },
     {
@@ -6451,7 +6557,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_twentycards_shouldrankalltwentywithoutreordering",
-      "community": 41,
+      "community": 20,
       "norm_label": ".twentycards_shouldrankalltwentywithoutreordering()"
     },
     {
@@ -6467,7 +6573,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_checktypecompatibility_shouldwarnwhenmultipledistincttypes_rn08",
-      "community": 41,
+      "community": 20,
       "norm_label": ".checktypecompatibility_shouldwarnwhenmultipledistincttypes_rn08()"
     },
     {
@@ -6483,7 +6589,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_papercard",
-      "community": 41,
+      "community": 20,
       "norm_label": ".papercard()"
     },
     {
@@ -6499,7 +6605,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_papel_prdexample_camadamode_shouldmakebwinnerandaplus83point6pct",
-      "community": 41,
+      "community": 20,
       "norm_label": ".papel_prdexample_camadamode_shouldmakebwinnerandaplus83point6pct()"
     },
     {
@@ -6515,7 +6621,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_papel_emptyrolls_shouldequalonerollandtie",
-      "community": 41,
+      "community": 20,
       "norm_label": ".papel_emptyrolls_shouldequalonerollandtie()"
     },
     {
@@ -6531,7 +6637,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_papel_metromode_shouldmakeawinnerandbplus8point9pct",
-      "community": 41,
+      "community": 20,
       "norm_label": ".papel_metromode_shouldmakeawinnerandbplus8point9pct()"
     },
     {
@@ -6547,7 +6653,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisonenginetests_maodevaca_unittests_domain_comparisonenginetests_papel_metromode_shouldignorelayersandapplytiethreshold",
-      "community": 41,
+      "community": 20,
       "norm_label": ".papel_metromode_shouldignorelayersandapplytiethreshold()"
     },
     {
@@ -6635,7 +6741,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests",
-      "community": 70,
+      "community": 63,
       "norm_label": "comparisontypecatalogtests.cs"
     },
     {
@@ -6651,7 +6757,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_maodevaca_unittests_domain_comparisontypecatalogtests",
-      "community": 52,
+      "community": 21,
       "norm_label": "comparisontypecatalogtests"
     },
     {
@@ -6667,7 +6773,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_maodevaca_unittests_domain_comparisontypecatalogtests_all_shouldexposefivetypesinfixedorder",
-      "community": 52,
+      "community": 21,
       "norm_label": ".all_shouldexposefivetypesinfixedorder()"
     },
     {
@@ -6677,7 +6783,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_cs_fact",
-      "community": 52,
+      "community": 21,
       "norm_label": "fact"
     },
     {
@@ -6693,7 +6799,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_maodevaca_unittests_domain_comparisontypecatalogtests_get_shouldreturnexpectedlabeldefaultunitandunitoptions",
-      "community": 52,
+      "community": 21,
       "norm_label": ".get_shouldreturnexpectedlabeldefaultunitandunitoptions()"
     },
     {
@@ -6703,7 +6809,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_cs_theory",
-      "community": 52,
+      "community": 21,
       "norm_label": "theory"
     },
     {
@@ -6713,7 +6819,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_cs_inlinedata",
-      "community": 52,
+      "community": 21,
       "norm_label": "inlinedata"
     },
     {
@@ -6729,7 +6835,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_maodevaca_unittests_domain_comparisontypecatalogtests_get_invalidcomparisontype_shouldthrowargumentoutofrangeexception",
-      "community": 52,
+      "community": 21,
       "norm_label": ".get_invalidcomparisontype_shouldthrowargumentoutofrangeexception()"
     },
     {
@@ -7253,7 +7359,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_moneyinputhelpertests_maodevaca_unittests_domain_moneyinputhelpertests",
-      "community": 65,
+      "community": 37,
       "norm_label": "moneyinputhelpertests"
     },
     {
@@ -7269,7 +7375,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_moneyinputhelpertests_maodevaca_unittests_domain_moneyinputhelpertests_pricecentsfrominput_shouldextractuptoninedigitsascents",
-      "community": 65,
+      "community": 37,
       "norm_label": ".pricecentsfrominput_shouldextractuptoninedigitsascents()"
     },
     {
@@ -7279,7 +7385,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_moneyinputhelpertests_cs_theory",
-      "community": 65,
+      "community": 37,
       "norm_label": "theory"
     },
     {
@@ -7289,7 +7395,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_moneyinputhelpertests_cs_inlinedata",
-      "community": 65,
+      "community": 37,
       "norm_label": "inlinedata"
     },
     {
@@ -7305,7 +7411,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_moneyinputhelpertests_maodevaca_unittests_domain_moneyinputhelpertests_formatcentsfield_shouldformatbraziliandecimaloremptywhenzero",
-      "community": 65,
+      "community": 37,
       "norm_label": ".formatcentsfield_shouldformatbraziliandecimaloremptywhenzero()"
     },
     {
@@ -8528,7 +8634,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer",
-      "community": 30,
+      "community": 41,
       "norm_label": "fakeviewmodelundotimer"
     },
     {
@@ -8538,7 +8644,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_action",
-      "community": 30,
+      "community": 41,
       "norm_label": "action"
     },
     {
@@ -8554,7 +8660,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_schedule",
-      "community": 30,
+      "community": 41,
       "norm_label": ".schedule()"
     },
     {
@@ -8564,7 +8670,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_timespan",
-      "community": 30,
+      "community": 41,
       "norm_label": "timespan"
     },
     {
@@ -8580,7 +8686,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_cancel",
-      "community": 30,
+      "community": 41,
       "norm_label": ".cancel()"
     },
     {
@@ -8596,7 +8702,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_triggerelapsed",
-      "community": 30,
+      "community": 41,
       "norm_label": ".triggerelapsed()"
     },
     {
@@ -9438,10 +9544,20 @@
       "norm_label": "comandos"
     },
     {
-      "label": "Regras de opera\u00e7\u00e3o",
+      "label": "Como rodar o E2E",
       "file_type": "document",
       "source_file": "AGENTS.md",
       "source_location": "L37",
+      "_origin": "ast",
+      "id": "agents_como_rodar_o_e2e",
+      "community": 0,
+      "norm_label": "como rodar o e2e"
+    },
+    {
+      "label": "Regras de opera\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L50",
       "_origin": "ast",
       "id": "agents_regras_de_opera\u00e7\u00e3o",
       "community": 0,
@@ -9451,7 +9567,7 @@
       "label": "Fluxo de especifica\u00e7\u00e3o",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L44",
+      "source_location": "L57",
       "_origin": "ast",
       "id": "agents_fluxo_de_especifica\u00e7\u00e3o",
       "community": 0,
@@ -9461,7 +9577,7 @@
       "label": "Conven\u00e7\u00f5es",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L47",
+      "source_location": "L60",
       "_origin": "ast",
       "id": "agents_conven\u00e7\u00f5es",
       "community": 0,
@@ -9471,7 +9587,7 @@
       "label": "Restri\u00e7\u00f5es",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L53",
+      "source_location": "L66",
       "_origin": "ast",
       "id": "agents_restri\u00e7\u00f5es",
       "community": 0,
@@ -9498,10 +9614,40 @@
       "norm_label": "changelog"
     },
     {
-      "label": "[1.0.1] - 2026-12-12",
+      "label": "[1.0.2] - 2026-12-12",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L5",
+      "_origin": "ast",
+      "id": "changelog_1_0_2_2026_12_12",
+      "community": 0,
+      "norm_label": "[1.0.2] - 2026-12-12"
+    },
+    {
+      "label": "Fixed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "changelog_fixed",
+      "community": 0,
+      "norm_label": "fixed"
+    },
+    {
+      "label": "Verifica\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "changelog_verifica\u00e7\u00e3o",
+      "community": 0,
+      "norm_label": "verificacao"
+    },
+    {
+      "label": "[1.0.1] - 2026-12-12",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L14",
       "_origin": "ast",
       "id": "changelog_1_0_1_2026_12_12",
       "community": 0,
@@ -9511,7 +9657,7 @@
       "label": "Seguran\u00e7a",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
-      "source_location": "L7",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "changelog_seguran\u00e7a",
       "community": 0,
@@ -9521,7 +9667,7 @@
       "label": "Verifica\u00e7\u00e3o na Release",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
-      "source_location": "L10",
+      "source_location": "L19",
       "_origin": "ast",
       "id": "changelog_verifica\u00e7\u00e3o_na_release",
       "community": 0,
@@ -9531,7 +9677,7 @@
       "label": "[1.0.0] - 2026-12-12",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
-      "source_location": "L17",
+      "source_location": "L26",
       "_origin": "ast",
       "id": "changelog_1_0_0_2026_12_12",
       "community": 0,
@@ -9541,7 +9687,7 @@
       "label": "Adicionado",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
-      "source_location": "L19",
+      "source_location": "L28",
       "_origin": "ast",
       "id": "changelog_adicionado",
       "community": 0,
@@ -9551,9 +9697,9 @@
       "label": "Verifica\u00e7\u00e3o na Release",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
-      "source_location": "L28",
+      "source_location": "L37",
       "_origin": "ast",
-      "id": "changelog_verifica\u00e7\u00e3o_na_release_28",
+      "id": "changelog_verifica\u00e7\u00e3o_na_release_37",
       "community": 0,
       "norm_label": "verificacao na release"
     },
@@ -9608,10 +9754,20 @@
       "norm_label": "como executar"
     },
     {
+      "label": "Testes E2E",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "readme_testes_e2e",
+      "community": 0,
+      "norm_label": "testes e2e"
+    },
+    {
       "label": "Regras de dom\u00ednio",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L19",
+      "source_location": "L34",
       "_origin": "ast",
       "id": "readme_regras_de_dom\u00ednio",
       "community": 0,
@@ -9621,7 +9777,7 @@
       "label": "Arquitetura e Release",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L26",
+      "source_location": "L41",
       "_origin": "ast",
       "id": "readme_arquitetura_e_release",
       "community": 0,
@@ -11818,6 +11974,286 @@
       "norm_label": "workflow follow-up"
     },
     {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design",
+      "community": 65,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "community": 65,
+      "norm_label": "design"
+    },
+    {
+      "label": "Context",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_context",
+      "community": 65,
+      "norm_label": "context"
+    },
+    {
+      "label": "Goals / Non-Goals",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_goals_non_goals",
+      "community": 65,
+      "norm_label": "goals / non-goals"
+    },
+    {
+      "label": "Decisions",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_decisions",
+      "community": 65,
+      "norm_label": "decisions"
+    },
+    {
+      "label": "Evid\u00eancia",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_evid\u00eancia",
+      "community": 65,
+      "norm_label": "evidencia"
+    },
+    {
+      "label": "Risks / Trade-offs",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_risks_trade_offs",
+      "community": 65,
+      "norm_label": "risks / trade-offs"
+    },
+    {
+      "label": "Migration Plan",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L54",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_migration_plan",
+      "community": 65,
+      "norm_label": "migration plan"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal",
+      "community": 83,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "community": 83,
+      "norm_label": "proposal"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_why",
+      "community": 83,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_what_changes",
+      "community": 83,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
+      "community": 83,
+      "norm_label": "capabilities"
+    },
+    {
+      "label": "New Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_new_capabilities",
+      "community": 83,
+      "norm_label": "new capabilities"
+    },
+    {
+      "label": "Modified Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_modified_capabilities",
+      "community": 83,
+      "norm_label": "modified capabilities"
+    },
+    {
+      "label": "Impact",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_impact",
+      "community": 83,
+      "norm_label": "impact"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec",
+      "community": 86,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_added_requirements",
+      "community": 86,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Digita\u00e7\u00e3o est\u00e1vel nos campos num\u00e9ricos",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
+      "community": 86,
+      "norm_label": "requirement: digitacao estavel nos campos numericos"
+    },
+    {
+      "label": "Scenario: Pre\u00e7o digitado pelo teclado num\u00e9rico",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_scenario_pre\u00e7o_digitado_pelo_teclado_num\u00e9rico",
+      "community": 86,
+      "norm_label": "scenario: preco digitado pelo teclado numerico"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks",
+      "community": 84,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "community": 84,
+      "norm_label": "tasks"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_0_branch",
+      "community": 84,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Corre\u00e7\u00e3o do crash",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_1_corre\u00e7\u00e3o_do_crash",
+      "community": 84,
+      "norm_label": "1. correcao do crash"
+    },
+    {
+      "label": "2. Su\u00edte E2E",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_2_su\u00edte_e2e",
+      "community": 84,
+      "norm_label": "2. suite e2e"
+    },
+    {
+      "label": "3. Vers\u00e3o 1.0.2",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_3_vers\u00e3o_1_0_2",
+      "community": 84,
+      "norm_label": "3. versao 1.0.2"
+    },
+    {
+      "label": "4. Pr\u00e9-PR e PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_4_pr\u00e9_pr_e_pr",
+      "community": 84,
+      "norm_label": "4. pre-pr e pr"
+    },
+    {
+      "label": "Workflow follow-up",
+      "file_type": "document",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_workflow_follow_up",
+      "community": 84,
+      "norm_label": "workflow follow-up"
+    },
+    {
       "label": "spec.md",
       "file_type": "document",
       "source_file": "openspec/specs/card-management/spec.md",
@@ -12455,7 +12891,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_fix_crash_preco_v1_0_2_src",
       "confidence_score": 1.0
     },
     {
@@ -12464,7 +12900,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_fix_crash_preco_v1_0_2_tests",
       "confidence_score": 1.0
     },
     {
@@ -13665,7 +14101,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L253",
+      "source_location": "L254",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13698,7 +14134,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L263",
+      "source_location": "L264",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13709,7 +14145,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L269",
+      "source_location": "L270",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13720,7 +14156,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L290",
+      "source_location": "L291",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13731,7 +14167,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L270",
+      "source_location": "L271",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13742,7 +14178,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L252",
+      "source_location": "L253",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13753,7 +14189,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L233",
+      "source_location": "L234",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13764,7 +14200,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L151",
+      "source_location": "L152",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13775,7 +14211,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L260",
+      "source_location": "L261",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13786,7 +14222,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L206",
+      "source_location": "L207",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13808,7 +14244,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L220",
+      "source_location": "L221",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13819,7 +14255,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L193",
+      "source_location": "L194",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13830,7 +14266,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L177",
+      "source_location": "L178",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13841,7 +14277,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L178",
+      "source_location": "L179",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13863,7 +14299,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L84",
+      "source_location": "L85",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13885,7 +14321,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L262",
+      "source_location": "L263",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13896,7 +14332,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L103",
+      "source_location": "L104",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13907,7 +14343,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L104",
+      "source_location": "L105",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13940,7 +14376,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L161",
+      "source_location": "L162",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13951,7 +14387,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L162",
+      "source_location": "L163",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13962,7 +14398,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L268",
+      "source_location": "L269",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13973,7 +14409,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L221",
+      "source_location": "L222",
       "weight": 1.0,
       "context": "binding_command",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13984,7 +14420,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L194",
+      "source_location": "L195",
       "weight": 1.0,
       "context": "binding_command",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -13995,7 +14431,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L254",
+      "source_location": "L255",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -14006,7 +14442,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L187",
+      "source_location": "L188",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -14017,7 +14453,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L92",
+      "source_location": "L93",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -14028,7 +14464,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L111",
+      "source_location": "L112",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -14039,7 +14475,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L112",
+      "source_location": "L113",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -14050,7 +14486,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L289",
+      "source_location": "L290",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -14061,7 +14497,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L116",
+      "source_location": "L117",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -14072,7 +14508,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L130",
+      "source_location": "L131",
       "weight": 1.0,
       "context": "binding_path",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -14094,7 +14530,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
-      "source_location": "L117",
+      "source_location": "L118",
       "weight": 1.0,
       "context": "binding_command",
       "source": "src_maodevaca_app_views_productcardview_contentview",
@@ -14116,6 +14552,17 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml",
+      "source_location": "L84",
+      "weight": 1.0,
+      "context": "event",
+      "source": "src_maodevaca_app_views_productcardview_contentview",
+      "target": "src_maodevaca_app_views_productcardview_xaml_maodevaca_app_views_productcardview_onpricetextchanged",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml.cs",
@@ -14123,6 +14570,30 @@
       "weight": 1.0,
       "source": "src_maodevaca_app_views_productcardview_xaml",
       "target": "src_maodevaca_app_views_productcardview_xaml_maodevaca_app_views_productcardview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml.cs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_maodevaca_app_views_productcardview_xaml_maodevaca_app_views_productcardview",
+      "target": "src_maodevaca_app_views_productcardview_xaml_maodevaca_app_views_productcardview_onpricetextchanged",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "src/MaoDeVaca.App/Views/ProductCardView.xaml.cs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "metadata": {
+        "ref_token": "TextChangedEventArgs"
+      },
+      "source": "src_maodevaca_app_views_productcardview_xaml_maodevaca_app_views_productcardview_onpricetextchanged",
+      "target": "textchangedeventargs",
       "confidence_score": 1.0
     },
     {
@@ -21111,7 +21582,7 @@
       "relation": "implements",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L11",
+      "source_location": "L14",
       "weight": 1.0,
       "metadata": {
         "ref_token": "IDisposable"
@@ -22748,7 +23219,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L6",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_appiumsessionfixture",
       "target": "csharp_namespace:e48af680e892c94e",
@@ -22758,7 +23229,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L11",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_appiumsessionfixture",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture",
@@ -22828,7 +23299,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L45",
+      "source_location": "L48",
       "weight": 1.0,
       "context": "field",
       "metadata": {
@@ -22842,7 +23313,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L13",
+      "source_location": "L16",
       "weight": 1.0,
       "context": "field",
       "metadata": {
@@ -22856,7 +23327,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L14",
+      "source_location": "L17",
       "weight": 1.0,
       "context": "field",
       "metadata": {
@@ -22870,7 +23341,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L81",
+      "source_location": "L112",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_dispose",
@@ -22880,7 +23351,17 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L71",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_findvisible",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L83",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed",
@@ -22890,7 +23371,27 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L47",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_resetapp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_resourceid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L58",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp",
@@ -22900,7 +23401,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L74",
+      "source_location": "L86",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_scrolltoaccessibilityid",
@@ -22910,7 +23411,17 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L54",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_tryscroll",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L69",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid",
@@ -22920,7 +23431,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L65",
+      "source_location": "L76",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waituntilabsent",
@@ -23014,7 +23525,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L54",
+      "source_location": "L69",
       "weight": 1.0,
       "context": "parameter_type",
       "metadata": {
@@ -23028,7 +23539,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L65",
+      "source_location": "L76",
       "weight": 1.0,
       "context": "parameter_type",
       "metadata": {
@@ -23043,7 +23554,18 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L51",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_resetapp",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L62",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid",
@@ -23055,7 +23577,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L38",
+      "source_location": "L39",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_addandremovethirdcard_shouldshowprodutocandreturntotwocards",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23066,7 +23588,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L64",
+      "source_location": "L65",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_addinguptotwentycards_shoulddisplayprodutotandhideaddbutton",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23077,7 +23599,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L20",
+      "source_location": "L21",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_openingapp_shoulddisplaytwoinitialcardswithoutremovebuttonsandaddenabled",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23088,7 +23610,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L79",
+      "source_location": "L74",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_clearall_withoutundo_shouldautodismisssnackbarafterfiveseconds",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23099,7 +23621,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_clearallandundo_shouldresettotwoemptycardsshowsnackbarandrestorethreecards",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23110,7 +23632,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_persistenceandthemee2etests_maodevaca_e2etests_persistenceandthemee2etests_comparisonanddarktheme_shouldpersistacrossapprestart",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23121,7 +23643,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L41",
+      "source_location": "L57",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_comparing700gvs1kg_andupdatingprice_shouldupdaterankingtieanddiffwithoutreordering",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23132,7 +23654,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L88",
+      "source_location": "L99",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_comprimento_shouldshowpermeterandper100metersranking",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23143,7 +23665,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L18",
+      "source_location": "L36",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_fillingonlyonecard_shouldkeepdotpositionandhint",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23154,7 +23676,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_papelhigienico_camadavsmetro_shouldrankandtogglelayersselector",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23165,7 +23687,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L93",
+      "source_location": "L88",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_papelhigienico_emptyrollsshouldtiewithonerollandmodehiddenoutsidepapel",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23176,7 +23698,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L18",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_typeselectione2etests_maodevaca_e2etests_typeselectione2etests_openingapp_shouldshowallfivetypesandpesounits",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23187,7 +23709,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L37",
+      "source_location": "L38",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_typeselectione2etests_maodevaca_e2etests_typeselectione2etests_switchingtypes_shouldpreservepriceclearqtyandadaptfieldsandunits",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_restartapp"
@@ -23196,7 +23718,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L54",
+      "source_location": "L69",
       "weight": 1.0,
       "context": "return_type",
       "metadata": {
@@ -23209,10 +23731,32 @@
     {
       "relation": "calls",
       "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_findvisible",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_tryscroll",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L40",
+      "source_location": "L41",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_addandremovethirdcard_shouldshowprodutocandreturntotwocards",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23223,7 +23767,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L68",
+      "source_location": "L69",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_addinguptotwentycards_shoulddisplayprodutotandhideaddbutton",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23234,7 +23778,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_openingapp_shoulddisplaytwoinitialcardswithoutremovebuttonsandaddenabled",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23245,7 +23789,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L81",
+      "source_location": "L76",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_clearall_withoutundo_shouldautodismisssnackbarafterfiveseconds",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23256,7 +23800,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_clearallandundo_shouldresettotwoemptycardsshowsnackbarandrestorethreecards",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23267,7 +23811,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_findorscroll",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23278,7 +23822,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L28",
+      "source_location": "L29",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_persistenceandthemee2etests_maodevaca_e2etests_persistenceandthemee2etests_comparisonanddarktheme_shouldpersistacrossapprestart",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23289,7 +23833,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_persistenceandthemee2etests_maodevaca_e2etests_persistenceandthemee2etests_findorscroll",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23300,7 +23844,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L43",
+      "source_location": "L59",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_comparing700gvs1kg_andupdatingprice_shouldupdaterankingtieanddiffwithoutreordering",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23311,7 +23855,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L90",
+      "source_location": "L101",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_comprimento_shouldshowpermeterandper100metersranking",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23322,7 +23866,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L20",
+      "source_location": "L38",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_fillingonlyonecard_shouldkeepdotpositionandhint",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23332,8 +23876,19 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
+      "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_typingpricewithkeyevents_shouldformcentsandkeepappopen",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_findorscroll",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23344,7 +23899,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_papelhigienico_camadavsmetro_shouldrankandtogglelayersselector",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23355,7 +23910,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L98",
+      "source_location": "L93",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_papelhigienico_emptyrollsshouldtiewithonerollandmodehiddenoutsidepapel",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23366,7 +23921,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L20",
+      "source_location": "L21",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_typeselectione2etests_maodevaca_e2etests_typeselectione2etests_openingapp_shouldshowallfivetypesandpesounits",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23377,7 +23932,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L39",
+      "source_location": "L40",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_typeselectione2etests_maodevaca_e2etests_typeselectione2etests_switchingtypes_shouldpreservepriceclearqtyandadaptfieldsandunits",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waitforaccessibilityid"
@@ -23386,7 +23941,21 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
-      "source_location": "L74",
+      "source_location": "L97",
+      "weight": 1.0,
+      "context": "return_type",
+      "metadata": {
+        "ref_token": "AppiumElement"
+      },
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_findvisible",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_cs_appiumelement",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L86",
       "weight": 1.0,
       "context": "return_type",
       "metadata": {
@@ -23397,12 +23966,37 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L100",
+      "weight": 1.0,
+      "context": "return_type",
+      "metadata": {
+        "ref_token": "AppiumElement"
+      },
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_tryscroll",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_cs_appiumelement",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waituntilabsent",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L52",
+      "source_location": "L53",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_addandremovethirdcard_shouldshowprodutocandreturntotwocards",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waituntilabsent"
@@ -23413,7 +24007,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L71",
+      "source_location": "L72",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_addinguptotwentycards_shoulddisplayprodutotandhideaddbutton",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waituntilabsent"
@@ -23424,7 +24018,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L88",
+      "source_location": "L82",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_clearall_withoutundo_shouldautodismisssnackbarafterfiveseconds",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waituntilabsent"
@@ -23435,7 +24029,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L57",
+      "source_location": "L52",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_clearallandundo_shouldresettotwoemptycardsshowsnackbarandrestorethreecards",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waituntilabsent"
@@ -23446,7 +24040,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L61",
+      "source_location": "L73",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_comparing700gvs1kg_andupdatingprice_shouldupdaterankingtieanddiffwithoutreordering",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waituntilabsent"
@@ -23457,7 +24051,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L74",
+      "source_location": "L69",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_papelhigienico_camadavsmetro_shouldrankandtogglelayersselector",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waituntilabsent"
@@ -23468,7 +24062,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L125",
+      "source_location": "L115",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_papelhigienico_emptyrollsshouldtiewithonerollandmodehiddenoutsidepapel",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waituntilabsent"
@@ -23479,7 +24073,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L53",
+      "source_location": "L52",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_typeselectione2etests_maodevaca_e2etests_typeselectione2etests_switchingtypes_shouldpreservepriceclearqtyandadaptfieldsandunits",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_waituntilabsent"
@@ -23487,10 +24081,21 @@
     {
       "relation": "calls",
       "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_findvisible",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L48",
+      "source_location": "L49",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_addandremovethirdcard_shouldshowprodutocandreturntotwocards",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed"
@@ -23501,7 +24106,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L75",
+      "source_location": "L76",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_addinguptotwentycards_shoulddisplayprodutotandhideaddbutton",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed"
@@ -23512,7 +24117,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L30",
+      "source_location": "L31",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_openingapp_shoulddisplaytwoinitialcardswithoutremovebuttonsandaddenabled",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed"
@@ -23523,7 +24128,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L18",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_findorscroll",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed"
@@ -23534,7 +24139,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L18",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_persistenceandthemee2etests_maodevaca_e2etests_persistenceandthemee2etests_findorscroll",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed"
@@ -23545,7 +24150,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L34",
+      "source_location": "L51",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_fillingonlyonecard_shouldkeepdotpositionandhint",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed"
@@ -23556,7 +24161,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L18",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_findorscroll",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed"
@@ -23567,7 +24172,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L95",
+      "source_location": "L90",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_papelhigienico_emptyrollsshouldtiewithonerollandmodehiddenoutsidepapel",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed"
@@ -23578,7 +24183,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L30",
+      "source_location": "L31",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_typeselectione2etests_maodevaca_e2etests_typeselectione2etests_openingapp_shouldshowallfivetypesandpesounits",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_isdisplayed"
@@ -23586,10 +24191,32 @@
     {
       "relation": "calls",
       "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_scrolltoaccessibilityid",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_resourceid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_tryscroll",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_scrolltoaccessibilityid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L73",
+      "source_location": "L74",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_addinguptotwentycards_shoulddisplayprodutotandhideaddbutton",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_scrolltoaccessibilityid"
@@ -23600,7 +24227,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L20",
+      "source_location": "L21",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_findorscroll",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_scrolltoaccessibilityid"
@@ -23611,7 +24238,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L20",
+      "source_location": "L21",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_persistenceandthemee2etests_maodevaca_e2etests_persistenceandthemee2etests_findorscroll",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_scrolltoaccessibilityid"
@@ -23622,10 +24249,21 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L20",
+      "source_location": "L21",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_findorscroll",
       "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_scrolltoaccessibilityid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_findvisible",
+      "target": "tests_maodevaca_e2etests_appiumsessionfixture_maodevaca_e2etests_appiumsessionfixture_resourceid",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -23654,7 +24292,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L35",
+      "source_location": "L36",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests",
       "target": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_addandremovethirdcard_shouldshowprodutocandreturntotwocards",
@@ -23664,7 +24302,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L61",
+      "source_location": "L62",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests",
       "target": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_addinguptotwentycards_shoulddisplayprodutotandhideaddbutton",
@@ -23674,7 +24312,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests",
       "target": "tests_maodevaca_e2etests_cardmanagemente2etests_maodevaca_e2etests_cardmanagemente2etests_openingapp_shoulddisplaytwoinitialcardswithoutremovebuttonsandaddenabled",
@@ -23749,7 +24387,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -23763,7 +24401,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L35",
+      "source_location": "L36",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -23777,7 +24415,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs",
-      "source_location": "L61",
+      "source_location": "L62",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -23801,7 +24439,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L76",
+      "source_location": "L71",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests",
       "target": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_clearall_withoutundo_shouldautodismisssnackbarafterfiveseconds",
@@ -23811,7 +24449,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests",
       "target": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_clearallandundo_shouldresettotwoemptycardsshowsnackbarandrestorethreecards",
@@ -23821,7 +24459,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests",
       "target": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_findorscroll",
@@ -23832,7 +24470,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L28",
+      "source_location": "L29",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_clearallandundo_shouldresettotwoemptycardsshowsnackbarandrestorethreecards",
       "target": "tests_maodevaca_e2etests_clearandundoe2etests_maodevaca_e2etests_clearandundoe2etests_findorscroll",
@@ -23842,7 +24480,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "context": "return_type",
       "metadata": {
@@ -23856,7 +24494,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -23870,7 +24508,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs",
-      "source_location": "L76",
+      "source_location": "L71",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -23894,7 +24532,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_persistenceandthemee2etests_maodevaca_e2etests_persistenceandthemee2etests",
       "target": "tests_maodevaca_e2etests_persistenceandthemee2etests_maodevaca_e2etests_persistenceandthemee2etests_comparisonanddarktheme_shouldpersistacrossapprestart",
@@ -23904,7 +24542,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_persistenceandthemee2etests_maodevaca_e2etests_persistenceandthemee2etests",
       "target": "tests_maodevaca_e2etests_persistenceandthemee2etests_maodevaca_e2etests_persistenceandthemee2etests_findorscroll",
@@ -23915,7 +24553,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L48",
+      "source_location": "L47",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_persistenceandthemee2etests_maodevaca_e2etests_persistenceandthemee2etests_comparisonanddarktheme_shouldpersistacrossapprestart",
       "target": "tests_maodevaca_e2etests_persistenceandthemee2etests_maodevaca_e2etests_persistenceandthemee2etests_findorscroll",
@@ -23925,7 +24563,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "context": "return_type",
       "metadata": {
@@ -23939,7 +24577,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -23963,7 +24601,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L38",
+      "source_location": "L54",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests",
       "target": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_comparing700gvs1kg_andupdatingprice_shouldupdaterankingtieanddiffwithoutreordering",
@@ -23973,7 +24611,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L85",
+      "source_location": "L96",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests",
       "target": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_comprimento_shouldshowpermeterandper100metersranking",
@@ -23983,23 +24621,33 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L15",
+      "source_location": "L33",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests",
       "target": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_fillingonlyonecard_shouldkeepdotpositionandhint",
       "confidence_score": 1.0
     },
     {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests",
+      "target": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_typingpricewithkeyevents_shouldformcentsandkeepappopen",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
         "ref_token": "Fact"
       },
-      "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_fillingonlyonecard_shouldkeepdotpositionandhint",
+      "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_typingpricewithkeyevents_shouldformcentsandkeepappopen",
       "target": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_cs_fact",
       "confidence_score": 1.0
     },
@@ -24007,7 +24655,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L38",
+      "source_location": "L54",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -24021,13 +24669,27 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
-      "source_location": "L85",
+      "source_location": "L96",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
         "ref_token": "Fact"
       },
       "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_comprimento_shouldshowpermeterandper100metersranking",
+      "target": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_cs_fact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs",
+      "source_location": "L33",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Fact"
+      },
+      "source": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_maodevaca_e2etests_pricecomparisonrankinge2etests_fillingonlyonecard_shouldkeepdotpositionandhint",
       "target": "tests_maodevaca_e2etests_pricecomparisonrankinge2etests_cs_fact",
       "confidence_score": 1.0
     },
@@ -24045,7 +24707,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests",
       "target": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_findorscroll",
@@ -24055,7 +24717,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests",
       "target": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_papelhigienico_camadavsmetro_shouldrankandtogglelayersselector",
@@ -24065,7 +24727,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L90",
+      "source_location": "L85",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests",
       "target": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_papelhigienico_emptyrollsshouldtiewithonerollandmodehiddenoutsidepapel",
@@ -24075,7 +24737,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "context": "return_type",
       "metadata": {
@@ -24090,7 +24752,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L48",
+      "source_location": "L46",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_papelhigienico_camadavsmetro_shouldrankandtogglelayersselector",
       "target": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_findorscroll",
@@ -24101,7 +24763,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L109",
+      "source_location": "L102",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_papelhigienico_emptyrollsshouldtiewithonerollandmodehiddenoutsidepapel",
       "target": "tests_maodevaca_e2etests_toiletpapere2etests_maodevaca_e2etests_toiletpapere2etests_findorscroll",
@@ -24111,7 +24773,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -24125,7 +24787,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs",
-      "source_location": "L90",
+      "source_location": "L85",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -24149,7 +24811,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_typeselectione2etests_maodevaca_e2etests_typeselectione2etests",
       "target": "tests_maodevaca_e2etests_typeselectione2etests_maodevaca_e2etests_typeselectione2etests_openingapp_shouldshowallfivetypesandpesounits",
@@ -24159,7 +24821,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L34",
+      "source_location": "L35",
       "weight": 1.0,
       "source": "tests_maodevaca_e2etests_typeselectione2etests_maodevaca_e2etests_typeselectione2etests",
       "target": "tests_maodevaca_e2etests_typeselectione2etests_maodevaca_e2etests_typeselectione2etests_switchingtypes_shouldpreservepriceclearqtyandadaptfieldsandunits",
@@ -24169,7 +24831,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -24183,7 +24845,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs",
-      "source_location": "L34",
+      "source_location": "L35",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -29456,7 +30118,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "AGENTS.md",
-      "source_location": "L47",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "agents_regra_absoluta_de_triagem_e_desenvolvimento",
+      "target": "agents_como_rodar_o_e2e",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L60",
       "weight": 1.0,
       "source": "agents_regra_absoluta_de_triagem_e_desenvolvimento",
       "target": "agents_conven\u00e7\u00f5es",
@@ -29476,7 +30148,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "AGENTS.md",
-      "source_location": "L44",
+      "source_location": "L57",
       "weight": 1.0,
       "source": "agents_regra_absoluta_de_triagem_e_desenvolvimento",
       "target": "agents_fluxo_de_especifica\u00e7\u00e3o",
@@ -29506,7 +30178,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "AGENTS.md",
-      "source_location": "L37",
+      "source_location": "L50",
       "weight": 1.0,
       "source": "agents_regra_absoluta_de_triagem_e_desenvolvimento",
       "target": "agents_regras_de_opera\u00e7\u00e3o",
@@ -29516,7 +30188,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "AGENTS.md",
-      "source_location": "L53",
+      "source_location": "L66",
       "weight": 1.0,
       "source": "agents_regra_absoluta_de_triagem_e_desenvolvimento",
       "target": "agents_restri\u00e7\u00f5es",
@@ -29546,7 +30218,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L30",
+      "source_location": "L45",
       "weight": 1.0,
       "source": "readme",
       "target": "changelog",
@@ -29556,7 +30228,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "CHANGELOG.md",
-      "source_location": "L17",
+      "source_location": "L26",
       "weight": 1.0,
       "source": "changelog_changelog",
       "target": "changelog_1_0_0_2026_12_12",
@@ -29566,7 +30238,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "CHANGELOG.md",
-      "source_location": "L5",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "changelog_changelog",
       "target": "changelog_1_0_1_2026_12_12",
@@ -29576,7 +30248,37 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "CHANGELOG.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "changelog_changelog",
+      "target": "changelog_1_0_2_2026_12_12",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
       "source_location": "L7",
+      "weight": 1.0,
+      "source": "changelog_1_0_2_2026_12_12",
+      "target": "changelog_fixed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "changelog_1_0_2_2026_12_12",
+      "target": "changelog_verifica\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "changelog_1_0_1_2026_12_12",
       "target": "changelog_seguran\u00e7a",
@@ -29586,7 +30288,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "CHANGELOG.md",
-      "source_location": "L10",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "changelog_1_0_1_2026_12_12",
       "target": "changelog_verifica\u00e7\u00e3o_na_release",
@@ -29596,7 +30298,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "CHANGELOG.md",
-      "source_location": "L19",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "changelog_1_0_0_2026_12_12",
       "target": "changelog_adicionado",
@@ -29606,10 +30308,10 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "CHANGELOG.md",
-      "source_location": "L28",
+      "source_location": "L37",
       "weight": 1.0,
       "source": "changelog_1_0_0_2026_12_12",
-      "target": "changelog_verifica\u00e7\u00e3o_na_release_28",
+      "target": "changelog_verifica\u00e7\u00e3o_na_release_37",
       "confidence_score": 1.0
     },
     {
@@ -29626,7 +30328,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L26",
+      "source_location": "L41",
       "weight": 1.0,
       "source": "readme_m\u00e3o_de_vaca_genovalv_iamstingy",
       "target": "readme_arquitetura_e_release",
@@ -29656,7 +30358,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L19",
+      "source_location": "L34",
       "weight": 1.0,
       "source": "readme_m\u00e3o_de_vaca_genovalv_iamstingy",
       "target": "readme_regras_de_dom\u00ednio",
@@ -29670,6 +30372,16 @@
       "weight": 1.0,
       "source": "readme_m\u00e3o_de_vaca_genovalv_iamstingy",
       "target": "readme_stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "readme_como_executar",
+      "target": "readme_testes_e2e",
       "confidence_score": 1.0
     },
     {
@@ -31565,6 +32277,246 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_decisions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_evid\u00eancia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_goals_non_goals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_migration_plan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_risks_trade_offs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_impact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_modified_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_new_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_added_requirements",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_scenario_pre\u00e7o_digitado_pelo_teclado_num\u00e9rico",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_1_corre\u00e7\u00e3o_do_crash",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_2_su\u00edte_e2e",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_3_vers\u00e3o_1_0_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_4_pr\u00e9_pr_e_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_workflow_follow_up",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/specs/card-management/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -32134,5 +33086,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "8527b8d7a866e45aa06399f952ceabfc5cda6119"
+  "built_at_commit": "474bdd8846b30ff14d25417e1ac181fdf3448736"
 }

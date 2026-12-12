@@ -12,6 +12,7 @@ public sealed class PersistenceAndThemeE2ETests : IClassFixture<AppiumSessionFix
     public PersistenceAndThemeE2ETests(AppiumSessionFixture fixture)
     {
         _fixture = fixture;
+        _fixture.ResetApp();
     }
 
     private AppiumElement FindOrScroll(string accessibilityId)
@@ -37,20 +38,16 @@ public sealed class PersistenceAndThemeE2ETests : IClassFixture<AppiumSessionFix
         Assert.True(_fixture.WaitForAccessibilityId("UnitChip_0_L").Displayed);
 
         var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.Click();
         priceA.SendKeys("590");
 
         var qtyA = _fixture.WaitForAccessibilityId("QtyEntry_0");
-        qtyA.Click();
         qtyA.SendKeys("2");
         _fixture.WaitForAccessibilityId("UnitChip_0_L").Click();
 
         var priceB = FindOrScroll("PriceEntry_1");
-        priceB.Click();
         priceB.SendKeys("400");
 
         var qtyB = FindOrScroll("QtyEntry_1");
-        qtyB.Click();
         qtyB.SendKeys("1000");
 
         Assert.Equal("1º", FindOrScroll("CardPosition_0").Text);

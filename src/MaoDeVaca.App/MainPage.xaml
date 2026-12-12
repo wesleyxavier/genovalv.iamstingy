@@ -8,17 +8,34 @@
              Shell.NavBarIsVisible="False"
              BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}">
 
-    <Grid RowDefinitions="Auto,Auto,*,Auto" Padding="16,20,16,16" RowSpacing="12">
-        <VerticalStackLayout Grid.Row="0" Spacing="4">
-            <Label Text="{Binding BrandTitle}"
-                   AutomationId="BrandTitle"
-                   FontSize="26"
-                   FontAttributes="Bold"
-                   TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
-            <Label Text="Compare embalagens em segundos"
-                   FontSize="14"
-                   TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
-        </VerticalStackLayout>
+    <Grid RowDefinitions="Auto,Auto,*,Auto,Auto" Padding="16,20,16,16" RowSpacing="12">
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto" ColumnSpacing="12">
+            <VerticalStackLayout Grid.Column="0" Spacing="4">
+                <Label Text="{Binding BrandTitle}"
+                       AutomationId="BrandTitle"
+                       FontSize="26"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                <Label Text="Compare embalagens em segundos"
+                       FontSize="14"
+                       TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+            </VerticalStackLayout>
+
+            <Button Grid.Column="1"
+                    Text="Limpar Tudo"
+                    AutomationId="ClearAllButton"
+                    Command="{Binding ClearAllCommand}"
+                    VerticalOptions="Center"
+                    Padding="12,6"
+                    CornerRadius="18"
+                    FontSize="13"
+                    HeightRequest="38"
+                    MinimumHeightRequest="38"
+                    BorderWidth="1"
+                    BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                    BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                    TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+        </Grid>
 
         <VerticalStackLayout Grid.Row="1" Spacing="8">
             <FlexLayout Wrap="Wrap"
@@ -146,6 +163,35 @@
                 CornerRadius="12"
                 HeightRequest="50"
                 HorizontalOptions="Fill" />
+
+        <Border Grid.Row="4"
+                AutomationId="UndoSnackbar"
+                IsVisible="{Binding UndoVisible}"
+                BackgroundColor="{AppThemeBinding Light={StaticResource Gray900}, Dark={StaticResource SurfaceDark}}"
+                Stroke="{AppThemeBinding Light={StaticResource Gray900}, Dark={StaticResource CardBorderDark}}"
+                StrokeThickness="1"
+                StrokeShape="RoundRectangle 12"
+                Padding="14,10">
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                <Label Grid.Column="0"
+                       Text="Cartões limpos"
+                       AutomationId="UndoSnackbarLabel"
+                       TextColor="{StaticResource White}"
+                       FontSize="14"
+                       VerticalOptions="Center" />
+                <Button Grid.Column="1"
+                        Text="Desfazer"
+                        AutomationId="UndoClearButton"
+                        Command="{Binding UndoClearCommand}"
+                        BackgroundColor="Transparent"
+                        TextColor="{StaticResource PrimaryDark}"
+                        FontAttributes="Bold"
+                        FontSize="14"
+                        Padding="8,4"
+                        HeightRequest="36"
+                        MinimumHeightRequest="36" />
+            </Grid>
+        </Border>
     </Grid>
 
 </ContentPage>

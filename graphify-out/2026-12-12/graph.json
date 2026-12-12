@@ -19,7 +19,7 @@
       "source_file": "src",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc04_papel_higienico_src",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "community": 7,
       "norm_label": "src"
     },
@@ -79,7 +79,7 @@
       "source_file": "tests",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc04_papel_higienico_tests",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "community": 7,
       "norm_label": "tests"
     },
@@ -1908,7 +1908,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels",
-      "community": 42,
+      "community": 6,
       "norm_label": "costmodels.cs"
     },
     {
@@ -1924,7 +1924,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_costline",
-      "community": 42,
+      "community": 6,
       "norm_label": "costline"
     },
     {
@@ -1956,7 +1956,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_cardresult",
-      "community": 37,
+      "community": 6,
       "norm_label": "cardresult"
     },
     {
@@ -2223,7 +2223,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain.Comparison",
         "scope_chain": [
-          "s99"
+          "s103"
         ]
       },
       "_origin": "ast",
@@ -2249,7 +2249,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain.Comparison",
         "scope_chain": [
-          "s99"
+          "s103"
         ]
       },
       "_origin": "ast",
@@ -2265,7 +2265,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain.Comparison",
         "scope_chain": [
-          "s99"
+          "s103"
         ]
       },
       "_origin": "ast",
@@ -2281,7 +2281,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain.Comparison",
         "scope_chain": [
-          "s99"
+          "s103"
         ]
       },
       "_origin": "ast",
@@ -2297,7 +2297,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.Domain.Comparison",
         "scope_chain": [
-          "s99"
+          "s103"
         ]
       },
       "_origin": "ast",
@@ -2707,7 +2707,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_formatting_moneyinputhelper",
-      "community": 37,
+      "community": 47,
       "norm_label": "moneyinputhelper.cs"
     },
     {
@@ -2723,7 +2723,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_formatting_moneyinputhelper_maodevaca_domain_formatting_moneyinputhelper",
-      "community": 37,
+      "community": 47,
       "norm_label": "moneyinputhelper"
     },
     {
@@ -2733,7 +2733,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_formatting_moneyinputhelper_cs_int",
-      "community": 37,
+      "community": 47,
       "norm_label": "int"
     },
     {
@@ -2749,7 +2749,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_formatting_moneyinputhelper_maodevaca_domain_formatting_moneyinputhelper_pricecentsfrominput",
-      "community": 37,
+      "community": 47,
       "norm_label": ".pricecentsfrominput()"
     },
     {
@@ -2765,7 +2765,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_formatting_moneyinputhelper_maodevaca_domain_formatting_moneyinputhelper_formatcentsfield",
-      "community": 37,
+      "community": 47,
       "norm_label": ".formatcentsfield()"
     },
     {
@@ -3573,7 +3573,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_syncfrommodel",
-      "community": 37,
+      "community": 6,
       "norm_label": ".syncfrommodel()"
     },
     {
@@ -3589,7 +3589,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_applyresult",
-      "community": 37,
+      "community": 6,
       "norm_label": ".applyresult()"
     },
     {
@@ -4223,7 +4223,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -4239,7 +4239,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -4265,7 +4265,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -4291,7 +4291,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.E2ETests",
         "scope_chain": [
-          "s31"
+          "s33"
         ]
       },
       "_origin": "ast",
@@ -5804,7 +5804,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_moneyinputhelpertests_maodevaca_unittests_domain_moneyinputhelpertests",
-      "community": 37,
+      "community": 47,
       "norm_label": "moneyinputhelpertests"
     },
     {
@@ -5820,7 +5820,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_moneyinputhelpertests_maodevaca_unittests_domain_moneyinputhelpertests_pricecentsfrominput_shouldextractuptoninedigitsascents",
-      "community": 37,
+      "community": 47,
       "norm_label": ".pricecentsfrominput_shouldextractuptoninedigitsascents()"
     },
     {
@@ -5830,7 +5830,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_moneyinputhelpertests_cs_theory",
-      "community": 37,
+      "community": 47,
       "norm_label": "theory"
     },
     {
@@ -5840,7 +5840,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_moneyinputhelpertests_cs_inlinedata",
-      "community": 37,
+      "community": 47,
       "norm_label": "inlinedata"
     },
     {
@@ -5856,7 +5856,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_moneyinputhelpertests_maodevaca_unittests_domain_moneyinputhelpertests_formatcentsfield_shouldformatbraziliandecimaloremptywhenzero",
-      "community": 37,
+      "community": 47,
       "norm_label": ".formatcentsfield_shouldformatbraziliandecimaloremptywhenzero()"
     },
     {
@@ -5877,7 +5877,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s134"
+          "s139"
         ]
       },
       "_origin": "ast",
@@ -5893,7 +5893,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s134"
+          "s139"
         ]
       },
       "_origin": "ast",
@@ -5909,7 +5909,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s134"
+          "s139"
         ]
       },
       "_origin": "ast",
@@ -5935,7 +5935,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s134"
+          "s139"
         ]
       },
       "_origin": "ast",
@@ -5971,7 +5971,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s134"
+          "s139"
         ]
       },
       "_origin": "ast",
@@ -5987,7 +5987,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s134"
+          "s139"
         ]
       },
       "_origin": "ast",
@@ -6003,7 +6003,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s134"
+          "s139"
         ]
       },
       "_origin": "ast",
@@ -6019,7 +6019,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s134"
+          "s139"
         ]
       },
       "_origin": "ast",
@@ -6035,7 +6035,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s134"
+          "s139"
         ]
       },
       "_origin": "ast",
@@ -6051,7 +6051,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s134"
+          "s139"
         ]
       },
       "_origin": "ast",
@@ -6067,7 +6067,7 @@
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Domain",
         "scope_chain": [
-          "s134"
+          "s139"
         ]
       },
       "_origin": "ast",
@@ -8472,281 +8472,281 @@
     {
       "label": "design.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_design",
-      "community": 53,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design",
+      "community": 55,
       "norm_label": "design.md"
     },
     {
       "label": "Design",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_design_design",
-      "community": 53,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_design",
+      "community": 55,
       "norm_label": "design"
     },
     {
       "label": "Context",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/design.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_design_context",
-      "community": 53,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_context",
+      "community": 55,
       "norm_label": "context"
     },
     {
       "label": "Goals / Non-Goals",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/design.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_design_goals_non_goals",
-      "community": 53,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_goals_non_goals",
+      "community": 55,
       "norm_label": "goals / non-goals"
     },
     {
       "label": "Decisions",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/design.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_design_decisions",
-      "community": 53,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_decisions",
+      "community": 55,
       "norm_label": "decisions"
     },
     {
       "label": "Risks / Trade-offs",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/design.md",
       "source_location": "L27",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_design_risks_trade_offs",
-      "community": 53,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_risks_trade_offs",
+      "community": 55,
       "norm_label": "risks / trade-offs"
     },
     {
       "label": "proposal.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal",
-      "community": 47,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal",
+      "community": 51,
       "norm_label": "proposal.md"
     },
     {
       "label": "Proposal",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_proposal",
-      "community": 47,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_proposal",
+      "community": 51,
       "norm_label": "proposal"
     },
     {
       "label": "Why",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_why",
-      "community": 47,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_why",
+      "community": 51,
       "norm_label": "why"
     },
     {
       "label": "What Changes",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_what_changes",
-      "community": 47,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_what_changes",
+      "community": 51,
       "norm_label": "what changes"
     },
     {
       "label": "Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_capabilities",
-      "community": 47,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_capabilities",
+      "community": 51,
       "norm_label": "capabilities"
     },
     {
       "label": "New Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_new_capabilities",
-      "community": 47,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_new_capabilities",
+      "community": 51,
       "norm_label": "new capabilities"
     },
     {
       "label": "Modified Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L24",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_modified_capabilities",
-      "community": 47,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_modified_capabilities",
+      "community": 51,
       "norm_label": "modified capabilities"
     },
     {
       "label": "Impact",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L27",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_impact",
-      "community": 47,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_impact",
+      "community": 51,
       "norm_label": "impact"
     },
     {
       "label": "spec.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec",
-      "community": 50,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec",
+      "community": 53,
       "norm_label": "spec.md"
     },
     {
       "label": "ADDED Requirements",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_added_requirements",
-      "community": 50,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_added_requirements",
+      "community": 53,
       "norm_label": "added requirements"
     },
     {
       "label": "Requirement: C\u00e1lculo de papel higi\u00eanico por camada e por metro",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
-      "community": 50,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
+      "community": 53,
       "norm_label": "requirement: calculo de papel higienico por camada e por metro"
     },
     {
       "label": "Scenario: Compara\u00e7\u00e3o cl\u00e1ssica simples contra dupla no modo padr\u00e3o Camada",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_compara\u00e7\u00e3o_cl\u00e1ssica_simples_contra_dupla_no_modo_padr\u00e3o_camada",
-      "community": 50,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_compara\u00e7\u00e3o_cl\u00e1ssica_simples_contra_dupla_no_modo_padr\u00e3o_camada",
+      "community": 53,
       "norm_label": "scenario: comparacao classica simples contra dupla no modo padrao camada"
     },
     {
       "label": "Scenario: Rolos vazio equivale a 1 rolo",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_rolos_vazio_equivale_a_1_rolo",
-      "community": 50,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_rolos_vazio_equivale_a_1_rolo",
+      "community": 53,
       "norm_label": "scenario: rolos vazio equivale a 1 rolo"
     },
     {
       "label": "Requirement: Altern\u00e2ncia entre modo Camada e modo Metro",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_altern\u00e2ncia_entre_modo_camada_e_modo_metro",
-      "community": 50,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_altern\u00e2ncia_entre_modo_camada_e_modo_metro",
+      "community": 53,
       "norm_label": "requirement: alternancia entre modo camada e modo metro"
     },
     {
       "label": "Scenario: Alternar para modo Metro",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_alternar_para_modo_metro",
-      "community": 50,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_alternar_para_modo_metro",
+      "community": 53,
       "norm_label": "scenario: alternar para modo metro"
     },
     {
       "label": "tasks.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks",
-      "community": 51,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks",
+      "community": 54,
       "norm_label": "tasks.md"
     },
     {
       "label": "Tasks",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_tasks",
-      "community": 51,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_tasks",
+      "community": 54,
       "norm_label": "tasks"
     },
     {
       "label": "0. Branch",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_0_branch",
-      "community": 51,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_0_branch",
+      "community": 54,
       "norm_label": "0. branch"
     },
     {
       "label": "1. Regra de Papel Higi\u00eanico no Dom\u00ednio e Aplica\u00e7\u00e3o (TDD)",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_1_regra_de_papel_higi\u00eanico_no_dom\u00ednio_e_aplica\u00e7\u00e3o_tdd",
-      "community": 51,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_1_regra_de_papel_higi\u00eanico_no_dom\u00ednio_e_aplica\u00e7\u00e3o_tdd",
+      "community": 54,
       "norm_label": "1. regra de papel higienico no dominio e aplicacao (tdd)"
     },
     {
       "label": "2. Presentation MVVM e UI MAUI (TDD)",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_2_presentation_mvvm_e_ui_maui_tdd",
-      "community": 51,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_2_presentation_mvvm_e_ui_maui_tdd",
+      "community": 54,
       "norm_label": "2. presentation mvvm e ui maui (tdd)"
     },
     {
       "label": "3. Build Android e Testes E2E (UC04)",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_3_build_android_e_testes_e2e_uc04",
-      "community": 51,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_3_build_android_e_testes_e2e_uc04",
+      "community": 54,
       "norm_label": "3. build android e testes e2e (uc04)"
     },
     {
       "label": "4. Pr\u00e9-PR e Fechamento",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_4_pr\u00e9_pr_e_fechamento",
-      "community": 51,
+      "id": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_4_pr\u00e9_pr_e_fechamento",
+      "community": 54,
       "norm_label": "4. pre-pr e fechamento"
     },
     {
@@ -9108,6 +9108,96 @@
       "id": "openspec_specs_price_comparison_ranking_spec_scenario_apenas_um_cart\u00e3o_completo_ou_um_cart\u00e3o_incompleto_entre_tr\u00eas",
       "community": 29,
       "norm_label": "scenario: apenas um cartao completo ou um cartao incompleto entre tres"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_toilet_paper_comparison_spec",
+      "community": 50,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "toilet-paper-comparison Specification",
+      "file_type": "document",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_toilet_paper_comparison_spec_toilet_paper_comparison_specification",
+      "community": 50,
+      "norm_label": "toilet-paper-comparison specification"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_specs_toilet_paper_comparison_spec_purpose",
+      "community": 50,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_specs_toilet_paper_comparison_spec_requirements",
+      "community": 50,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Requirement: C\u00e1lculo de papel higi\u00eanico por camada e por metro",
+      "file_type": "document",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
+      "community": 50,
+      "norm_label": "requirement: calculo de papel higienico por camada e por metro"
+    },
+    {
+      "label": "Scenario: Compara\u00e7\u00e3o cl\u00e1ssica simples contra dupla no modo padr\u00e3o Camada",
+      "file_type": "document",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_specs_toilet_paper_comparison_spec_scenario_compara\u00e7\u00e3o_cl\u00e1ssica_simples_contra_dupla_no_modo_padr\u00e3o_camada",
+      "community": 50,
+      "norm_label": "scenario: comparacao classica simples contra dupla no modo padrao camada"
+    },
+    {
+      "label": "Scenario: Rolos vazio equivale a 1 rolo",
+      "file_type": "document",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_specs_toilet_paper_comparison_spec_scenario_rolos_vazio_equivale_a_1_rolo",
+      "community": 50,
+      "norm_label": "scenario: rolos vazio equivale a 1 rolo"
+    },
+    {
+      "label": "Requirement: Altern\u00e2ncia entre modo Camada e modo Metro",
+      "file_type": "document",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "openspec_specs_toilet_paper_comparison_spec_requirement_altern\u00e2ncia_entre_modo_camada_e_modo_metro",
+      "community": 50,
+      "norm_label": "requirement: alternancia entre modo camada e modo metro"
+    },
+    {
+      "label": "Scenario: Alternar para modo Metro",
+      "file_type": "document",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_specs_toilet_paper_comparison_spec_scenario_alternar_para_modo_metro",
+      "community": 50,
+      "norm_label": "scenario: alternar para modo metro"
     }
   ],
   "links": [
@@ -9117,7 +9207,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc04_papel_higienico_src",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "confidence_score": 1.0
     },
     {
@@ -9126,7 +9216,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_uc04_papel_higienico_tests",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "confidence_score": 1.0
     },
     {
@@ -22797,241 +22887,241 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/design.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_design",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_design_design",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_design",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/design.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_design_design",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_design_context",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_context",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/design.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_design_design",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_design_decisions",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_decisions",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/design.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_design_design",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_design_goals_non_goals",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_goals_non_goals",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/design.md",
       "source_location": "L27",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_design_design",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_design_risks_trade_offs",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_design_risks_trade_offs",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_proposal",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_proposal",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L19",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_proposal",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L27",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_proposal",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_impact",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_impact",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_proposal",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_what_changes",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_what_changes",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_proposal",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_why",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_why",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L24",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_capabilities",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_modified_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_modified_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/proposal.md",
       "source_location": "L21",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_capabilities",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_proposal_new_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_proposal_new_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_added_requirements",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_added_requirements",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L14",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_added_requirements",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_altern\u00e2ncia_entre_modo_camada_e_modo_metro",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_altern\u00e2ncia_entre_modo_camada_e_modo_metro",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_added_requirements",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_compara\u00e7\u00e3o_cl\u00e1ssica_simples_contra_dupla_no_modo_padr\u00e3o_camada",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_compara\u00e7\u00e3o_cl\u00e1ssica_simples_contra_dupla_no_modo_padr\u00e3o_camada",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_rolos_vazio_equivale_a_1_rolo",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_rolos_vazio_equivale_a_1_rolo",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/specs/toilet-paper-comparison/spec.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_altern\u00e2ncia_entre_modo_camada_e_modo_metro",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_alternar_para_modo_metro",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_requirement_altern\u00e2ncia_entre_modo_camada_e_modo_metro",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_specs_toilet_paper_comparison_spec_scenario_alternar_para_modo_metro",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_tasks",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_tasks",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_tasks",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_0_branch",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_0_branch",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_tasks",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_1_regra_de_papel_higi\u00eanico_no_dom\u00ednio_e_aplica\u00e7\u00e3o_tdd",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_1_regra_de_papel_higi\u00eanico_no_dom\u00ednio_e_aplica\u00e7\u00e3o_tdd",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L12",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_tasks",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_2_presentation_mvvm_e_ui_maui_tdd",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_2_presentation_mvvm_e_ui_maui_tdd",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_tasks",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_3_build_android_e_testes_e2e_uc04",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_3_build_android_e_testes_e2e_uc04",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212034100-uc04-papel-higienico/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212034100-uc04-papel-higienico/tasks.md",
       "source_location": "L23",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_tasks",
-      "target": "openspec_changes_c20261212034100_uc04_papel_higienico_tasks_4_pr\u00e9_pr_e_fechamento",
+      "source": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212034100_uc04_papel_higienico_tasks_4_pr\u00e9_pr_e_fechamento",
       "confidence_score": 1.0
     },
     {
@@ -23363,8 +23453,88 @@
       "source": "openspec_specs_price_comparison_ranking_spec_requirement_cart\u00f5es_incompletos_fora_do_ranking_e_verifica\u00e7\u00e3o_de_compatibilidade",
       "target": "openspec_specs_price_comparison_ranking_spec_scenario_apenas_um_cart\u00e3o_completo_ou_um_cart\u00e3o_incompleto_entre_tr\u00eas",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_specs_toilet_paper_comparison_spec",
+      "target": "openspec_specs_toilet_paper_comparison_spec_toilet_paper_comparison_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_specs_toilet_paper_comparison_spec_toilet_paper_comparison_specification",
+      "target": "openspec_specs_toilet_paper_comparison_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_specs_toilet_paper_comparison_spec_toilet_paper_comparison_specification",
+      "target": "openspec_specs_toilet_paper_comparison_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "openspec_specs_toilet_paper_comparison_spec_requirements",
+      "target": "openspec_specs_toilet_paper_comparison_spec_requirement_altern\u00e2ncia_entre_modo_camada_e_modo_metro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_specs_toilet_paper_comparison_spec_requirements",
+      "target": "openspec_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
+      "target": "openspec_specs_toilet_paper_comparison_spec_scenario_compara\u00e7\u00e3o_cl\u00e1ssica_simples_contra_dupla_no_modo_padr\u00e3o_camada",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_specs_toilet_paper_comparison_spec_requirement_c\u00e1lculo_de_papel_higi\u00eanico_por_camada_e_por_metro",
+      "target": "openspec_specs_toilet_paper_comparison_spec_scenario_rolos_vazio_equivale_a_1_rolo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_specs_toilet_paper_comparison_spec_requirement_altern\u00e2ncia_entre_modo_camada_e_modo_metro",
+      "target": "openspec_specs_toilet_paper_comparison_spec_scenario_alternar_para_modo_metro",
+      "confidence_score": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "57f4f702b6aa3e31cf668a1c075e9f3a25e263f7"
+  "built_at_commit": "26be54f146af665addb2ace533ad2eef717ec275"
 }

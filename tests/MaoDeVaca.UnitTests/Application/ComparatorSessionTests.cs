@@ -373,4 +373,197 @@ public class ComparatorSessionTests
         Assert.Equal(CardStatus.Winner, session.Result.Cards[0].Status);
         Assert.Equal(CardStatus.Worse, session.Result.Cards[1].Status);
     }
+
+    [Fact]
+    public void ClearAll_ShouldSaveSnapshotResetToTwoEmptyCardsAndScheduleFiveSeconds()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var timer = new FakeUndoTimer();
+        var session = new ComparatorSession(repoMock.Object, timer);
+
+        session.SetType(ComparisonType.Papel);
+        session.SetPaperMode(PaperMode.Metro);
+        session.AddCard();
+        session.UpdateCard(session.Cards[0].Id, priceCents: 2190, rolls: "12", meters: "30", layers: 2);
+        session.UpdateCard(session.Cards[1].Id, priceCents: 1590, rolls: "4", meters: "60", layers: 1);
+        session.UpdateCard(session.Cards[2].Id, priceCents: 990, rolls: "4", meters: "30", layers: 1);
+
+        var stateChangedCount = 0;
+        session.StateChanged += (_, _) => stateChangedCount++;
+
+        session.ClearAll();
+
+        Assert.Equal(ComparisonType.Papel, session.CurrentType);
+        Assert.Equal(PaperMode.Metro, session.PaperMode);
+        Assert.Equal(2, session.Cards.Count);
+        Assert.All(session.Cards, card =>
+        {
+            Assert.Equal(0, card.PriceCents);
+            Assert.Equal(string.Empty, card.Qty);
+            Assert.Equal(string.Empty, card.Rolls);
+            Assert.Equal(string.Empty, card.Meters);
+            Assert.Equal("m", card.Unit);
+            Assert.Equal(1, card.Layers);
+        });
+        Assert.False(session.Result.Ready);
+        Assert.True(session.UndoVisible);
+        Assert.Equal(TimeSpan.FromSeconds(5), timer.LastScheduledDelay);
+        Assert.True(timer.IsScheduled);
+        Assert.Equal(1, stateChangedCount);
+    }
+
+    [Fact]
+    public void UndoClear_BeforeFiveSeconds_ShouldRestoreSnapshotAndCancelTimer()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var timer = new FakeUndoTimer();
+        var session = new ComparatorSession(repoMock.Object, timer);
+
+        session.SetType(ComparisonType.Liquido);
+        session.AddCard();
+        var card0Id = session.Cards[0].Id;
+        var card1Id = session.Cards[1].Id;
+        var card2Id = session.Cards[2].Id;
+        session.UpdateCard(card0Id, priceCents: 890, qty: "1", unit: "L");
+        session.UpdateCard(card1Id, priceCents: 500, qty: "500", unit: "ml");
+        session.UpdateCard(card2Id, priceCents: 1200, qty: "1500", unit: "ml");
+
+        session.ClearAll();
+        timer.Advance(TimeSpan.FromSeconds(4.9));
+        Assert.True(session.UndoVisible);
+
+        var cancelBeforeUndo = timer.CancelCount;
+        var stateChangedCount = 0;
+        session.StateChanged += (_, _) => stateChangedCount++;
+
+        session.UndoClear();
+
+        Assert.False(session.UndoVisible);
+        Assert.False(timer.IsScheduled);
+        Assert.Equal(cancelBeforeUndo + 1, timer.CancelCount);
+        Assert.Equal(ComparisonType.Liquido, session.CurrentType);
+        Assert.Equal(3, session.Cards.Count);
+        Assert.Equal(890, session.Cards[0].PriceCents);
+        Assert.Equal("1", session.Cards[0].Qty);
+        Assert.Equal("L", session.Cards[0].Unit);
+        Assert.Equal(500, session.Cards[1].PriceCents);
+        Assert.Equal(1200, session.Cards[2].PriceCents);
+        Assert.True(session.Result.Ready);
+        Assert.Equal(CardStatus.Winner, session.Result.Cards[2].Status);
+        Assert.Equal(1, stateChangedCount);
+    }
+
+    [Fact]
+    public void UndoClear_AfterFiveSecondsElapsed_ShouldKeepClearedStateBecauseSnapshotWasDiscarded()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var timer = new FakeUndoTimer();
+        var session = new ComparatorSession(repoMock.Object, timer);
+
+        session.AddCard();
+        session.UpdateCard(session.Cards[0].Id, priceCents: 1000, qty: "500", unit: "g");
+        session.ClearAll();
+
+        timer.Advance(TimeSpan.FromSeconds(4.9));
+        Assert.True(session.UndoVisible);
+
+        var stateChangedCount = 0;
+        session.StateChanged += (_, _) => stateChangedCount++;
+
+        timer.Advance(TimeSpan.FromSeconds(0.1));
+
+        Assert.False(session.UndoVisible);
+        Assert.Equal(1, stateChangedCount);
+        Assert.Equal(2, session.Cards.Count);
+
+        session.UndoClear();
+
+        Assert.Equal(2, session.Cards.Count);
+        Assert.All(session.Cards, c => Assert.Equal(0, c.PriceCents));
+        Assert.Equal(1, stateChangedCount);
+    }
+
+    [Fact]
+    public void ClearAll_ConsecutiveCalls_ShouldKeepLatestSnapshotAndRescheduleTimer()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var timer = new FakeUndoTimer();
+        var session = new ComparatorSession(repoMock.Object, timer);
+
+        session.AddCard();
+        session.UpdateCard(session.Cards[0].Id, priceCents: 500, qty: "200", unit: "g");
+
+        session.ClearAll();
+        timer.Advance(TimeSpan.FromSeconds(3));
+        Assert.True(session.UndoVisible);
+
+        session.UpdateCard(session.Cards[0].Id, priceCents: 750, qty: "300", unit: "g");
+        session.ClearAll();
+
+        timer.Advance(TimeSpan.FromSeconds(3));
+        Assert.True(session.UndoVisible);
+
+        session.UndoClear();
+        Assert.Equal(2, session.Cards.Count);
+        Assert.Equal(750, session.Cards[0].PriceCents);
+        Assert.Equal("300", session.Cards[0].Qty);
+    }
+
+    [Fact]
+    public void DismissUndo_WhenAlreadyHidden_ShouldNotRaiseStateChanged()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var timer = new FakeUndoTimer();
+        var session = new ComparatorSession(repoMock.Object, timer);
+        var stateChangedCount = 0;
+        session.StateChanged += (_, _) => stateChangedCount++;
+
+        session.DismissUndo();
+
+        Assert.False(session.UndoVisible);
+        Assert.Equal(0, stateChangedCount);
+    }
+
+    private sealed class FakeUndoTimer : IUndoTimer
+    {
+        private TimeSpan _remaining;
+        private Action? _onElapsed;
+
+        public bool IsScheduled { get; private set; }
+        public TimeSpan? LastScheduledDelay { get; private set; }
+        public int CancelCount { get; private set; }
+
+        public void Schedule(TimeSpan delay, Action onElapsed)
+        {
+            LastScheduledDelay = delay;
+            _remaining = delay;
+            _onElapsed = onElapsed;
+            IsScheduled = true;
+        }
+
+        public void Cancel()
+        {
+            CancelCount++;
+            IsScheduled = false;
+            _onElapsed = null;
+            _remaining = TimeSpan.Zero;
+        }
+
+        public void Advance(TimeSpan duration)
+        {
+            if (!IsScheduled || _onElapsed is null)
+            {
+                return;
+            }
+
+            _remaining -= duration;
+            if (_remaining <= TimeSpan.Zero)
+            {
+                var callback = _onElapsed;
+                IsScheduled = false;
+                _onElapsed = null;
+                callback();
+            }
+        }
+    }
 }

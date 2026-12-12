@@ -14,6 +14,7 @@ public interface IComparatorSession
     IReadOnlyList<ProductInput> Cards { get; }
     ComparisonResult Result { get; }
     bool CanAdd { get; }
+    bool UndoVisible { get; }
     event EventHandler? StateChanged;
 
     void Initialize();
@@ -22,6 +23,9 @@ public interface IComparatorSession
     bool RemoveCard(int id);
     void SetType(ComparisonType type);
     void SetPaperMode(PaperMode mode);
+    void ClearAll();
+    void UndoClear();
+    void DismissUndo();
     void UpdateCard(
         int id,
         int? priceCents = null,

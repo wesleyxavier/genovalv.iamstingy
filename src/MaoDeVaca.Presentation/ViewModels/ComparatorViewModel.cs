@@ -20,7 +20,13 @@ public sealed partial class ComparatorViewModel : ObservableObject
     private bool _canAdd;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsPaperModeVisible))]
     private ComparisonType _selectedType;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsCamadaMode))]
+    [NotifyPropertyChangedFor(nameof(IsMetroMode))]
+    private PaperMode _paperMode = PaperMode.Camada;
 
     public ComparatorViewModel(IComparatorSession session)
     {
@@ -41,6 +47,12 @@ public sealed partial class ComparatorViewModel : ObservableObject
 
     public string BrandTitle => "Mão de Vaca";
 
+    public bool IsPaperModeVisible => SelectedType == ComparisonType.Papel;
+
+    public bool IsCamadaMode => PaperMode == PaperMode.Camada;
+
+    public bool IsMetroMode => PaperMode == PaperMode.Metro;
+
     public ObservableCollection<ComparisonTypeOptionViewModel> TypeOptions { get; } = [];
 
     public ObservableCollection<ProductCardViewModel> Cards { get; } = [];
@@ -51,12 +63,23 @@ public sealed partial class ComparatorViewModel : ObservableObject
     [RelayCommand]
     private void SelectType(ComparisonType type) => _session.SetType(type);
 
+    [RelayCommand]
+    private void SetPaperMode(PaperMode mode) => _session.SetPaperMode(mode);
+
+    [RelayCommand]
+    private void SetCamadaMode() => _session.SetPaperMode(PaperMode.Camada);
+
+    [RelayCommand]
+    private void SetMetroMode() => _session.SetPaperMode(PaperMode.Metro);
+
     private void OnSessionStateChanged(object? sender, EventArgs e) => SyncFromSession();
 
     private void SyncFromSession()
     {
         var currentType = _session.CurrentType;
+        var paperMode = _session.PaperMode == PaperMode.Metro ? PaperMode.Metro : PaperMode.Camada;
         SelectedType = currentType;
+        PaperMode = paperMode;
         foreach (var option in TypeOptions)
         {
             option.IsSelected = option.Type == currentType;
@@ -88,7 +111,7 @@ public sealed partial class ComparatorViewModel : ObservableObject
             {
                 existing.Index = i;
                 existing.CanRemove = canRemove;
-                existing.SyncFromModel(card, currentType, cardResult, comparisonReady);
+                existing.SyncFromModel(card, currentType, cardResult, comparisonReady, paperMode);
                 var currentIndex = Cards.IndexOf(existing);
                 if (currentIndex != i)
                 {
@@ -113,7 +136,8 @@ public sealed partial class ComparatorViewModel : ObservableObject
                     currentType,
                     card,
                     cardResult,
-                    comparisonReady));
+                    comparisonReady,
+                    paperMode));
             }
         }
     }

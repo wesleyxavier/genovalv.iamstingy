@@ -25,6 +25,8 @@ public sealed class ComparatorSession : IComparatorSession
 
     public ComparisonType CurrentType { get; private set; } = ComparisonType.Peso;
 
+    public PaperMode PaperMode { get; private set; } = PaperMode.Camada;
+
     public IReadOnlyList<ProductInput> Cards => _cards.AsReadOnly();
 
     public ComparisonResult Result { get; private set; } = new(false, 0, []);
@@ -121,6 +123,18 @@ public sealed class ComparatorSession : IComparatorSession
         RecalculateAndNotify();
     }
 
+    public void SetPaperMode(PaperMode mode)
+    {
+        var normalized = mode == PaperMode.Metro ? PaperMode.Metro : PaperMode.Camada;
+        if (normalized == PaperMode)
+        {
+            return;
+        }
+
+        PaperMode = normalized;
+        RecalculateAndNotify();
+    }
+
     public void UpdateCard(
         int id,
         int? priceCents = null,
@@ -159,7 +173,7 @@ public sealed class ComparatorSession : IComparatorSession
 
     private void RecalculateAndNotify()
     {
-        Result = ComparisonEngine.Compare(CurrentType, _cards);
+        Result = ComparisonEngine.Compare(CurrentType, _cards, new RuleOptions(PaperMode));
         StateChanged?.Invoke(this, EventArgs.Empty);
     }
 

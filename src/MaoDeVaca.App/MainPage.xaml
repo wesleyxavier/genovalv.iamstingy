@@ -20,44 +20,107 @@
                    TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
         </VerticalStackLayout>
 
-        <FlexLayout Grid.Row="1"
-                    Wrap="Wrap"
-                    JustifyContent="Start"
-                    AlignItems="Center"
-                    BindableLayout.ItemsSource="{Binding TypeOptions}">
-            <BindableLayout.ItemTemplate>
-                <DataTemplate x:DataType="vm:ComparisonTypeOptionViewModel">
-                    <Button Text="{Binding Label}"
-                            AutomationId="{Binding AutomationId}"
-                            Command="{Binding SelectCommand}"
-                            Margin="0,0,8,8"
-                            Padding="12,6"
-                            CornerRadius="18"
-                            FontSize="13"
-                            HeightRequest="38"
-                            MinimumHeightRequest="38"
-                            BorderWidth="1"
-                            BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
-                            BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
-                            TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
-                        <Button.Triggers>
-                            <DataTrigger TargetType="Button"
-                                         Binding="{Binding IsSelected}"
-                                         Value="True">
-                                <Setter Property="BackgroundColor"
-                                        Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
-                                <Setter Property="TextColor"
-                                        Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
-                                <Setter Property="FontAttributes"
-                                        Value="Bold" />
-                                <Setter Property="BorderColor"
-                                        Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
-                            </DataTrigger>
-                        </Button.Triggers>
-                    </Button>
-                </DataTemplate>
-            </BindableLayout.ItemTemplate>
-        </FlexLayout>
+        <VerticalStackLayout Grid.Row="1" Spacing="8">
+            <FlexLayout Wrap="Wrap"
+                        JustifyContent="Start"
+                        AlignItems="Center"
+                        BindableLayout.ItemsSource="{Binding TypeOptions}">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="vm:ComparisonTypeOptionViewModel">
+                        <Button Text="{Binding Label}"
+                                AutomationId="{Binding AutomationId}"
+                                Command="{Binding SelectCommand}"
+                                Margin="0,0,8,8"
+                                Padding="12,6"
+                                CornerRadius="18"
+                                FontSize="13"
+                                HeightRequest="38"
+                                MinimumHeightRequest="38"
+                                BorderWidth="1"
+                                BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                                BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                                TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
+                            <Button.Triggers>
+                                <DataTrigger TargetType="Button"
+                                             Binding="{Binding IsSelected}"
+                                             Value="True">
+                                    <Setter Property="BackgroundColor"
+                                            Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                                    <Setter Property="TextColor"
+                                            Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
+                                    <Setter Property="FontAttributes"
+                                            Value="Bold" />
+                                    <Setter Property="BorderColor"
+                                            Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                                </DataTrigger>
+                            </Button.Triggers>
+                        </Button>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </FlexLayout>
+
+            <HorizontalStackLayout Spacing="8"
+                                   IsVisible="{Binding IsPaperModeVisible}">
+                <Label Text="Comparar por:"
+                       VerticalOptions="Center"
+                       FontSize="13"
+                       TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+                <Button Text="Camada"
+                        AutomationId="PaperModeCamadaButton"
+                        Command="{Binding SetCamadaModeCommand}"
+                        Padding="12,4"
+                        CornerRadius="16"
+                        FontSize="13"
+                        HeightRequest="38"
+                        MinimumHeightRequest="38"
+                        BorderWidth="1"
+                        BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                        TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
+                    <Button.Triggers>
+                        <DataTrigger TargetType="Button"
+                                     Binding="{Binding IsCamadaMode}"
+                                     Value="True">
+                            <Setter Property="BackgroundColor"
+                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                            <Setter Property="TextColor"
+                                    Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
+                            <Setter Property="FontAttributes"
+                                    Value="Bold" />
+                            <Setter Property="BorderColor"
+                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                        </DataTrigger>
+                    </Button.Triggers>
+                </Button>
+                <Button Text="Metro"
+                        AutomationId="PaperModeMetroButton"
+                        Command="{Binding SetMetroModeCommand}"
+                        Padding="12,4"
+                        CornerRadius="16"
+                        FontSize="13"
+                        HeightRequest="38"
+                        MinimumHeightRequest="38"
+                        BorderWidth="1"
+                        BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                        TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
+                    <Button.Triggers>
+                        <DataTrigger TargetType="Button"
+                                     Binding="{Binding IsMetroMode}"
+                                     Value="True">
+                            <Setter Property="BackgroundColor"
+                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                            <Setter Property="TextColor"
+                                    Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
+                            <Setter Property="FontAttributes"
+                                    Value="Bold" />
+                            <Setter Property="BorderColor"
+                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                        </DataTrigger>
+                    </Button.Triggers>
+                </Button>
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
 
         <ScrollView Grid.Row="2">
             <VerticalStackLayout Spacing="12"

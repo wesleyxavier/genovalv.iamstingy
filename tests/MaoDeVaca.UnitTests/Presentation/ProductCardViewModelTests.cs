@@ -244,4 +244,72 @@ public class ProductCardViewModelTests
         Assert.Equal("•", vm.PositionText);
         Assert.Equal(string.Empty, vm.VerdictText);
     }
+
+    [Fact]
+    public void LayersSelector_ShouldBeVisibleOnlyForPapelCamadaAndUpdateAutomationIds()
+    {
+        var vm = new ProductCardViewModel(
+            id: 1,
+            index: 1,
+            canRemove: false,
+            onRemove: _ => { },
+            comparisonType: ComparisonType.Papel,
+            model: new ProductInput { Id = 1, Unit = "m", Layers = 1 },
+            paperMode: PaperMode.Camada);
+
+        Assert.True(vm.ShowLayersSelector);
+        Assert.True(vm.IsSimples);
+        Assert.False(vm.IsDupla);
+        Assert.Equal("LayersSimplesButton_1", vm.LayersSimplesAutomationId);
+        Assert.Equal("LayersDuplaButton_1", vm.LayersDuplaAutomationId);
+
+        vm.Index = 0;
+        Assert.Equal("LayersSimplesButton_0", vm.LayersSimplesAutomationId);
+        Assert.Equal("LayersDuplaButton_0", vm.LayersDuplaAutomationId);
+
+        vm.SyncFromModel(
+            new ProductInput { Id = 1, Unit = "m", Layers = 2 },
+            ComparisonType.Papel,
+            paperMode: PaperMode.Metro);
+
+        Assert.False(vm.ShowLayersSelector);
+        Assert.False(vm.IsSimples);
+        Assert.True(vm.IsDupla);
+
+        vm.SyncFromModel(
+            new ProductInput { Id = 1, Unit = "g", Layers = 1 },
+            ComparisonType.Peso,
+            paperMode: PaperMode.Camada);
+
+        Assert.False(vm.ShowLayersSelector);
+    }
+
+    [Fact]
+    public void SetLayersCommands_ShouldUpdateLayersAndInvokePatchCallback()
+    {
+        var patches = new List<ProductInputPatch>();
+        var vm = new ProductCardViewModel(
+            id: 5,
+            index: 0,
+            canRemove: false,
+            onRemove: _ => { },
+            onUpdate: (_, patch) => patches.Add(patch),
+            comparisonType: ComparisonType.Papel,
+            model: new ProductInput { Id = 5, Unit = "m", Layers = 1 });
+
+        vm.SetDuplaCommand.Execute(null);
+        Assert.False(vm.IsSimples);
+        Assert.True(vm.IsDupla);
+        Assert.Equal(2, patches[^1].Layers);
+
+        vm.SetSimplesCommand.Execute(null);
+        Assert.True(vm.IsSimples);
+        Assert.False(vm.IsDupla);
+        Assert.Equal(1, patches[^1].Layers);
+
+        vm.SetLayersCommand.Execute(2);
+        Assert.True(vm.IsDupla);
+        Assert.Equal(2, patches[^1].Layers);
+        Assert.Equal(3, patches.Count);
+    }
 }

@@ -28,6 +28,8 @@ public sealed partial class ProductCardViewModel : ObservableObject
     private readonly Action<int> _onRemove;
     private readonly Action<int, ProductInputPatch>? _onUpdate;
     private ComparisonType? _comparisonType;
+    private PaperMode _paperMode = PaperMode.Camada;
+    private int _layers = 1;
     private bool _isSyncing;
     private int _priceCents;
     private string _priceText = string.Empty;
@@ -43,6 +45,8 @@ public sealed partial class ProductCardViewModel : ObservableObject
     [NotifyPropertyChangedFor(nameof(QtyAutomationId))]
     [NotifyPropertyChangedFor(nameof(RollsAutomationId))]
     [NotifyPropertyChangedFor(nameof(MetersAutomationId))]
+    [NotifyPropertyChangedFor(nameof(LayersSimplesAutomationId))]
+    [NotifyPropertyChangedFor(nameof(LayersDuplaAutomationId))]
     [NotifyPropertyChangedFor(nameof(CardPositionAutomationId))]
     [NotifyPropertyChangedFor(nameof(CardPrimaryCostAutomationId))]
     [NotifyPropertyChangedFor(nameof(CardSecondaryCostAutomationId))]
@@ -57,6 +61,7 @@ public sealed partial class ProductCardViewModel : ObservableObject
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(ShowQuantityInput))]
     [NotifyPropertyChangedFor(nameof(ShowUnitSelector))]
+    [NotifyPropertyChangedFor(nameof(ShowLayersSelector))]
     private bool _isPaper;
 
     [ObservableProperty]
@@ -98,7 +103,8 @@ public sealed partial class ProductCardViewModel : ObservableObject
         ComparisonType comparisonType = ComparisonType.Peso,
         ProductInput? model = null,
         CardResult? cardResult = null,
-        bool comparisonReady = false)
+        bool comparisonReady = false,
+        PaperMode paperMode = PaperMode.Camada)
     {
         ArgumentNullException.ThrowIfNull(onRemove);
         Id = id;
@@ -115,7 +121,8 @@ public sealed partial class ProductCardViewModel : ObservableObject
             },
             comparisonType,
             cardResult,
-            comparisonReady);
+            comparisonReady,
+            paperMode);
     }
 
     public int Id { get; }
@@ -134,6 +141,10 @@ public sealed partial class ProductCardViewModel : ObservableObject
 
     public string MetersAutomationId => $"MetersEntry_{Index}";
 
+    public string LayersSimplesAutomationId => $"LayersSimplesButton_{Index}";
+
+    public string LayersDuplaAutomationId => $"LayersDuplaButton_{Index}";
+
     public string CardPositionAutomationId => $"CardPosition_{Index}";
 
     public string CardPrimaryCostAutomationId => $"CardPrimaryCost_{Index}";
@@ -147,6 +158,12 @@ public sealed partial class ProductCardViewModel : ObservableObject
     public bool ShowQuantityInput => !IsPaper;
 
     public bool ShowUnitSelector => !IsPaper && UnitOptions.Count > 1;
+
+    public bool ShowLayersSelector => IsPaper && _paperMode == PaperMode.Camada;
+
+    public bool IsSimples => _layers == 1;
+
+    public bool IsDupla => _layers == 2;
 
     public bool ShowHint => !IsReadyWithCost;
 
@@ -265,7 +282,8 @@ public sealed partial class ProductCardViewModel : ObservableObject
         ProductInput model,
         ComparisonType comparisonType,
         CardResult? cardResult = null,
-        bool comparisonReady = false)
+        bool comparisonReady = false,
+        PaperMode paperMode = PaperMode.Camada)
     {
         ArgumentNullException.ThrowIfNull(model);
 
@@ -274,6 +292,8 @@ public sealed partial class ProductCardViewModel : ObservableObject
         {
             var metadata = ComparisonTypeCatalog.Get(comparisonType);
             var selectedUnit = string.IsNullOrEmpty(model.Unit) ? metadata.DefaultUnit : model.Unit;
+            var normalizedMode = paperMode == PaperMode.Metro ? PaperMode.Metro : PaperMode.Camada;
+            var normalizedLayers = model.Layers == 2 ? 2 : 1;
 
             if (_comparisonType != comparisonType)
             {
@@ -298,6 +318,19 @@ public sealed partial class ProductCardViewModel : ObservableObject
                 {
                     option.IsSelected = string.Equals(option.Value, selectedUnit, StringComparison.Ordinal);
                 }
+            }
+
+            if (_paperMode != normalizedMode)
+            {
+                _paperMode = normalizedMode;
+                OnPropertyChanged(nameof(ShowLayersSelector));
+            }
+
+            if (_layers != normalizedLayers)
+            {
+                _layers = normalizedLayers;
+                OnPropertyChanged(nameof(IsSimples));
+                OnPropertyChanged(nameof(IsDupla));
             }
 
             _priceCents = model.PriceCents;
@@ -378,4 +411,25 @@ public sealed partial class ProductCardViewModel : ObservableObject
 
         _onUpdate?.Invoke(Id, new ProductInputPatch(Unit: unit));
     }
+
+    [RelayCommand]
+    private void SetLayers(int layers)
+    {
+        var normalized = layers == 2 ? 2 : 1;
+        if (normalized == _layers)
+        {
+            return;
+        }
+
+        _layers = normalized;
+        OnPropertyChanged(nameof(IsSimples));
+        OnPropertyChanged(nameof(IsDupla));
+        _onUpdate?.Invoke(Id, new ProductInputPatch(Layers: normalized));
+    }
+
+    [RelayCommand]
+    private void SetSimples() => SetLayers(1);
+
+    [RelayCommand]
+    private void SetDupla() => SetLayers(2);
 }

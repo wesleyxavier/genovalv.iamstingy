@@ -345,4 +345,32 @@ public class ComparatorSessionTests
         Assert.Equal(0, session.Result.CompleteCount);
         Assert.All(session.Result.Cards, c => Assert.Equal(CardStatus.Pending, c.Status));
     }
+
+    [Fact]
+    public void PaperMode_ShouldDefaultToCamadaAndRecalculateOnSetPaperMode()
+    {
+        var repoMock = CreateEmptyRepositoryMock();
+        var session = new ComparatorSession(repoMock.Object);
+
+        Assert.Equal(PaperMode.Camada, session.PaperMode);
+
+        session.SetType(ComparisonType.Papel);
+        session.UpdateCard(session.Cards[0].Id, priceCents: 2190, rolls: "12", meters: "30", layers: 1);
+        session.UpdateCard(session.Cards[1].Id, priceCents: 1590, rolls: "4", meters: "60", layers: 2);
+
+        Assert.Equal(CardStatus.Worse, session.Result.Cards[0].Status);
+        Assert.Equal(CardStatus.Winner, session.Result.Cards[1].Status);
+
+        var stateChangedCount = 0;
+        session.StateChanged += (_, _) => stateChangedCount++;
+
+        session.SetPaperMode(PaperMode.Camada);
+        Assert.Equal(0, stateChangedCount);
+
+        session.SetPaperMode(PaperMode.Metro);
+        Assert.Equal(PaperMode.Metro, session.PaperMode);
+        Assert.Equal(1, stateChangedCount);
+        Assert.Equal(CardStatus.Winner, session.Result.Cards[0].Status);
+        Assert.Equal(CardStatus.Worse, session.Result.Cards[1].Status);
+    }
 }

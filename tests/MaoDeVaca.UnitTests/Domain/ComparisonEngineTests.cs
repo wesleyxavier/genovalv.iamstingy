@@ -183,4 +183,95 @@ public class ComparisonEngineTests
         Assert.Equal("Compare peso com peso, ou papel higiênico com papel higiênico.", mismatch);
         Assert.Null(compatible);
     }
+
+    private static ProductInput PaperCard(
+        int priceCents,
+        string rolls,
+        string meters,
+        int layers = 1) => new()
+    {
+        Id = _nextId++,
+        PriceCents = priceCents,
+        Unit = "m",
+        Rolls = rolls,
+        Meters = meters,
+        Layers = layers
+    };
+
+    [Fact]
+    public void Papel_PrdExample_CamadaMode_ShouldMakeBWinnerAndAPlus83Point6Pct()
+    {
+        var cards = new[]
+        {
+            PaperCard(2190, "12", "30", 1),
+            PaperCard(1590, "4", "60", 2)
+        };
+
+        foreach (var options in new RuleOptions?[] { null, new RuleOptions(PaperMode.Camada) })
+        {
+            var result = ComparisonEngine.Compare(ComparisonType.Papel, cards, options);
+
+            Assert.True(result.Ready);
+            Assert.Equal([CardStatus.Worse, CardStatus.Winner], result.Cards.Select(c => c.Status).ToArray());
+            Assert.Equal("+83,6%", CostFormatter.FormatDiffPct(result.Cards[0].DiffPct!.Value));
+            Assert.True(result.Cards[0].Cost!.Secondary!.Value < result.Cards[1].Cost!.Secondary!.Value);
+        }
+    }
+
+    [Fact]
+    public void Papel_EmptyRolls_ShouldEqualOneRollAndTie()
+    {
+        var result = ComparisonEngine.Compare(ComparisonType.Papel,
+        [
+            PaperCard(1000, "", "100"),
+            PaperCard(1000, "1", "100")
+        ]);
+
+        Assert.True(result.Ready);
+        Assert.Equal(CardStatus.Winner, result.Cards[0].Status);
+        Assert.Equal(CardStatus.Tie, result.Cards[1].Status);
+    }
+
+    [Fact]
+    public void Papel_MetroMode_ShouldMakeAWinnerAndBPlus8Point9Pct()
+    {
+        var a = PaperCard(2190, "12", "30", 1);
+        var b = PaperCard(1590, "4", "60", 2);
+
+        var result = ComparisonEngine.Compare(
+            ComparisonType.Papel,
+            [a, b],
+            new RuleOptions(PaperMode.Metro));
+
+        Assert.Equal([CardStatus.Winner, CardStatus.Worse], result.Cards.Select(c => c.Status).ToArray());
+        Assert.Equal("/100 m", result.Cards[0].Cost!.Primary.Suffix);
+        Assert.Equal("R$ 6,08/100 m", CostFormatter.FormatCostLine(result.Cards[0].Cost!.Primary));
+        Assert.Equal("R$ 6,63/100 m", CostFormatter.FormatCostLine(result.Cards[1].Cost!.Primary));
+        Assert.Equal("R$ 3,31/100 m de camada", CostFormatter.FormatCostLine(result.Cards[1].Cost!.Secondary!));
+        Assert.Equal(8.9041m, decimal.Round(result.Cards[1].DiffPct!.Value, 4, MidpointRounding.AwayFromZero));
+        Assert.Equal("+8,9%", CostFormatter.FormatDiffPct(result.Cards[1].DiffPct!.Value));
+    }
+
+    [Fact]
+    public void Papel_MetroMode_ShouldIgnoreLayersAndApplyTieThreshold()
+    {
+        var a = PaperCard(2190, "12", "30", 1);
+        var b1 = PaperCard(1590, "4", "60", 1);
+        var b2 = PaperCard(1590, "4", "60", 2);
+
+        var r1 = ComparisonEngine.Compare(ComparisonType.Papel, [a, b1], new RuleOptions(PaperMode.Metro));
+        var r2 = ComparisonEngine.Compare(ComparisonType.Papel, [a, b2], new RuleOptions(PaperMode.Metro));
+
+        Assert.Equal(r1.Cards[1].DiffPct, r2.Cards[1].DiffPct);
+
+        var tieResult = ComparisonEngine.Compare(
+            ComparisonType.Papel,
+            [
+                PaperCard(10000, "1", "100", 1),
+                PaperCard(10099, "1", "100", 1)
+            ],
+            new RuleOptions(PaperMode.Metro));
+
+        Assert.Equal(CardStatus.Tie, tieResult.Cards[1].Status);
+    }
 }

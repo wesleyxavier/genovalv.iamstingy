@@ -131,14 +131,4 @@ public class MeasureCostRuleTests
         Assert.Equal(0.1m, peso.Compute(Card(3, "0,3", "kg"))!.Primary.Value);
         Assert.Equal(0.1m, comprimento.Compute(Card(3, "0,3", "m"))!.Primary.Value);
     }
-
-    [Fact]
-    public void PapelRulePlaceholder_ShouldReturnNullUntilUc04()
-    {
-        var papel = CostRuleRegistry.Get(ComparisonType.Papel);
-        var input = new ProductInput { Id = 1, PriceCents = 2190, Rolls = "12", Meters = "30", Layers = 1 };
-
-        Assert.False(papel.IsComplete(input));
-        Assert.Null(papel.Compute(input, new RuleOptions(PaperMode.Camada)));
-    }
 }

@@ -19,6 +19,16 @@ public sealed class SqliteStateRepositoryTests : IDisposable
     private string CreateDbPath(string name = "state.db3")
         => Path.Combine(_tempDir, name);
 
+    [Fact]
+    public void BundledSqlite_ShouldIncludeCve20256965Fix()
+    {
+        using var connection = new SQLiteConnection(CreateDbPath());
+
+        var version = new Version(connection.ExecuteScalar<string>("select sqlite_version()"));
+
+        Assert.True(version >= new Version(3, 50, 2), $"SQLite {version} é vulnerável a CVE-2025-6965.");
+    }
+
     [Theory]
     [InlineData(null)]
     [InlineData("")]

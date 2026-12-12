@@ -1,16 +1,16 @@
 # Graph Report - genovalv.iamstingy  (2026-12-12)
 
 ## Corpus Check
-- 128 files · ~64,290 words
+- 131 files · ~65,164 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 996 nodes · 1683 edges · 77 communities (70 shown, 7 thin omitted)
+- 1025 nodes · 1711 edges · 83 communities (78 shown, 5 thin omitted)
 - Extraction: 89% EXTRACTED · 11% INFERRED · 0% AMBIGUOUS · INFERRED: 185 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `35929087`
+- Built from commit: `8527b8d7`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -82,6 +82,12 @@
 - ADDED Requirements
 - Tasks
 - Design
+- ComparisonType
+- PaperMode
+- App
+- Design
+- Proposal
+- Tasks
 
 ## God Nodes (most connected - your core abstractions)
 1. `ContentView` - 43 edges
@@ -100,21 +106,21 @@
   tests/MaoDeVaca.UnitTests/Application/ComparatorSessionTests.cs → src/MaoDeVaca.Application/Abstractions/IUndoTimer.cs
 - `FakeViewModelUndoTimer` --implements--> `IUndoTimer`  [EXTRACTED]
   tests/MaoDeVaca.UnitTests/Presentation/ComparatorViewModelTests.cs → src/MaoDeVaca.Application/Abstractions/IUndoTimer.cs
+- `App` --references--> `IComparatorSession`  [EXTRACTED]
+  src/MaoDeVaca.App/App.xaml.cs → src/MaoDeVaca.Application/Sessions/IComparatorSession.cs
 - `MainPage` --inherits--> `ContentPage`  [EXTRACTED]
   src/MaoDeVaca.App/MainPage.xaml.cs → src/MaoDeVaca.App/MainPage.xaml
 - `ProductCardView` --inherits--> `ContentView`  [EXTRACTED]
   src/MaoDeVaca.App/Views/ProductCardView.xaml.cs → src/MaoDeVaca.App/Views/ProductCardView.xaml
-- `InMemoryStateRepository` --implements--> `IStateRepository`  [EXTRACTED]
-  src/MaoDeVaca.Infrastructure/Persistence/InMemoryStateRepository.cs → src/MaoDeVaca.Application/Abstractions/IStateRepository.cs
 
 ## Import Cycles
 - None detected.
 
-## Communities (77 total, 7 thin omitted)
+## Communities (83 total, 5 thin omitted)
 
 ### Community 0 - "Mão de Vaca (genovalv.iamstingy) — Instruções para Agentes de IA"
-Cohesion: 0.09
-Nodes (20): Comandos, Convenções, Delegation Rule (For Parent Agent), Fluxo de especificação, Mão de Vaca (genovalv.iamstingy) — Instruções para Agentes de IA, Propósito, ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO, Regras de operação (+12 more)
+Cohesion: 0.08
+Nodes (23): Comandos, Convenções, Delegation Rule (For Parent Agent), Fluxo de especificação, Mão de Vaca (genovalv.iamstingy) — Instruções para Agentes de IA, Propósito, ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO, Regras de operação (+15 more)
 
 ### Community 1 - "SKILL.md"
 Cohesion: 0.17
@@ -133,24 +139,24 @@ Cohesion: 0.25
 Nodes (7): Answers to common questions, Checking things, Set up checks and actions, Setting things up, Something is wrong, Stores, Where things live
 
 ### Community 5 - "Mão de Vaca (genovalv.iamstingy)"
-Cohesion: 0.19
-Nodes (7): MaoDeVaca.Domain.Enums, MaoDeVaca.Domain.Entities, MaoDeVaca.UnitTests.Domain, MaoDeVaca.Domain.Formatting, MaoDeVaca.Domain.Comparison, MeasureUnit, CardStatus
+Cohesion: 0.20
+Nodes (5): MaoDeVaca.Domain.Entities, MaoDeVaca.UnitTests.Domain, MaoDeVaca.Domain.Formatting, MaoDeVaca.Domain.Comparison, MeasureUnit
 
 ### Community 6 - "ComparatorViewModel"
-Cohesion: 0.05
-Nodes (24): Application, IActivationState, ObservableObject, EventArgs, App, IReadOnlyList, IComparatorSession, AppThemeMode (+16 more)
+Cohesion: 0.19
+Nodes (4): bool, ObservableCollection, RelayCommand, ComparatorViewModel
 
 ### Community 7 - "MaoDeVaca.UnitTests.csproj"
-Cohesion: 0.07
-Nodes (30): net11.0-android37, Appium.WebDriver (9.1.0), coverlet.collector (6.0.4), Microsoft.Extensions.DependencyInjection (11.0.1), Microsoft.Extensions.Logging.Debug (11.0.0), Microsoft.Maui.Controls ($(MauiVersion)), Moq (4.21.0), sqlite-net-pcl (1.9.172) (+22 more)
+Cohesion: 0.06
+Nodes (32): net11.0-android37, Appium.WebDriver (9.1.0), coverlet.collector (6.0.4), Microsoft.Extensions.DependencyInjection (11.0.1), Microsoft.Extensions.Logging.Debug (11.0.0), Microsoft.Maui.Controls ($(MauiVersion)), Moq (4.21.0), sqlite-net-pcl (1.9.172) (+24 more)
 
 ### Community 20 - "MaoDeVaca.App"
-Cohesion: 0.15
-Nodes (12): NumberFormatInfo, IReadOnlyDictionary, CostRuleRegistry, CostFormatter, Fact, InlineData, Theory, CostFormatterTests (+4 more)
+Cohesion: 0.14
+Nodes (13): NumberFormatInfo, CostLine, IReadOnlyDictionary, CostRuleRegistry, CostFormatter, Fact, InlineData, Theory (+5 more)
 
 ### Community 21 - "ComparatorSession"
 Cohesion: 0.09
-Nodes (16): ClearSnapshot, Dictionary, Mock, IReadOnlyList, IStateRepository, int, IReadOnlyList, List (+8 more)
+Nodes (15): ClearSnapshot, Dictionary, Mock, IReadOnlyList, IStateRepository, int, IReadOnlyList, List (+7 more)
 
 ### Community 22 - "AppiumSessionFixture"
 Cohesion: 0.10
@@ -184,6 +190,10 @@ Nodes (9): ADDED Requirements, Requirement: Adição de cartões até o limite m
 Cohesion: 0.17
 Nodes (11): price-comparison-ranking Specification, Purpose, Requirement: Cartões incompletos fora do ranking e verificação de compatibilidade, Requirement: Normalização em unidade-base e custo secundário com aritmética decimal exata, Requirement: Ranking instantâneo sem reordenação de cartões e diferença percentual, Requirements, Scenario: Apenas um cartão completo ou um cartão incompleto entre três, Scenario: Comparar 700 g por R$ 8,33 contra 1 kg por R$ 12,00 (+3 more)
 
+### Community 30 - "Tasks"
+Cohesion: 0.10
+Nodes (11): Action, TimeSpan, IUndoTimer, Action, TimeSpan, FakeUndoTimer, Action, Fact (+3 more)
+
 ### Community 31 - "Design"
 Cohesion: 0.25
 Nodes (7): Capabilities, Impact, Modified Capabilities, New Capabilities, Proposal, What Changes, Why
@@ -205,8 +215,8 @@ Cohesion: 0.20
 Nodes (9): ADDED Requirements, Requirement: Adaptação de unidades e campos conforme o tipo selecionado, Requirement: Exibição e seleção dos cinco tipos de comparação, Requirement: Preservação de preço e limpeza de medidas ao trocar de tipo, Scenario: Alternar para Líquido e depois Unidade e Comprimento, Scenario: Alternar para Papel higiênico, Scenario: Estado inicial do seletor de tipos, Scenario: Selecionar novamente o tipo já ativo (+1 more)
 
 ### Community 37 - "ProductCardViewModelTests"
-Cohesion: 0.07
-Nodes (17): CardResult, ComparisonResult, CostLine, Action, bool, int, ObservableCollection, RelayCommand (+9 more)
+Cohesion: 0.08
+Nodes (15): CardResult, Action, bool, int, ObservableCollection, RelayCommand, string, ProductCardViewModel (+7 more)
 
 ### Community 38 - "Proposal"
 Cohesion: 0.25
@@ -226,7 +236,7 @@ Nodes (7): IEnumerable, IReadOnlyList, string, ComparisonEngine, Fact, int, Comp
 
 ### Community 42 - "DecimalInputHelper"
 Cohesion: 0.08
-Nodes (22): GeneratedRegex, Regex, Cost, RuleOptions, ICostRule, decimal, IReadOnlyDictionary, string (+14 more)
+Nodes (21): GeneratedRegex, Regex, Cost, RuleOptions, ICostRule, decimal, IReadOnlyDictionary, string (+13 more)
 
 ### Community 43 - "ADDED Requirements"
 Cohesion: 0.20
@@ -277,8 +287,8 @@ Cohesion: 0.33
 Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
 
 ### Community 56 - "Proposal"
-Cohesion: 0.14
-Nodes (9): Action, TimeSpan, IUndoTimer, Action, TimeSpan, FakeUndoTimer, Action, TimeSpan (+1 more)
+Cohesion: 0.19
+Nodes (4): AppThemeMode, IReadOnlyList, List, InMemoryStateRepository
 
 ### Community 57 - "ADDED Requirements"
 Cohesion: 0.22
@@ -301,24 +311,24 @@ Cohesion: 0.33
 Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
 
 ### Community 62 - "MaoDeVaca.Application.Abstractions"
-Cohesion: 0.17
+Cohesion: 0.18
 Nodes (10): MaoDeVaca.UnitTests.Application, MaoDeVaca.Infrastructure, MaoDeVaca.Infrastructure.Timers, MaoDeVaca.Infrastructure.Persistence, MaoDeVaca.Application.Abstractions, MaoDeVaca.UnitTests.Infrastructure, MaoDeVaca.Application.Sessions, ClearSnapshot (+2 more)
 
 ### Community 63 - "MaoDeVaca.Domain"
-Cohesion: 0.18
-Nodes (7): MaoDeVaca.UnitTests.Presentation, MaoDeVaca.Presentation.ViewModels, MaoDeVaca.Domain, decimal, int, ComparisonConstants, ProductInputPatch
+Cohesion: 0.24
+Nodes (5): MaoDeVaca.UnitTests.Presentation, MaoDeVaca.Domain.Enums, MaoDeVaca.Presentation.ViewModels, CardStatus, ProductInputPatch
 
 ### Community 64 - "MaoDeVaca.App"
-Cohesion: 0.20
-Nodes (5): MaoDeVaca.App, MauiAppCompatActivity, Shell, AppShell, MainActivity
+Cohesion: 0.11
+Nodes (10): MaoDeVaca.App, MauiAppCompatActivity, MauiApplication, Shell, AppShell, MauiApp, MauiProgram, MainActivity (+2 more)
 
 ### Community 65 - ".CreateMauiApp"
 Cohesion: 0.27
 Nodes (5): int, MoneyInputHelper, InlineData, Theory, MoneyInputHelperTests
 
 ### Community 66 - "Proposal"
-Cohesion: 0.25
-Nodes (5): MauiApplication, MauiApp, MauiProgram, MauiApp, MainApplication
+Cohesion: 0.21
+Nodes (4): IReadOnlyList, IComparatorSession, ComparisonResult, EventArgs
 
 ### Community 67 - "ADDED Requirements"
 Cohesion: 0.25
@@ -331,6 +341,10 @@ Nodes (8): offline-persistence-and-theme Specification, Purpose, Requirement: Al
 ### Community 69 - "Design"
 Cohesion: 0.33
 Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
+
+### Community 70 - "ComparisonConstantsTests.cs"
+Cohesion: 0.17
+Nodes (7): MaoDeVaca.Domain, decimal, int, ComparisonConstants, UnitOption, Fact, ComparisonConstantsTests
 
 ### Community 72 - "App"
 Cohesion: 0.40
@@ -352,25 +366,49 @@ Nodes (6): 0. Branch, 1. Persistência SQLite e Tema no Domínio/Aplicação/Inf
 Cohesion: 0.33
 Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
 
+### Community 77 - "ComparisonType"
+Cohesion: 0.22
+Nodes (6): ObservableObject, ComparisonType, Action, bool, RelayCommand, ComparisonTypeOptionViewModel
+
+### Community 78 - "PaperMode"
+Cohesion: 0.31
+Nodes (3): PaperMode, Fact, DependencyInjectionTests
+
+### Community 79 - "App"
+Cohesion: 0.29
+Nodes (5): Application, IActivationState, EventArgs, App, Window
+
+### Community 80 - "Design"
+Cohesion: 0.25
+Nodes (7): Context, Decisions, Design, Evidência, Goals / Non-Goals, Migration Plan, Risks / Trade-offs
+
+### Community 81 - "Proposal"
+Cohesion: 0.25
+Nodes (7): Capabilities, Impact, Modified Capabilities, New Capabilities, Proposal, What Changes, Why
+
+### Community 82 - "Tasks"
+Cohesion: 0.29
+Nodes (6): 0. Branch, 1. Correção da dependência, 2. Versão 1.0.1, 3. Pré-PR e PR, Tasks, Workflow follow-up
+
 ## Knowledge Gaps
-- **299 isolated node(s):** `BrandTitle`, `ThemeButtonText`, `ThemeAccessibilityLabel`, `ToggleThemeCommand`, `ClearAllCommand` (+294 more)
+- **319 isolated node(s):** `BrandTitle`, `ThemeButtonText`, `ThemeAccessibilityLabel`, `ToggleThemeCommand`, `ClearAllCommand` (+314 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **7 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `ComparisonType` connect `ComparisonType` to `Proposal`, `ProductCardViewModelTests`, `ComparatorViewModel`, `.Compare`, `DecimalInputHelper`, `ComparisonTypeCatalog.cs`, `MaoDeVaca.App`, `ComparatorSession`, `.Get_ShouldReturnExpectedLabelDefaultUnitAndUnitOptions`, `Proposal`?**
+  _High betweenness centrality (0.047) - this node is a cross-community bridge._
 - **Why does `AppiumSessionFixture` connect `AppiumSessionFixture` to `ComparisonTypeCatalog.cs`?**
-  _High betweenness centrality (0.053) - this node is a cross-community bridge._
-- **Why does `MaoDeVaca.Domain.Enums` connect `Mão de Vaca (genovalv.iamstingy)` to `MaoDeVaca.App`, `ProductCardViewModelTests`, `ComparatorViewModel`, `ComparatorSession`, `MaoDeVaca.Application.Abstractions`, `MaoDeVaca.Domain`?**
-  _High betweenness centrality (0.053) - this node is a cross-community bridge._
-- **Why does `ComparisonType` connect `ComparatorViewModel` to `ProductCardViewModelTests`, `.Compare`, `DecimalInputHelper`, `ComparisonTypeCatalog.cs`, `MaoDeVaca.App`, `ComparatorSession`, `.Get_ShouldReturnExpectedLabelDefaultUnitAndUnitOptions`?**
-  _High betweenness centrality (0.049) - this node is a cross-community bridge._
+  _High betweenness centrality (0.044) - this node is a cross-community bridge._
+- **Why does `MaoDeVaca.Domain.Enums` connect `MaoDeVaca.Domain` to `MaoDeVaca.App`, `Mão de Vaca (genovalv.iamstingy)`, `ComparisonConstantsTests.cs`, `DecimalInputHelper`, `ComparisonType`, `PaperMode`, `Proposal`, `MaoDeVaca.Application.Abstractions`?**
+  _High betweenness centrality (0.040) - this node is a cross-community bridge._
 - **What connects `BrandTitle`, `ThemeButtonText`, `ThemeAccessibilityLabel` to the rest of the system?**
-  _299 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _319 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Mão de Vaca (genovalv.iamstingy) — Instruções para Agentes de IA` be split into smaller, more focused modules?**
-  _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
-- **Should `ComparatorViewModel` be split into smaller, more focused modules?**
-  _Cohesion score 0.05325140809011777 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07692307692307693 - nodes in this community are weakly interconnected._
 - **Should `MaoDeVaca.UnitTests.csproj` be split into smaller, more focused modules?**
-  _Cohesion score 0.06666666666666667 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0627177700348432 - nodes in this community are weakly interconnected._
+- **Should `MaoDeVaca.App` be split into smaller, more focused modules?**
+  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._

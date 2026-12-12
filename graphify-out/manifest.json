@@ -85,8 +85,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797059943.694142,
-    "ast_hash": "2431133c15d8b267e5e738db96b4770f",
+    "mtime": 1797072175.0832164,
+    "ast_hash": "d037ca7ec47857a5ae96453f89e2c264",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -135,8 +135,8 @@
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/MaoDeVaca.App.csproj": {
-    "mtime": 1797059943.707647,
-    "ast_hash": "b9dc21e1756c475e5d6604965f89dd73",
+    "mtime": 1797072175.0988371,
+    "ast_hash": "d07b28e73f375b7523df59bc632e63b1",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/MauiProgram.cs": {
@@ -250,8 +250,8 @@
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Infrastructure/MaoDeVaca.Infrastructure.csproj": {
-    "mtime": 1797059681.8376207,
-    "ast_hash": "84798da8b1c3a5a8b6a90240e84c9566",
+    "mtime": 1797072175.099357,
+    "ast_hash": "b460f70cd6cd3271e422350afc202786",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Infrastructure/Persistence/InMemoryStateRepository.cs": {
@@ -650,8 +650,8 @@
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs": {
-    "mtime": 1797059681.8406208,
-    "ast_hash": "ebb951f5fb1c962e4f32eaa7af207dae",
+    "mtime": 1797072175.1004014,
+    "ast_hash": "1e6dbed17c4d7dcd642cb5d6340d21f0",
     "semantic_hash": ""
   },
   "openspec/changes/archive/2026-12-12-c20261212040300-uc06-persistencia-sqlite-tema/.openspec.yaml": {
@@ -685,8 +685,8 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1797059943.6931424,
-    "ast_hash": "f858d5aed79d43c9400b18b740f9a086",
+    "mtime": 1797072175.0822158,
+    "ast_hash": "e1ff19064fa028df1331bd045efc4ffc",
     "semantic_hash": ""
   },
   "openspec/changes/archive/2026-12-12-c20261212041500-release-v1-0-0/.openspec.yaml": {
@@ -707,6 +707,26 @@
   "openspec/changes/archive/2026-12-12-c20261212041500-release-v1-0-0/tasks.md": {
     "mtime": 1797059943.707647,
     "ast_hash": "f569be6dd221e080cddcc7f08a676872",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/.openspec.yaml": {
+    "mtime": 1797072175.096761,
+    "ast_hash": "60588e2a641500f3ee59761d3197a142",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md": {
+    "mtime": 1797072175.0972793,
+    "ast_hash": "e09e9aec6bdb03c7327b9e9033f22fb7",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md": {
+    "mtime": 1797072175.0977993,
+    "ast_hash": "412cd1324d7660f5656ae425147ba901",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md": {
+    "mtime": 1797072175.0983164,
+    "ast_hash": "dc6b1d4ebda35cf7f85bd0afa5e8ad60",
     "semantic_hash": ""
   }
 }

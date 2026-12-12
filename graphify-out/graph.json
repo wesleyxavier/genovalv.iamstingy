@@ -141,7 +141,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_maodevaca_app_app",
-      "community": 6,
+      "community": 79,
       "norm_label": "app"
     },
     {
@@ -151,7 +151,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "application",
-      "community": 6,
+      "community": 79,
       "norm_label": "application"
     },
     {
@@ -167,7 +167,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_maodevaca_app_app_createwindow",
-      "community": 6,
+      "community": 79,
       "norm_label": ".createwindow()"
     },
     {
@@ -177,7 +177,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "iactivationstate",
-      "community": 6,
+      "community": 79,
       "norm_label": "iactivationstate"
     },
     {
@@ -187,7 +187,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "window",
-      "community": 6,
+      "community": 79,
       "norm_label": "window"
     },
     {
@@ -203,7 +203,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_maodevaca_app_app_onsessionstatechanged",
-      "community": 6,
+      "community": 79,
       "norm_label": ".onsessionstatechanged()"
     },
     {
@@ -213,7 +213,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_cs_eventargs",
-      "community": 6,
+      "community": 79,
       "norm_label": "eventargs"
     },
     {
@@ -229,7 +229,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_app_xaml_maodevaca_app_app_applytheme",
-      "community": 6,
+      "community": 79,
       "norm_label": ".applytheme()"
     },
     {
@@ -581,7 +581,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram",
-      "community": 62,
+      "community": 64,
       "norm_label": "mauiprogram.cs"
     },
     {
@@ -597,7 +597,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram",
-      "community": 66,
+      "community": 64,
       "norm_label": "mauiprogram"
     },
     {
@@ -613,7 +613,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram_createmauiapp",
-      "community": 66,
+      "community": 64,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -623,7 +623,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_cs_mauiapp",
-      "community": 66,
+      "community": 64,
       "norm_label": "mauiapp"
     },
     {
@@ -669,7 +669,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication",
-      "community": 66,
+      "community": 64,
       "norm_label": "mainapplication.cs"
     },
     {
@@ -685,7 +685,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication",
-      "community": 66,
+      "community": 64,
       "norm_label": "mainapplication"
     },
     {
@@ -695,7 +695,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "mauiapplication",
-      "community": 66,
+      "community": 64,
       "norm_label": "mauiapplication"
     },
     {
@@ -711,7 +711,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication_createmauiapp",
-      "community": 66,
+      "community": 64,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -721,7 +721,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_cs_mauiapp",
-      "community": 66,
+      "community": 64,
       "norm_label": "mauiapp"
     },
     {
@@ -1391,7 +1391,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_maodevaca_application_abstractions_istaterepository_savethememode",
-      "community": 6,
+      "community": 56,
       "norm_label": ".savethememode()"
     },
     {
@@ -1401,7 +1401,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer",
-      "community": 56,
+      "community": 30,
       "norm_label": "iundotimer.cs"
     },
     {
@@ -1417,7 +1417,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer",
-      "community": 56,
+      "community": 30,
       "norm_label": "iundotimer"
     },
     {
@@ -1433,7 +1433,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer_schedule",
-      "community": 56,
+      "community": 30,
       "norm_label": ".schedule()"
     },
     {
@@ -1443,7 +1443,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_cs_timespan",
-      "community": 56,
+      "community": 30,
       "norm_label": "timespan"
     },
     {
@@ -1453,7 +1453,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_cs_action",
-      "community": 56,
+      "community": 30,
       "norm_label": "action"
     },
     {
@@ -1469,7 +1469,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer_cancel",
-      "community": 56,
+      "community": 30,
       "norm_label": ".cancel()"
     },
     {
@@ -1863,7 +1863,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession",
-      "community": 6,
+      "community": 66,
       "norm_label": "icomparatorsession"
     },
     {
@@ -1873,7 +1873,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_cs_ireadonlylist",
-      "community": 6,
+      "community": 66,
       "norm_label": "ireadonlylist"
     },
     {
@@ -1889,7 +1889,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_initialize",
-      "community": 6,
+      "community": 66,
       "norm_label": ".initialize()"
     },
     {
@@ -1905,7 +1905,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_canremove",
-      "community": 6,
+      "community": 66,
       "norm_label": ".canremove()"
     },
     {
@@ -1937,7 +1937,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_removecard",
-      "community": 6,
+      "community": 66,
       "norm_label": ".removecard()"
     },
     {
@@ -1953,7 +1953,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_settype",
-      "community": 6,
+      "community": 77,
       "norm_label": ".settype()"
     },
     {
@@ -2001,7 +2001,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_setthememode",
-      "community": 6,
+      "community": 56,
       "norm_label": ".setthememode()"
     },
     {
@@ -2049,7 +2049,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_dismissundo",
-      "community": 6,
+      "community": 66,
       "norm_label": ".dismissundo()"
     },
     {
@@ -2065,7 +2065,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_updatecard",
-      "community": 6,
+      "community": 66,
       "norm_label": ".updatecard()"
     },
     {
@@ -2075,7 +2075,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants",
-      "community": 63,
+      "community": 70,
       "norm_label": "comparisonconstants.cs"
     },
     {
@@ -2090,7 +2090,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:f3bb7428d155c2fa",
-      "community": 63,
+      "community": 70,
       "norm_label": "maodevaca.domain"
     },
     {
@@ -2106,7 +2106,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_maodevaca_domain_comparisonconstants",
-      "community": 63,
+      "community": 70,
       "norm_label": "comparisonconstants"
     },
     {
@@ -2116,7 +2116,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_cs_int",
-      "community": 63,
+      "community": 70,
       "norm_label": "int"
     },
     {
@@ -2126,7 +2126,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_cs_decimal",
-      "community": 63,
+      "community": 70,
       "norm_label": "decimal"
     },
     {
@@ -2136,7 +2136,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog",
-      "community": 21,
+      "community": 70,
       "norm_label": "comparisontypecatalog.cs"
     },
     {
@@ -2152,7 +2152,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_maodevaca_domain_unitoption",
-      "community": 21,
+      "community": 70,
       "norm_label": "unitoption"
     },
     {
@@ -2333,7 +2333,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels",
-      "community": 37,
+      "community": 42,
       "norm_label": "costmodels.cs"
     },
     {
@@ -2349,7 +2349,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_costline",
-      "community": 37,
+      "community": 20,
       "norm_label": "costline"
     },
     {
@@ -2397,7 +2397,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_comparisonresult",
-      "community": 37,
+      "community": 66,
       "norm_label": "comparisonresult"
     },
     {
@@ -2423,7 +2423,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costruleregistry",
-      "community": 5,
+      "community": 63,
       "norm_label": "costruleregistry.cs"
     },
     {
@@ -2778,7 +2778,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_appthememode",
-      "community": 6,
+      "community": 56,
       "norm_label": "appthememode.cs"
     },
     {
@@ -2793,7 +2793,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:8ad34920f721a0ac",
-      "community": 5,
+      "community": 63,
       "norm_label": "maodevaca.domain.enums"
     },
     {
@@ -2809,7 +2809,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_appthememode_maodevaca_domain_enums_appthememode",
-      "community": 6,
+      "community": 56,
       "norm_label": "appthememode"
     },
     {
@@ -2819,7 +2819,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus",
-      "community": 5,
+      "community": 63,
       "norm_label": "cardstatus.cs"
     },
     {
@@ -2835,7 +2835,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus_maodevaca_domain_enums_cardstatus",
-      "community": 5,
+      "community": 63,
       "norm_label": "cardstatus"
     },
     {
@@ -2845,7 +2845,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_comparisontype",
-      "community": 6,
+      "community": 77,
       "norm_label": "comparisontype.cs"
     },
     {
@@ -2861,7 +2861,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_comparisontype_maodevaca_domain_enums_comparisontype",
-      "community": 6,
+      "community": 77,
       "norm_label": "comparisontype"
     },
     {
@@ -2871,7 +2871,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_papermode",
-      "community": 6,
+      "community": 78,
       "norm_label": "papermode.cs"
     },
     {
@@ -2887,7 +2887,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_papermode_maodevaca_domain_enums_papermode",
-      "community": 6,
+      "community": 78,
       "norm_label": "papermode"
     },
     {
@@ -3426,6 +3426,26 @@
       "norm_label": "sqlitepclraw.bundle_green (2.1.11)"
     },
     {
+      "label": "SQLitePCLRaw.lib.e_sqlite3 (2.1.14)",
+      "file_type": "code",
+      "source_file": "src/MaoDeVaca.Infrastructure/MaoDeVaca.Infrastructure.csproj",
+      "source_location": null,
+      "_origin": "ast",
+      "id": "nuget_sqlitepclraw_lib_e_sqlite3",
+      "community": 7,
+      "norm_label": "sqlitepclraw.lib.e_sqlite3 (2.1.14)"
+    },
+    {
+      "label": "SQLitePCLRaw.lib.e_sqlite3.android (2.1.14)",
+      "file_type": "code",
+      "source_file": "src/MaoDeVaca.Infrastructure/MaoDeVaca.Infrastructure.csproj",
+      "source_location": null,
+      "_origin": "ast",
+      "id": "nuget_sqlitepclraw_lib_e_sqlite3_android",
+      "community": 7,
+      "norm_label": "sqlitepclraw.lib.e_sqlite3.android (2.1.14)"
+    },
+    {
       "label": "Microsoft.NET.Sdk",
       "file_type": "concept",
       "source_file": "src/MaoDeVaca.Infrastructure/MaoDeVaca.Infrastructure.csproj",
@@ -3473,7 +3493,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository",
-      "community": 6,
+      "community": 56,
       "norm_label": "inmemorystaterepository"
     },
     {
@@ -3483,7 +3503,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_cs_list",
-      "community": 6,
+      "community": 56,
       "norm_label": "list"
     },
     {
@@ -3499,7 +3519,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadcards",
-      "community": 42,
+      "community": 56,
       "norm_label": ".loadcards()"
     },
     {
@@ -3509,7 +3529,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_cs_ireadonlylist",
-      "community": 42,
+      "community": 56,
       "norm_label": "ireadonlylist"
     },
     {
@@ -3525,7 +3545,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savecards",
-      "community": 42,
+      "community": 56,
       "norm_label": ".savecards()"
     },
     {
@@ -3541,7 +3561,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadcomparisontype",
-      "community": 6,
+      "community": 56,
       "norm_label": ".loadcomparisontype()"
     },
     {
@@ -3557,7 +3577,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savecomparisontype",
-      "community": 6,
+      "community": 56,
       "norm_label": ".savecomparisontype()"
     },
     {
@@ -3573,7 +3593,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadpapermode",
-      "community": 6,
+      "community": 78,
       "norm_label": ".loadpapermode()"
     },
     {
@@ -3589,7 +3609,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savepapermode",
-      "community": 6,
+      "community": 78,
       "norm_label": ".savepapermode()"
     },
     {
@@ -3605,7 +3625,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadthememode",
-      "community": 6,
+      "community": 56,
       "norm_label": ".loadthememode()"
     },
     {
@@ -3621,7 +3641,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savethememode",
-      "community": 6,
+      "community": 56,
       "norm_label": ".savethememode()"
     },
     {
@@ -4183,7 +4203,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "observableobject",
-      "community": 6,
+      "community": 77,
       "norm_label": "observableobject"
     },
     {
@@ -4245,7 +4265,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_selecttype",
-      "community": 6,
+      "community": 77,
       "norm_label": ".selecttype()"
     },
     {
@@ -4357,7 +4377,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_onsessionstatechanged",
-      "community": 6,
+      "community": 66,
       "norm_label": ".onsessionstatechanged()"
     },
     {
@@ -4367,7 +4387,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_cs_eventargs",
-      "community": 6,
+      "community": 66,
       "norm_label": "eventargs"
     },
     {
@@ -4383,7 +4403,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_syncfromsession",
-      "community": 6,
+      "community": 66,
       "norm_label": ".syncfromsession()"
     },
     {
@@ -4399,7 +4419,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_findcardresult",
-      "community": 37,
+      "community": 66,
       "norm_label": ".findcardresult()"
     },
     {
@@ -4425,7 +4445,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel",
-      "community": 6,
+      "community": 77,
       "norm_label": "comparisontypeoptionviewmodel"
     },
     {
@@ -4435,7 +4455,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_cs_action",
-      "community": 6,
+      "community": 77,
       "norm_label": "action"
     },
     {
@@ -4445,7 +4465,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_cs_bool",
-      "community": 6,
+      "community": 77,
       "norm_label": "bool"
     },
     {
@@ -4461,7 +4481,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_select",
-      "community": 6,
+      "community": 77,
       "norm_label": ".select()"
     },
     {
@@ -4471,7 +4491,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparisontypeoptionviewmodel_cs_relaycommand",
-      "community": 6,
+      "community": 77,
       "norm_label": "relaycommand"
     },
     {
@@ -6090,7 +6110,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer",
-      "community": 56,
+      "community": 30,
       "norm_label": "fakeundotimer"
     },
     {
@@ -6100,7 +6120,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_cs_timespan",
-      "community": 56,
+      "community": 30,
       "norm_label": "timespan"
     },
     {
@@ -6110,7 +6130,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_cs_action",
-      "community": 56,
+      "community": 30,
       "norm_label": "action"
     },
     {
@@ -6126,7 +6146,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer_schedule",
-      "community": 56,
+      "community": 30,
       "norm_label": ".schedule()"
     },
     {
@@ -6142,7 +6162,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer_cancel",
-      "community": 56,
+      "community": 30,
       "norm_label": ".cancel()"
     },
     {
@@ -6615,7 +6635,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests",
-      "community": 63,
+      "community": 70,
       "norm_label": "comparisontypecatalogtests.cs"
     },
     {
@@ -7646,7 +7666,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_infrastructure_dependencyinjectiontests_maodevaca_unittests_infrastructure_dependencyinjectiontests",
-      "community": 6,
+      "community": 78,
       "norm_label": "dependencyinjectiontests"
     },
     {
@@ -7662,7 +7682,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_infrastructure_dependencyinjectiontests_maodevaca_unittests_infrastructure_dependencyinjectiontests_addinfrastructure_withoutpath_shouldregisterinmemoryrepositorytimerandsession",
-      "community": 6,
+      "community": 78,
       "norm_label": ".addinfrastructure_withoutpath_shouldregisterinmemoryrepositorytimerandsession()"
     },
     {
@@ -7672,7 +7692,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_infrastructure_dependencyinjectiontests_cs_fact",
-      "community": 6,
+      "community": 78,
       "norm_label": "fact"
     },
     {
@@ -7688,7 +7708,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_infrastructure_dependencyinjectiontests_maodevaca_unittests_infrastructure_dependencyinjectiontests_addinfrastructure_withsqlitepath_shouldregistersqlitestaterepository",
-      "community": 6,
+      "community": 78,
       "norm_label": ".addinfrastructure_withsqlitepath_shouldregistersqlitestaterepository()"
     },
     {
@@ -7704,7 +7724,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_infrastructure_dependencyinjectiontests_maodevaca_unittests_infrastructure_dependencyinjectiontests_inmemorystaterepository_shouldpersistpapermode",
-      "community": 6,
+      "community": 78,
       "norm_label": ".inmemorystaterepository_shouldpersistpapermode()"
     },
     {
@@ -7760,10 +7780,36 @@
       "norm_label": ".createdbpath()"
     },
     {
-      "label": ".Constructor_InvalidPath_ShouldThrow()",
+      "label": ".BundledSqlite_ShouldIncludeCve20256965Fix()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
       "source_location": "L22",
+      "metadata": {
+        "namespace": "MaoDeVaca.UnitTests.Infrastructure",
+        "scope_chain": [
+          "s166"
+        ]
+      },
+      "_origin": "ast",
+      "id": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_bundledsqlite_shouldincludecve20256965fix",
+      "community": 47,
+      "norm_label": ".bundledsqlite_shouldincludecve20256965fix()"
+    },
+    {
+      "label": "Fact",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
+      "community": 47,
+      "norm_label": "fact"
+    },
+    {
+      "label": ".Constructor_InvalidPath_ShouldThrow()",
+      "file_type": "code",
+      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
+      "source_location": "L32",
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
@@ -7799,7 +7845,7 @@
       "label": ".FreshDatabase_ShouldReturnDefaults()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L31",
+      "source_location": "L41",
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
@@ -7812,20 +7858,10 @@
       "norm_label": ".freshdatabase_shouldreturndefaults()"
     },
     {
-      "label": "Fact",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
-      "community": 47,
-      "norm_label": "fact"
-    },
-    {
       "label": ".SaveAndReload_AcrossNewRepositoryInstance_ShouldPersistAllState()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L44",
+      "source_location": "L54",
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
@@ -7841,7 +7877,7 @@
       "label": ".SaveSettingsIndividually_ShouldNotOverwriteOtherSettings()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L85",
+      "source_location": "L95",
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
@@ -7857,7 +7893,7 @@
       "label": ".SaveCards_Twice_ShouldReplacePreviousRowsWithoutLeftovers()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L101",
+      "source_location": "L111",
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
@@ -7873,7 +7909,7 @@
       "label": ".LoadMethods_WithCorruptedRawSqliteValues_ShouldSanitizeSafely()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L127",
+      "source_location": "L137",
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
@@ -7889,7 +7925,7 @@
       "label": ".Operations_AfterDispose_ShouldThrowObjectDisposedException()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L160",
+      "source_location": "L170",
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
@@ -7905,7 +7941,7 @@
       "label": ".ComparatorSession_WithSqliteRepository_ShouldPersistAndRestoreFullSessionAcrossRestart()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L171",
+      "source_location": "L181",
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
@@ -7921,7 +7957,7 @@
       "label": ".Dispose()",
       "file_type": "code",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L198",
+      "source_location": "L208",
       "metadata": {
         "namespace": "MaoDeVaca.UnitTests.Infrastructure",
         "scope_chain": [
@@ -8492,7 +8528,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer",
-      "community": 56,
+      "community": 30,
       "norm_label": "fakeviewmodelundotimer"
     },
     {
@@ -8502,7 +8538,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_action",
-      "community": 56,
+      "community": 30,
       "norm_label": "action"
     },
     {
@@ -8518,7 +8554,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_schedule",
-      "community": 56,
+      "community": 30,
       "norm_label": ".schedule()"
     },
     {
@@ -8528,7 +8564,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_timespan",
-      "community": 56,
+      "community": 30,
       "norm_label": "timespan"
     },
     {
@@ -8544,7 +8580,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_cancel",
-      "community": 56,
+      "community": 30,
       "norm_label": ".cancel()"
     },
     {
@@ -8560,7 +8596,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_triggerelapsed",
-      "community": 56,
+      "community": 30,
       "norm_label": ".triggerelapsed()"
     },
     {
@@ -9462,10 +9498,40 @@
       "norm_label": "changelog"
     },
     {
-      "label": "[1.0.0] - 2026-12-12",
+      "label": "[1.0.1] - 2026-12-12",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L5",
+      "_origin": "ast",
+      "id": "changelog_1_0_1_2026_12_12",
+      "community": 0,
+      "norm_label": "[1.0.1] - 2026-12-12"
+    },
+    {
+      "label": "Seguran\u00e7a",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "changelog_seguran\u00e7a",
+      "community": 0,
+      "norm_label": "seguranca"
+    },
+    {
+      "label": "Verifica\u00e7\u00e3o na Release",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "changelog_verifica\u00e7\u00e3o_na_release",
+      "community": 0,
+      "norm_label": "verificacao na release"
+    },
+    {
+      "label": "[1.0.0] - 2026-12-12",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "changelog_1_0_0_2026_12_12",
       "community": 0,
@@ -9475,7 +9541,7 @@
       "label": "Adicionado",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
-      "source_location": "L7",
+      "source_location": "L19",
       "_origin": "ast",
       "id": "changelog_adicionado",
       "community": 0,
@@ -9485,9 +9551,9 @@
       "label": "Verifica\u00e7\u00e3o na Release",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
-      "source_location": "L16",
+      "source_location": "L28",
       "_origin": "ast",
-      "id": "changelog_verifica\u00e7\u00e3o_na_release",
+      "id": "changelog_verifica\u00e7\u00e3o_na_release_28",
       "community": 0,
       "norm_label": "verificacao na release"
     },
@@ -11522,6 +11588,236 @@
       "norm_label": "2. fechamento, pr para `main` e tag `v1.0.0`"
     },
     {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design",
+      "community": 80,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_design",
+      "community": 80,
+      "norm_label": "design"
+    },
+    {
+      "label": "Context",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_context",
+      "community": 80,
+      "norm_label": "context"
+    },
+    {
+      "label": "Goals / Non-Goals",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_goals_non_goals",
+      "community": 80,
+      "norm_label": "goals / non-goals"
+    },
+    {
+      "label": "Decisions",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_decisions",
+      "community": 80,
+      "norm_label": "decisions"
+    },
+    {
+      "label": "Evid\u00eancia",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_evid\u00eancia",
+      "community": 80,
+      "norm_label": "evidencia"
+    },
+    {
+      "label": "Risks / Trade-offs",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_risks_trade_offs",
+      "community": 80,
+      "norm_label": "risks / trade-offs"
+    },
+    {
+      "label": "Migration Plan",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L43",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_migration_plan",
+      "community": 80,
+      "norm_label": "migration plan"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal",
+      "community": 81,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_proposal",
+      "community": 81,
+      "norm_label": "proposal"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_why",
+      "community": 81,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_what_changes",
+      "community": 81,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_capabilities",
+      "community": 81,
+      "norm_label": "capabilities"
+    },
+    {
+      "label": "New Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_new_capabilities",
+      "community": 81,
+      "norm_label": "new capabilities"
+    },
+    {
+      "label": "Modified Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_modified_capabilities",
+      "community": 81,
+      "norm_label": "modified capabilities"
+    },
+    {
+      "label": "Impact",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_impact",
+      "community": 81,
+      "norm_label": "impact"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks",
+      "community": 82,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_tasks",
+      "community": 82,
+      "norm_label": "tasks"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_0_branch",
+      "community": 82,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Corre\u00e7\u00e3o da depend\u00eancia",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_1_corre\u00e7\u00e3o_da_depend\u00eancia",
+      "community": 82,
+      "norm_label": "1. correcao da dependencia"
+    },
+    {
+      "label": "2. Vers\u00e3o 1.0.1",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_2_vers\u00e3o_1_0_1",
+      "community": 82,
+      "norm_label": "2. versao 1.0.1"
+    },
+    {
+      "label": "3. Pr\u00e9-PR e PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_3_pr\u00e9_pr_e_pr",
+      "community": 82,
+      "norm_label": "3. pre-pr e pr"
+    },
+    {
+      "label": "Workflow follow-up",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_workflow_follow_up",
+      "community": 82,
+      "norm_label": "workflow follow-up"
+    },
+    {
       "label": "spec.md",
       "file_type": "document",
       "source_file": "openspec/specs/card-management/spec.md",
@@ -12376,6 +12672,24 @@
       "weight": 1.0,
       "source": "src_maodevaca_infrastructure_maodevaca_infrastructure",
       "target": "nuget_sqlitepclraw_bundle_green",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "src/MaoDeVaca.Infrastructure/MaoDeVaca.Infrastructure.csproj",
+      "weight": 1.0,
+      "source": "src_maodevaca_infrastructure_maodevaca_infrastructure",
+      "target": "nuget_sqlitepclraw_lib_e_sqlite3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "src/MaoDeVaca.Infrastructure/MaoDeVaca.Infrastructure.csproj",
+      "weight": 1.0,
+      "source": "src_maodevaca_infrastructure_maodevaca_infrastructure",
+      "target": "nuget_sqlitepclraw_lib_e_sqlite3_android",
       "confidence_score": 1.0
     },
     {
@@ -15630,7 +15944,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L179",
+      "source_location": "L189",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_comparatorsession_withsqliterepository_shouldpersistandrestorefullsessionacrossrestart",
       "target": "src_maodevaca_application_sessions_comparatorsession_maodevaca_application_sessions_comparatorsession_settype"
@@ -15721,7 +16035,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L182",
+      "source_location": "L192",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_comparatorsession_withsqliterepository_shouldpersistandrestorefullsessionacrossrestart",
       "target": "src_maodevaca_application_sessions_comparatorsession_maodevaca_application_sessions_comparatorsession_toggletheme"
@@ -15878,7 +16192,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L180",
+      "source_location": "L190",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_comparatorsession_withsqliterepository_shouldpersistandrestorefullsessionacrossrestart",
       "target": "src_maodevaca_application_sessions_comparatorsession_maodevaca_application_sessions_comparatorsession_updatecard"
@@ -20839,7 +21153,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L38",
+      "source_location": "L48",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_freshdatabase_shouldreturndefaults",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadcards"
@@ -20850,7 +21164,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L150",
+      "source_location": "L160",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_loadmethods_withcorruptedrawsqlitevalues_shouldsanitizesafely",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadcards"
@@ -20861,7 +21175,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L167",
+      "source_location": "L177",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_operations_afterdispose_shouldthrowobjectdisposedexception",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadcards"
@@ -20872,7 +21186,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L68",
+      "source_location": "L78",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_saveandreload_acrossnewrepositoryinstance_shouldpersistallstate",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadcards"
@@ -20883,7 +21197,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L119",
+      "source_location": "L129",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savecards_twice_shouldreplacepreviousrowswithoutleftovers",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadcards"
@@ -20908,7 +21222,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L107",
+      "source_location": "L117",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savecards_twice_shouldreplacepreviousrowswithoutleftovers",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_savecards"
@@ -20919,7 +21233,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L39",
+      "source_location": "L49",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_freshdatabase_shouldreturndefaults",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadcomparisontype"
@@ -20930,7 +21244,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L146",
+      "source_location": "L156",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_loadmethods_withcorruptedrawsqlitevalues_shouldsanitizesafely",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadcomparisontype"
@@ -20941,7 +21255,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L64",
+      "source_location": "L74",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_saveandreload_acrossnewrepositoryinstance_shouldpersistallstate",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadcomparisontype"
@@ -20952,7 +21266,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L96",
+      "source_location": "L106",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savesettingsindividually_shouldnotoverwriteothersettings",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadcomparisontype"
@@ -20974,7 +21288,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L134",
+      "source_location": "L144",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_loadmethods_withcorruptedrawsqlitevalues_shouldsanitizesafely",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_savecomparisontype"
@@ -20985,7 +21299,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L91",
+      "source_location": "L101",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savesettingsindividually_shouldnotoverwriteothersettings",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_savecomparisontype"
@@ -20996,7 +21310,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L40",
+      "source_location": "L50",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_freshdatabase_shouldreturndefaults",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadpapermode"
@@ -21007,7 +21321,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L147",
+      "source_location": "L157",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_loadmethods_withcorruptedrawsqlitevalues_shouldsanitizesafely",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadpapermode"
@@ -21018,7 +21332,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L65",
+      "source_location": "L75",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_saveandreload_acrossnewrepositoryinstance_shouldpersistallstate",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadpapermode"
@@ -21029,7 +21343,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L97",
+      "source_location": "L107",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savesettingsindividually_shouldnotoverwriteothersettings",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadpapermode"
@@ -21051,7 +21365,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L92",
+      "source_location": "L102",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savesettingsindividually_shouldnotoverwriteothersettings",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_savepapermode"
@@ -21062,7 +21376,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L41",
+      "source_location": "L51",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_freshdatabase_shouldreturndefaults",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadthememode"
@@ -21073,7 +21387,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L148",
+      "source_location": "L158",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_loadmethods_withcorruptedrawsqlitevalues_shouldsanitizesafely",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadthememode"
@@ -21084,7 +21398,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L66",
+      "source_location": "L76",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_saveandreload_acrossnewrepositoryinstance_shouldpersistallstate",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadthememode"
@@ -21095,7 +21409,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L98",
+      "source_location": "L108",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savesettingsindividually_shouldnotoverwriteothersettings",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_loadthememode"
@@ -21117,7 +21431,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L168",
+      "source_location": "L178",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_operations_afterdispose_shouldthrowobjectdisposedexception",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_savethememode"
@@ -21128,7 +21442,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L93",
+      "source_location": "L103",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savesettingsindividually_shouldnotoverwriteothersettings",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_savethememode"
@@ -21139,7 +21453,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L165",
+      "source_location": "L175",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_operations_afterdispose_shouldthrowobjectdisposedexception",
       "target": "src_maodevaca_infrastructure_persistence_sqlitestaterepository_maodevaca_infrastructure_persistence_sqlitestaterepository_dispose"
@@ -27248,7 +27562,17 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L171",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests",
+      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_bundledsqlite_shouldincludecve20256965fix",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
+      "source_location": "L181",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_comparatorsession_withsqliterepository_shouldpersistandrestorefullsessionacrossrestart",
@@ -27258,7 +27582,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L22",
+      "source_location": "L32",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_constructor_invalidpath_shouldthrow",
@@ -27278,7 +27602,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L198",
+      "source_location": "L208",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_dispose",
@@ -27288,7 +27612,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L31",
+      "source_location": "L41",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_freshdatabase_shouldreturndefaults",
@@ -27298,7 +27622,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L127",
+      "source_location": "L137",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_loadmethods_withcorruptedrawsqlitevalues_shouldsanitizesafely",
@@ -27308,7 +27632,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L160",
+      "source_location": "L170",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_operations_afterdispose_shouldthrowobjectdisposedexception",
@@ -27318,7 +27642,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L44",
+      "source_location": "L54",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_saveandreload_acrossnewrepositoryinstance_shouldpersistallstate",
@@ -27328,7 +27652,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L101",
+      "source_location": "L111",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savecards_twice_shouldreplacepreviousrowswithoutleftovers",
@@ -27338,7 +27662,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L85",
+      "source_location": "L95",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savesettingsindividually_shouldnotoverwriteothersettings",
@@ -27349,7 +27673,18 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L174",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_bundledsqlite_shouldincludecve20256965fix",
+      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_createdbpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
+      "source_location": "L184",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_comparatorsession_withsqliterepository_shouldpersistandrestorefullsessionacrossrestart",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_createdbpath",
@@ -27360,7 +27695,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L34",
+      "source_location": "L44",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_freshdatabase_shouldreturndefaults",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_createdbpath",
@@ -27371,7 +27706,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L130",
+      "source_location": "L140",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_loadmethods_withcorruptedrawsqlitevalues_shouldsanitizesafely",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_createdbpath",
@@ -27382,7 +27717,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L163",
+      "source_location": "L173",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_operations_afterdispose_shouldthrowobjectdisposedexception",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_createdbpath",
@@ -27393,7 +27728,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L47",
+      "source_location": "L57",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_saveandreload_acrossnewrepositoryinstance_shouldpersistallstate",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_createdbpath",
@@ -27404,7 +27739,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L104",
+      "source_location": "L114",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savecards_twice_shouldreplacepreviousrowswithoutleftovers",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_createdbpath",
@@ -27415,7 +27750,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L88",
+      "source_location": "L98",
       "weight": 1.0,
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savesettingsindividually_shouldnotoverwriteothersettings",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_createdbpath",
@@ -27426,6 +27761,118 @@
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
       "source_location": "L22",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Fact"
+      },
+      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_bundledsqlite_shouldincludecve20256965fix",
+      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
+      "source_location": "L181",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Fact"
+      },
+      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_comparatorsession_withsqliterepository_shouldpersistandrestorefullsessionacrossrestart",
+      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
+      "source_location": "L41",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Fact"
+      },
+      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_freshdatabase_shouldreturndefaults",
+      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
+      "source_location": "L137",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Fact"
+      },
+      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_loadmethods_withcorruptedrawsqlitevalues_shouldsanitizesafely",
+      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
+      "source_location": "L170",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Fact"
+      },
+      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_operations_afterdispose_shouldthrowobjectdisposedexception",
+      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
+      "source_location": "L54",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Fact"
+      },
+      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_saveandreload_acrossnewrepositoryinstance_shouldpersistallstate",
+      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
+      "source_location": "L111",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Fact"
+      },
+      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savecards_twice_shouldreplacepreviousrowswithoutleftovers",
+      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
+      "source_location": "L95",
+      "weight": 1.0,
+      "context": "attribute",
+      "metadata": {
+        "ref_token": "Fact"
+      },
+      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savesettingsindividually_shouldnotoverwriteothersettings",
+      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
+      "source_location": "L32",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -27439,7 +27886,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L22",
+      "source_location": "L32",
       "weight": 1.0,
       "context": "attribute",
       "metadata": {
@@ -27447,104 +27894,6 @@
       },
       "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_constructor_invalidpath_shouldthrow",
       "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_theory",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L31",
-      "weight": 1.0,
-      "context": "attribute",
-      "metadata": {
-        "ref_token": "Fact"
-      },
-      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_freshdatabase_shouldreturndefaults",
-      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L171",
-      "weight": 1.0,
-      "context": "attribute",
-      "metadata": {
-        "ref_token": "Fact"
-      },
-      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_comparatorsession_withsqliterepository_shouldpersistandrestorefullsessionacrossrestart",
-      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L127",
-      "weight": 1.0,
-      "context": "attribute",
-      "metadata": {
-        "ref_token": "Fact"
-      },
-      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_loadmethods_withcorruptedrawsqlitevalues_shouldsanitizesafely",
-      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L160",
-      "weight": 1.0,
-      "context": "attribute",
-      "metadata": {
-        "ref_token": "Fact"
-      },
-      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_operations_afterdispose_shouldthrowobjectdisposedexception",
-      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L44",
-      "weight": 1.0,
-      "context": "attribute",
-      "metadata": {
-        "ref_token": "Fact"
-      },
-      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_saveandreload_acrossnewrepositoryinstance_shouldpersistallstate",
-      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L101",
-      "weight": 1.0,
-      "context": "attribute",
-      "metadata": {
-        "ref_token": "Fact"
-      },
-      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savecards_twice_shouldreplacepreviousrowswithoutleftovers",
-      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs",
-      "source_location": "L85",
-      "weight": 1.0,
-      "context": "attribute",
-      "metadata": {
-        "ref_token": "Fact"
-      },
-      "source": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_savesettingsindividually_shouldnotoverwriteothersettings",
-      "target": "tests_maodevaca_unittests_infrastructure_sqlitestaterepositorytests_cs_fact",
       "confidence_score": 1.0
     },
     {
@@ -29197,7 +29546,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L29",
+      "source_location": "L30",
       "weight": 1.0,
       "source": "readme",
       "target": "changelog",
@@ -29207,7 +29556,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "CHANGELOG.md",
-      "source_location": "L5",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "changelog_changelog",
       "target": "changelog_1_0_0_2026_12_12",
@@ -29217,7 +29566,37 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "CHANGELOG.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "changelog_changelog",
+      "target": "changelog_1_0_1_2026_12_12",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
       "source_location": "L7",
+      "weight": 1.0,
+      "source": "changelog_1_0_1_2026_12_12",
+      "target": "changelog_seguran\u00e7a",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "changelog_1_0_1_2026_12_12",
+      "target": "changelog_verifica\u00e7\u00e3o_na_release",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "changelog_1_0_0_2026_12_12",
       "target": "changelog_adicionado",
@@ -29227,10 +29606,10 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "CHANGELOG.md",
-      "source_location": "L16",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "changelog_1_0_0_2026_12_12",
-      "target": "changelog_verifica\u00e7\u00e3o_na_release",
+      "target": "changelog_verifica\u00e7\u00e3o_na_release_28",
       "confidence_score": 1.0
     },
     {
@@ -30986,6 +31365,206 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_decisions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_evid\u00eancia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_goals_non_goals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_migration_plan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/design.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_design_risks_trade_offs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_proposal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_impact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_modified_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/proposal.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_proposal_new_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_tasks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_1_corre\u00e7\u00e3o_da_depend\u00eancia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_2_vers\u00e3o_1_0_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_3_pr\u00e9_pr_e_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212065543_fix_nu1903_v1_0_1_tasks_workflow_follow_up",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/specs/card-management/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -31555,5 +32134,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "35929087e7c7175421b3de9e0c9240d082bfba5b"
+  "built_at_commit": "8527b8d7a866e45aa06399f952ceabfc5cda6119"
 }

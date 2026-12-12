@@ -2,6 +2,18 @@
 
 Todas as alterações relevantes do aplicativo **Mão de Vaca (.NET 11 MAUI)** estão documentadas neste arquivo.
 
+## [1.0.1] - 2026-12-12
+
+### Segurança
+- Corrige `CVE-2025-6965` ([GHSA-2m69-gcr7-jv3q](https://github.com/advisories/GHSA-2m69-gcr7-jv3q)): `SQLitePCLRaw.lib.e_sqlite3` e `lib.e_sqlite3.android` passam de `2.1.11` para `2.1.14` (SQLite `3.54.0`).
+
+### Verificação na Release
+- `MaoDeVaca.UnitTests`: 226/226 aprovados em Docker.
+- APK Release `android-arm64` (`versionCode 2`): 0 erros e 0 warnings.
+- `dotnet list package --vulnerable`: nenhum pacote vulnerável.
+- `MaoDeVaca.E2ETests`: compilado; não executado (host sem `/dev/kvm`).
+- Instalação em dispositivo Android: não executada.
+
 ## [1.0.0] - 2026-12-12
 
 ### Adicionado

@@ -1,16 +1,16 @@
-# Graph Report - fix-nu1903-v1-0-1  (2026-12-12)
+# Graph Report - genovalv.iamstingy  (2026-12-12)
 
 ## Corpus Check
-- 131 files · ~65,168 words
+- 131 files · ~65,164 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1025 nodes · 1711 edges · 83 communities (77 shown, 6 thin omitted)
+- 1025 nodes · 1711 edges · 83 communities (78 shown, 5 thin omitted)
 - Extraction: 89% EXTRACTED · 11% INFERRED · 0% AMBIGUOUS · INFERRED: 185 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `592ec4c6`
+- Built from commit: `8527b8d7`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -116,7 +116,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (83 total, 6 thin omitted)
+## Communities (83 total, 5 thin omitted)
 
 ### Community 0 - "Mão de Vaca (genovalv.iamstingy) — Instruções para Agentes de IA"
 Cohesion: 0.08
@@ -139,8 +139,8 @@ Cohesion: 0.25
 Nodes (7): Answers to common questions, Checking things, Set up checks and actions, Setting things up, Something is wrong, Stores, Where things live
 
 ### Community 5 - "Mão de Vaca (genovalv.iamstingy)"
-Cohesion: 0.18
-Nodes (7): MaoDeVaca.Domain.Enums, MaoDeVaca.Domain.Entities, MaoDeVaca.UnitTests.Domain, MaoDeVaca.Domain.Formatting, MaoDeVaca.Domain.Comparison, MeasureUnit, CardStatus
+Cohesion: 0.20
+Nodes (5): MaoDeVaca.Domain.Entities, MaoDeVaca.UnitTests.Domain, MaoDeVaca.Domain.Formatting, MaoDeVaca.Domain.Comparison, MeasureUnit
 
 ### Community 6 - "ComparatorViewModel"
 Cohesion: 0.19
@@ -315,8 +315,8 @@ Cohesion: 0.18
 Nodes (10): MaoDeVaca.UnitTests.Application, MaoDeVaca.Infrastructure, MaoDeVaca.Infrastructure.Timers, MaoDeVaca.Infrastructure.Persistence, MaoDeVaca.Application.Abstractions, MaoDeVaca.UnitTests.Infrastructure, MaoDeVaca.Application.Sessions, ClearSnapshot (+2 more)
 
 ### Community 63 - "MaoDeVaca.Domain"
-Cohesion: 0.16
-Nodes (8): MaoDeVaca.UnitTests.Presentation, MaoDeVaca.Presentation.ViewModels, MaoDeVaca.Domain, decimal, int, ComparisonConstants, UnitOption, ProductInputPatch
+Cohesion: 0.24
+Nodes (5): MaoDeVaca.UnitTests.Presentation, MaoDeVaca.Domain.Enums, MaoDeVaca.Presentation.ViewModels, CardStatus, ProductInputPatch
 
 ### Community 64 - "MaoDeVaca.App"
 Cohesion: 0.11
@@ -341,6 +341,10 @@ Nodes (8): offline-persistence-and-theme Specification, Purpose, Requirement: Al
 ### Community 69 - "Design"
 Cohesion: 0.33
 Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
+
+### Community 70 - "ComparisonConstantsTests.cs"
+Cohesion: 0.17
+Nodes (7): MaoDeVaca.Domain, decimal, int, ComparisonConstants, UnitOption, Fact, ComparisonConstantsTests
 
 ### Community 72 - "App"
 Cohesion: 0.40
@@ -389,7 +393,7 @@ Nodes (6): 0. Branch, 1. Correção da dependência, 2. Versão 1.0.1, 3. Pré-P
 ## Knowledge Gaps
 - **319 isolated node(s):** `BrandTitle`, `ThemeButtonText`, `ThemeAccessibilityLabel`, `ToggleThemeCommand`, `ClearAllCommand` (+314 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -398,7 +402,7 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.047) - this node is a cross-community bridge._
 - **Why does `AppiumSessionFixture` connect `AppiumSessionFixture` to `ComparisonTypeCatalog.cs`?**
   _High betweenness centrality (0.044) - this node is a cross-community bridge._
-- **Why does `MaoDeVaca.Domain.Enums` connect `Mão de Vaca (genovalv.iamstingy)` to `MaoDeVaca.App`, `DecimalInputHelper`, `ComparisonType`, `PaperMode`, `Proposal`, `MaoDeVaca.Application.Abstractions`, `MaoDeVaca.Domain`?**
+- **Why does `MaoDeVaca.Domain.Enums` connect `MaoDeVaca.Domain` to `MaoDeVaca.App`, `Mão de Vaca (genovalv.iamstingy)`, `ComparisonConstantsTests.cs`, `DecimalInputHelper`, `ComparisonType`, `PaperMode`, `Proposal`, `MaoDeVaca.Application.Abstractions`?**
   _High betweenness centrality (0.040) - this node is a cross-community bridge._
 - **What connects `BrandTitle`, `ThemeButtonText`, `ThemeAccessibilityLabel` to the rest of the system?**
   _319 weakly-connected nodes found - possible documentation gaps or missing edges._

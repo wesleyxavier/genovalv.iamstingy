@@ -81,6 +81,7 @@
                         BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}"
                         StrokeShape="RoundRectangle 8">
                     <Entry Text="{Binding PriceText, Mode=TwoWay}"
+                           TextChanged="OnPriceTextChanged"
                            AutomationId="{Binding PriceAutomationId}"
                            Placeholder="0,00"
                            Keyboard="Numeric"

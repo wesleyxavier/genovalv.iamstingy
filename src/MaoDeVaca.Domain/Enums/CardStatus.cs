@@ -9,5 +9,8 @@ public enum CardStatus
     Valid = 1,
     Winner = 2,
     Tied = 3,
-    Invalid = 4
+    Invalid = 4,
+    Pending = 5,
+    Tie = 6,
+    Worse = 7
 }

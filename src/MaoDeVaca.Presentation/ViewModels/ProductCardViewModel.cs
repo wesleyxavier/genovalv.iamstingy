@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using MaoDeVaca.Domain;
+using MaoDeVaca.Domain.Comparison;
 using MaoDeVaca.Domain.Entities;
 using MaoDeVaca.Domain.Enums;
 using MaoDeVaca.Domain.Formatting;
@@ -42,6 +43,11 @@ public sealed partial class ProductCardViewModel : ObservableObject
     [NotifyPropertyChangedFor(nameof(QtyAutomationId))]
     [NotifyPropertyChangedFor(nameof(RollsAutomationId))]
     [NotifyPropertyChangedFor(nameof(MetersAutomationId))]
+    [NotifyPropertyChangedFor(nameof(CardPositionAutomationId))]
+    [NotifyPropertyChangedFor(nameof(CardPrimaryCostAutomationId))]
+    [NotifyPropertyChangedFor(nameof(CardSecondaryCostAutomationId))]
+    [NotifyPropertyChangedFor(nameof(CardVerdictAutomationId))]
+    [NotifyPropertyChangedFor(nameof(CardHintAutomationId))]
     private int _index;
 
     [ObservableProperty]
@@ -53,6 +59,36 @@ public sealed partial class ProductCardViewModel : ObservableObject
     [NotifyPropertyChangedFor(nameof(ShowUnitSelector))]
     private bool _isPaper;
 
+    [ObservableProperty]
+    private bool _isReady;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ShowHint))]
+    private bool _isReadyWithCost;
+
+    [ObservableProperty]
+    private string _positionText = "•";
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsWinnerOrTie))]
+    private bool _isWinner;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsWinnerOrTie))]
+    private bool _isTie;
+
+    [ObservableProperty]
+    private string _primaryCostText = string.Empty;
+
+    [ObservableProperty]
+    private string _secondaryCostText = string.Empty;
+
+    [ObservableProperty]
+    private bool _hasSecondaryCost;
+
+    [ObservableProperty]
+    private string _verdictText = string.Empty;
+
     public ProductCardViewModel(
         int id,
         int index,
@@ -60,7 +96,9 @@ public sealed partial class ProductCardViewModel : ObservableObject
         Action<int> onRemove,
         Action<int, ProductInputPatch>? onUpdate = null,
         ComparisonType comparisonType = ComparisonType.Peso,
-        ProductInput? model = null)
+        ProductInput? model = null,
+        CardResult? cardResult = null,
+        bool comparisonReady = false)
     {
         ArgumentNullException.ThrowIfNull(onRemove);
         Id = id;
@@ -75,7 +113,9 @@ public sealed partial class ProductCardViewModel : ObservableObject
                 Id = id,
                 Unit = ComparisonTypeCatalog.Get(comparisonType).DefaultUnit
             },
-            comparisonType);
+            comparisonType,
+            cardResult,
+            comparisonReady);
     }
 
     public int Id { get; }
@@ -94,9 +134,25 @@ public sealed partial class ProductCardViewModel : ObservableObject
 
     public string MetersAutomationId => $"MetersEntry_{Index}";
 
+    public string CardPositionAutomationId => $"CardPosition_{Index}";
+
+    public string CardPrimaryCostAutomationId => $"CardPrimaryCost_{Index}";
+
+    public string CardSecondaryCostAutomationId => $"CardSecondaryCost_{Index}";
+
+    public string CardVerdictAutomationId => $"CardVerdict_{Index}";
+
+    public string CardHintAutomationId => $"CardHint_{Index}";
+
     public bool ShowQuantityInput => !IsPaper;
 
     public bool ShowUnitSelector => !IsPaper && UnitOptions.Count > 1;
+
+    public bool ShowHint => !IsReadyWithCost;
+
+    public bool IsWinnerOrTie => IsWinner || IsTie;
+
+    public string HintText => "Preencha os campos";
 
     public ObservableCollection<UnitOptionViewModel> UnitOptions { get; } = [];
 
@@ -132,13 +188,24 @@ public sealed partial class ProductCardViewModel : ObservableObject
         get => _qty;
         set
         {
-            var normalized = value ?? string.Empty;
-            if (!SetProperty(ref _qty, normalized) || _isSyncing)
+            if (_isSyncing)
             {
+                SetProperty(ref _qty, value ?? string.Empty);
                 return;
             }
 
-            _onUpdate?.Invoke(Id, new ProductInputPatch(Qty: normalized));
+            var sanitized = DecimalInputHelper.SanitizeDecimalInput(value);
+            var changed = SetProperty(ref _qty, sanitized);
+            if (!changed && value != sanitized)
+            {
+                OnPropertyChanged(nameof(Qty));
+                return;
+            }
+
+            if (changed)
+            {
+                _onUpdate?.Invoke(Id, new ProductInputPatch(Qty: sanitized));
+            }
         }
     }
 
@@ -147,13 +214,24 @@ public sealed partial class ProductCardViewModel : ObservableObject
         get => _rolls;
         set
         {
-            var normalized = value ?? string.Empty;
-            if (!SetProperty(ref _rolls, normalized) || _isSyncing)
+            if (_isSyncing)
             {
+                SetProperty(ref _rolls, value ?? string.Empty);
                 return;
             }
 
-            _onUpdate?.Invoke(Id, new ProductInputPatch(Rolls: normalized));
+            var sanitized = DecimalInputHelper.SanitizeIntegerInput(value);
+            var changed = SetProperty(ref _rolls, sanitized);
+            if (!changed && value != sanitized)
+            {
+                OnPropertyChanged(nameof(Rolls));
+                return;
+            }
+
+            if (changed)
+            {
+                _onUpdate?.Invoke(Id, new ProductInputPatch(Rolls: sanitized));
+            }
         }
     }
 
@@ -162,17 +240,32 @@ public sealed partial class ProductCardViewModel : ObservableObject
         get => _meters;
         set
         {
-            var normalized = value ?? string.Empty;
-            if (!SetProperty(ref _meters, normalized) || _isSyncing)
+            if (_isSyncing)
             {
+                SetProperty(ref _meters, value ?? string.Empty);
                 return;
             }
 
-            _onUpdate?.Invoke(Id, new ProductInputPatch(Meters: normalized));
+            var sanitized = DecimalInputHelper.SanitizeDecimalInput(value);
+            var changed = SetProperty(ref _meters, sanitized);
+            if (!changed && value != sanitized)
+            {
+                OnPropertyChanged(nameof(Meters));
+                return;
+            }
+
+            if (changed)
+            {
+                _onUpdate?.Invoke(Id, new ProductInputPatch(Meters: sanitized));
+            }
         }
     }
 
-    public void SyncFromModel(ProductInput model, ComparisonType comparisonType)
+    public void SyncFromModel(
+        ProductInput model,
+        ComparisonType comparisonType,
+        CardResult? cardResult = null,
+        bool comparisonReady = false)
     {
         ArgumentNullException.ThrowIfNull(model);
 
@@ -212,11 +305,51 @@ public sealed partial class ProductCardViewModel : ObservableObject
             Qty = model.Qty;
             Rolls = model.Rolls;
             Meters = model.Meters;
+
+            ApplyResult(cardResult, comparisonReady);
         }
         finally
         {
             _isSyncing = false;
         }
+    }
+
+    private void ApplyResult(CardResult? cardResult, bool comparisonReady)
+    {
+        IsReady = comparisonReady;
+
+        var cost = cardResult?.Cost;
+        var readyWithCost = comparisonReady && cost is not null;
+        IsReadyWithCost = readyWithCost;
+
+        if (!readyWithCost)
+        {
+            PositionText = "•";
+            IsWinner = false;
+            IsTie = false;
+            PrimaryCostText = string.Empty;
+            SecondaryCostText = string.Empty;
+            HasSecondaryCost = false;
+            VerdictText = string.Empty;
+            return;
+        }
+
+        PositionText = cardResult!.Position.HasValue ? $"{cardResult.Position.Value}º" : "•";
+        IsWinner = cardResult.Status == CardStatus.Winner;
+        IsTie = cardResult.Status is CardStatus.Tie or CardStatus.Tied;
+        PrimaryCostText = CostFormatter.FormatCostLine(cost!.Primary);
+        HasSecondaryCost = cost.Secondary is not null;
+        SecondaryCostText = cost.Secondary is not null
+            ? CostFormatter.FormatCostLine(cost.Secondary)
+            : string.Empty;
+        VerdictText = cardResult.Status switch
+        {
+            CardStatus.Winner => "COMPENSA MAIS!",
+            CardStatus.Tie or CardStatus.Tied => "EMPATADO",
+            CardStatus.Worse when cardResult.DiffPct.HasValue =>
+                $"{CostFormatter.FormatDiffPct(cardResult.DiffPct.Value)} que o vencedor",
+            _ => string.Empty
+        };
     }
 
     partial void OnIndexChanged(int value)

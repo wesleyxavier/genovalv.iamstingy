@@ -206,4 +206,38 @@ public class ComparatorViewModelTests
         Assert.Equal("750", vm.Cards[0].Qty);
         Assert.True(vm.Cards[0].UnitOptions[1].IsSelected);
     }
+
+    [Fact]
+    public void FillingTwoCards_ShouldUpdateRankingCostsAndVerdictWithoutReordering()
+    {
+        var vm = CreateRealViewModel();
+
+        vm.Cards[0].PriceText = "833";
+        vm.Cards[0].Qty = "700";
+
+        Assert.False(vm.Cards[0].IsReady);
+        Assert.True(vm.Cards[0].ShowHint);
+
+        vm.Cards[1].PriceText = "1200";
+        vm.Cards[1].Qty = "1";
+        vm.Cards[1].SelectUnitCommand.Execute("kg");
+
+        Assert.True(vm.Cards[0].IsReadyWithCost);
+        Assert.Equal("1º", vm.Cards[0].PositionText);
+        Assert.Equal("R$ 11,90/kg", vm.Cards[0].PrimaryCostText);
+        Assert.Equal("R$ 1,19/100g", vm.Cards[0].SecondaryCostText);
+        Assert.Equal("COMPENSA MAIS!", vm.Cards[0].VerdictText);
+
+        Assert.Equal("2º", vm.Cards[1].PositionText);
+        Assert.Equal("R$ 12,00/kg", vm.Cards[1].PrimaryCostText);
+        Assert.False(vm.Cards[1].HasSecondaryCost);
+        Assert.Equal("EMPATADO", vm.Cards[1].VerdictText);
+
+        vm.Cards[1].PriceText = "1500";
+
+        Assert.Equal("Produto A", vm.Cards[0].Label);
+        Assert.Equal("Produto B", vm.Cards[1].Label);
+        Assert.Equal("2º", vm.Cards[1].PositionText);
+        Assert.Equal("+26,1% que o vencedor", vm.Cards[1].VerdictText);
+    }
 }

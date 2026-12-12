@@ -1,5 +1,6 @@
 using MaoDeVaca.Application.Abstractions;
 using MaoDeVaca.Domain;
+using MaoDeVaca.Domain.Comparison;
 using MaoDeVaca.Domain.Entities;
 using MaoDeVaca.Domain.Enums;
 using MaoDeVaca.Domain.Helpers;
@@ -25,6 +26,8 @@ public sealed class ComparatorSession : IComparatorSession
     public ComparisonType CurrentType { get; private set; } = ComparisonType.Peso;
 
     public IReadOnlyList<ProductInput> Cards => _cards.AsReadOnly();
+
+    public ComparisonResult Result { get; private set; } = new(false, 0, []);
 
     public bool CanAdd => ComparisonHelpers.CanAddCard(_cards.Count);
 
@@ -57,7 +60,7 @@ public sealed class ComparatorSession : IComparatorSession
             _stateRepository.SaveCards([.. _cards]);
         }
 
-        StateChanged?.Invoke(this, EventArgs.Empty);
+        RecalculateAndNotify();
     }
 
     public bool CanRemove(int index)
@@ -73,7 +76,7 @@ public sealed class ComparatorSession : IComparatorSession
         var defaultUnit = ComparisonTypeCatalog.Get(CurrentType).DefaultUnit;
         _cards.Add(CreateEmptyCard(_nextId++, defaultUnit));
         _stateRepository.SaveCards([.. _cards]);
-        StateChanged?.Invoke(this, EventArgs.Empty);
+        RecalculateAndNotify();
         return true;
     }
 
@@ -87,7 +90,7 @@ public sealed class ComparatorSession : IComparatorSession
 
         _cards.RemoveAt(index);
         _stateRepository.SaveCards([.. _cards]);
-        StateChanged?.Invoke(this, EventArgs.Empty);
+        RecalculateAndNotify();
         return true;
     }
 
@@ -115,7 +118,7 @@ public sealed class ComparatorSession : IComparatorSession
 
         _stateRepository.SaveComparisonType(CurrentType);
         _stateRepository.SaveCards([.. _cards]);
-        StateChanged?.Invoke(this, EventArgs.Empty);
+        RecalculateAndNotify();
     }
 
     public void UpdateCard(
@@ -151,6 +154,12 @@ public sealed class ComparatorSession : IComparatorSession
 
         _cards[index] = updated;
         _stateRepository.SaveCards([.. _cards]);
+        RecalculateAndNotify();
+    }
+
+    private void RecalculateAndNotify()
+    {
+        Result = ComparisonEngine.Compare(CurrentType, _cards);
         StateChanged?.Invoke(this, EventArgs.Empty);
     }
 

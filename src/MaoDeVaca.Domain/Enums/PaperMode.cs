@@ -6,5 +6,7 @@ namespace MaoDeVaca.Domain.Enums;
 public enum PaperMode
 {
     Simple = 0,
-    Detailed = 1
+    Detailed = 1,
+    Camada = 2,
+    Metro = 3
 }

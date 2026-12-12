@@ -3,6 +3,7 @@ using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using MaoDeVaca.Application.Sessions;
 using MaoDeVaca.Domain;
+using MaoDeVaca.Domain.Comparison;
 using MaoDeVaca.Domain.Enums;
 
 namespace MaoDeVaca.Presentation.ViewModels;
@@ -62,6 +63,8 @@ public sealed partial class ComparatorViewModel : ObservableObject
         }
 
         var sessionCards = _session.Cards;
+        var result = _session.Result;
+        var comparisonReady = result?.Ready ?? false;
         CanAdd = _session.CanAdd;
 
         var byId = Cards.ToDictionary(c => c.Id);
@@ -79,12 +82,13 @@ public sealed partial class ComparatorViewModel : ObservableObject
         {
             var card = sessionCards[i];
             var canRemove = _session.CanRemove(i);
+            var cardResult = FindCardResult(result, card.Id);
 
             if (byId.TryGetValue(card.Id, out var existing))
             {
                 existing.Index = i;
                 existing.CanRemove = canRemove;
-                existing.SyncFromModel(card, currentType);
+                existing.SyncFromModel(card, currentType, cardResult, comparisonReady);
                 var currentIndex = Cards.IndexOf(existing);
                 if (currentIndex != i)
                 {
@@ -107,8 +111,28 @@ public sealed partial class ComparatorViewModel : ObservableObject
                         meters: patch.Meters,
                         layers: patch.Layers),
                     currentType,
-                    card));
+                    card,
+                    cardResult,
+                    comparisonReady));
             }
         }
+    }
+
+    private static CardResult? FindCardResult(ComparisonResult? result, int cardId)
+    {
+        if (result?.Cards is null)
+        {
+            return null;
+        }
+
+        for (var i = 0; i < result.Cards.Count; i++)
+        {
+            if (result.Cards[i].Id == cardId)
+            {
+                return result.Cards[i];
+            }
+        }
+
+        return null;
     }
 }

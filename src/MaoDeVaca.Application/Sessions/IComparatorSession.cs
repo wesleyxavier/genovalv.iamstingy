@@ -1,3 +1,4 @@
+using MaoDeVaca.Domain.Comparison;
 using MaoDeVaca.Domain.Entities;
 using MaoDeVaca.Domain.Enums;
 
@@ -10,6 +11,7 @@ public interface IComparatorSession
 {
     ComparisonType CurrentType { get; }
     IReadOnlyList<ProductInput> Cards { get; }
+    ComparisonResult Result { get; }
     bool CanAdd { get; }
     event EventHandler? StateChanged;
 

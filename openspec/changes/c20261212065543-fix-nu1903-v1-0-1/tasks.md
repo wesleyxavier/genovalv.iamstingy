@@ -24,8 +24,8 @@ Cada `git commit`, `git push`, PR, merge, tag e release exige `sim` explícito.
 ## 3. Pré-PR e PR
 
 - [x] 3.1 Atualizar `AGENTS.md` se necessário e registrar problema e solução no `MemoryGraph`; verificar com `memorygraph search`
-- [ ] 3.2 Executar `git fetch` e `git merge origin/develop` e repetir os testes; verificar resultado verde
-- [ ] 3.3 Fazer `git commit` final, `git push` e criar PR `feature/fix-nu1903-v1-0-1` → `develop`, com autorização
+- [x] 3.2 Executar `git fetch` e `git merge origin/develop` e repetir os testes; verificar resultado verde
+- [x] 3.3 Fazer `git commit` final, `git push` e criar PR `feature/fix-nu1903-v1-0-1` → `develop`, com autorização
 
 ## Workflow follow-up
 

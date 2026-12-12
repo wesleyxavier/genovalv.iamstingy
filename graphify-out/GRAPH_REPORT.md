@@ -1,16 +1,16 @@
-# Graph Report - uc02-selecionar-tipo  (2026-12-12)
+# Graph Report - genovalv.iamstingy  (2026-12-12)
 
 ## Corpus Check
-- 81 files · ~48,800 words
+- 82 files · ~49,161 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 487 nodes · 701 edges · 42 communities (37 shown, 5 thin omitted)
+- 499 nodes · 712 edges · 41 communities (36 shown, 5 thin omitted)
 - Extraction: 92% EXTRACTED · 8% INFERRED · 0% AMBIGUOUS · INFERRED: 56 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8a7f5f96`
+- Built from commit: `816c8c18`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -46,7 +46,6 @@
 - Proposal
 - Tasks
 - App
-- Design
 
 ## God Nodes (most connected - your core abstractions)
 1. `ContentView` - 22 edges
@@ -65,17 +64,17 @@
   src/MaoDeVaca.App/MainPage.xaml.cs → src/MaoDeVaca.App/MainPage.xaml
 - `ProductCardView` --inherits--> `ContentView`  [EXTRACTED]
   src/MaoDeVaca.App/Views/ProductCardView.xaml.cs → src/MaoDeVaca.App/Views/ProductCardView.xaml
-- `ComparatorSession` --references--> `IStateRepository`  [EXTRACTED]
-  src/MaoDeVaca.Application/Sessions/ComparatorSession.cs → src/MaoDeVaca.Application/Abstractions/IStateRepository.cs
 - `ComparatorSession` --implements--> `IComparatorSession`  [EXTRACTED]
   src/MaoDeVaca.Application/Sessions/ComparatorSession.cs → src/MaoDeVaca.Application/Sessions/IComparatorSession.cs
-- `ComparatorSession` --references--> `ComparisonType`  [EXTRACTED]
-  src/MaoDeVaca.Application/Sessions/ComparatorSession.cs → src/MaoDeVaca.Domain/Enums/ComparisonType.cs
+- `IComparatorSession` --references--> `ProductInput`  [EXTRACTED]
+  src/MaoDeVaca.Application/Sessions/IComparatorSession.cs → src/MaoDeVaca.Domain/Entities/ProductInput.cs
+- `IComparatorSession` --references--> `ComparisonType`  [EXTRACTED]
+  src/MaoDeVaca.Application/Sessions/IComparatorSession.cs → src/MaoDeVaca.Domain/Enums/ComparisonType.cs
 
 ## Import Cycles
 - None detected.
 
-## Communities (42 total, 5 thin omitted)
+## Communities (41 total, 5 thin omitted)
 
 ### Community 0 - "Mão de Vaca (genovalv.iamstingy) — Instruções para Agentes de IA"
 Cohesion: 0.12
@@ -98,32 +97,32 @@ Cohesion: 0.25
 Nodes (7): Answers to common questions, Checking things, Set up checks and actions, Setting things up, Something is wrong, Stores, Where things live
 
 ### Community 5 - "Mão de Vaca (genovalv.iamstingy)"
-Cohesion: 0.07
-Nodes (27): MaoDeVaca.UnitTests.Application, MaoDeVaca.UnitTests.Presentation, MaoDeVaca.Infrastructure, MaoDeVaca.Infrastructure.Persistence, MaoDeVaca.Domain.Enums, MaoDeVaca.Domain.Entities, MaoDeVaca.Application.Abstractions, MaoDeVaca.UnitTests.Infrastructure (+19 more)
+Cohesion: 0.09
+Nodes (21): MaoDeVaca.UnitTests.Application, MaoDeVaca.UnitTests.Presentation, MaoDeVaca.Infrastructure, MaoDeVaca.Infrastructure.Persistence, MaoDeVaca.Domain.Enums, MaoDeVaca.Domain.Entities, MaoDeVaca.Application.Abstractions, MaoDeVaca.UnitTests.Infrastructure (+13 more)
 
 ### Community 6 - "ComparatorViewModel"
-Cohesion: 0.08
-Nodes (17): EventArgs, ObservableObject, IStateRepository, IReadOnlyList, IComparatorSession, AppThemeMode, ComparisonType, List (+9 more)
+Cohesion: 0.06
+Nodes (24): EventArgs, ObservableObject, IReadOnlyList, IComparatorSession, bool, ObservableCollection, RelayCommand, ComparatorViewModel (+16 more)
 
 ### Community 7 - "MaoDeVaca.UnitTests.csproj"
 Cohesion: 0.07
 Nodes (28): net11.0-android37, Appium.WebDriver (9.1.0), coverlet.collector (6.0.4), Microsoft.Extensions.DependencyInjection (11.0.1), Microsoft.Extensions.Logging.Debug (11.0.0), Microsoft.Maui.Controls ($(MauiVersion)), Moq (4.21.0), CommunityToolkit.Mvvm (8.4.2) (+20 more)
 
 ### Community 20 - "MaoDeVaca.App"
-Cohesion: 0.25
-Nodes (5): MauiApplication, MauiApp, MauiProgram, MauiApp, MainApplication
+Cohesion: 0.12
+Nodes (12): IReadOnlyList, IStateRepository, int, IReadOnlyList, List, ComparatorSession, ProductInput, AppThemeMode (+4 more)
 
 ### Community 21 - "ComparatorSession"
-Cohesion: 0.14
-Nodes (10): Mock, IReadOnlyList, int, IReadOnlyList, List, ComparatorSession, ProductInput, IReadOnlyList (+2 more)
+Cohesion: 0.24
+Nodes (3): Mock, Fact, ComparatorSessionTests
 
 ### Community 22 - "AppiumSessionFixture"
 Cohesion: 0.16
 Nodes (12): AndroidDriver, AppiumElement, MaoDeVaca.E2ETests, IClassFixture, IDisposable, string, AppiumSessionFixture, Fact (+4 more)
 
 ### Community 23 - "InMemoryStateRepository"
-Cohesion: 0.12
-Nodes (12): Action, bool, int, ObservableCollection, RelayCommand, string, ProductCardViewModel, Action (+4 more)
+Cohesion: 0.17
+Nodes (11): comparison-type-selection Specification, Purpose, Requirement: Adaptação de unidades e campos conforme o tipo selecionado, Requirement: Exibição e seleção dos cinco tipos de comparação, Requirement: Preservação de preço e limpeza de medidas ao trocar de tipo, Requirements, Scenario: Alternar para Líquido e depois Unidade e Comprimento, Scenario: Alternar para Papel higiênico (+3 more)
 
 ### Community 24 - "MaoDeVaca.UnitTests.Domain"
 Cohesion: 0.12
@@ -162,8 +161,8 @@ Cohesion: 0.33
 Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
 
 ### Community 35 - "ContentPage"
-Cohesion: 0.18
-Nodes (10): AddCardCommand, BrandTitle, CanAdd, Cards, TypeOptions, ContentPage, AutomationId, IsSelected (+2 more)
+Cohesion: 0.06
+Nodes (25): Application, AddCardCommand, BrandTitle, CanAdd, Cards, TypeOptions, MaoDeVaca.App, IActivationState (+17 more)
 
 ### Community 36 - "ADDED Requirements"
 Cohesion: 0.20
@@ -179,31 +178,27 @@ Nodes (6): 0. Branch, 1. Domínio e Aplicação (TDD), 2. Presentation MVVM e UI
 
 ### Community 40 - "App"
 Cohesion: 0.33
-Nodes (4): Application, IActivationState, App, Window
-
-### Community 41 - "Design"
-Cohesion: 0.33
 Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
 
 ## Knowledge Gaps
-- **154 isolated node(s):** `BrandTitle`, `TypeOptions`, `Label`, `AutomationId`, `SelectCommand` (+149 more)
+- **160 isolated node(s):** `BrandTitle`, `TypeOptions`, `Label`, `AutomationId`, `SelectCommand` (+155 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `MaoDeVaca.Domain.Enums` connect `Mão de Vaca (genovalv.iamstingy)` to `MaoDeVaca.UnitTests.Domain`, `MaoDeVaca.E2ETests.csproj`, `ComparatorViewModel`?**
-  _High betweenness centrality (0.051) - this node is a cross-community bridge._
-- **Why does `MaoDeVaca.Presentation.ViewModels` connect `Mão de Vaca (genovalv.iamstingy)` to `InMemoryStateRepository`?**
-  _High betweenness centrality (0.050) - this node is a cross-community bridge._
-- **Why does `ComparisonType` connect `ComparatorViewModel` to `.Format`, `MaoDeVaca.E2ETests.csproj`, `ComparatorSession`, `InMemoryStateRepository`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+- **Why does `MaoDeVaca.Domain.Enums` connect `Mão de Vaca (genovalv.iamstingy)` to `MaoDeVaca.UnitTests.Domain`, `MaoDeVaca.App`, `MaoDeVaca.E2ETests.csproj`?**
+  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+- **Why does `MaoDeVaca.Presentation.ViewModels` connect `Mão de Vaca (genovalv.iamstingy)` to `ContentPage`, `ComparatorViewModel`?**
+  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+- **Why does `ComparisonType` connect `MaoDeVaca.App` to `.Format`, `MaoDeVaca.E2ETests.csproj`, `ComparatorSession`, `ComparatorViewModel`?**
+  _High betweenness centrality (0.037) - this node is a cross-community bridge._
 - **What connects `BrandTitle`, `TypeOptions`, `Label` to the rest of the system?**
-  _154 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _160 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Mão de Vaca (genovalv.iamstingy) — Instruções para Agentes de IA` be split into smaller, more focused modules?**
   _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
 - **Should `Mão de Vaca (genovalv.iamstingy)` be split into smaller, more focused modules?**
-  _Cohesion score 0.06612244897959184 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08974358974358974 - nodes in this community are weakly interconnected._
 - **Should `ComparatorViewModel` be split into smaller, more focused modules?**
-  _Cohesion score 0.08108108108108109 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0641025641025641 - nodes in this community are weakly interconnected._

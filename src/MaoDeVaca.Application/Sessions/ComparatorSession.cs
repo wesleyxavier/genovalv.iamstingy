@@ -12,14 +12,19 @@ namespace MaoDeVaca.Application.Sessions;
 /// </summary>
 public sealed class ComparatorSession : IComparatorSession
 {
+    private static readonly TimeSpan UndoWindow = TimeSpan.FromSeconds(5);
+
     private readonly IStateRepository _stateRepository;
+    private readonly IUndoTimer? _undoTimer;
     private readonly List<ProductInput> _cards = [];
+    private ClearSnapshot? _snapshot;
     private int _nextId = 1;
 
-    public ComparatorSession(IStateRepository stateRepository)
+    public ComparatorSession(IStateRepository stateRepository, IUndoTimer? undoTimer = null)
     {
         ArgumentNullException.ThrowIfNull(stateRepository);
         _stateRepository = stateRepository;
+        _undoTimer = undoTimer;
         Initialize();
     }
 
@@ -33,10 +38,15 @@ public sealed class ComparatorSession : IComparatorSession
 
     public bool CanAdd => ComparisonHelpers.CanAddCard(_cards.Count);
 
+    public bool UndoVisible { get; private set; }
+
     public event EventHandler? StateChanged;
 
     public void Initialize()
     {
+        _undoTimer?.Cancel();
+        _snapshot = null;
+        UndoVisible = false;
         _cards.Clear();
         CurrentType = _stateRepository.LoadComparisonType();
         var defaultUnit = ComparisonTypeCatalog.Get(CurrentType).DefaultUnit;
@@ -171,6 +181,57 @@ public sealed class ComparatorSession : IComparatorSession
         RecalculateAndNotify();
     }
 
+    public void ClearAll()
+    {
+        _undoTimer?.Cancel();
+        _snapshot = new ClearSnapshot(CurrentType, PaperMode, [.. _cards], _nextId);
+
+        var defaultUnit = ComparisonTypeCatalog.Get(CurrentType).DefaultUnit;
+        _cards.Clear();
+        _nextId = 1;
+        for (var i = 0; i < ComparisonConstants.MinCards; i++)
+        {
+            _cards.Add(CreateEmptyCard(_nextId++, defaultUnit));
+        }
+
+        UndoVisible = true;
+        _stateRepository.SaveCards([.. _cards]);
+        RecalculateAndNotify();
+        _undoTimer?.Schedule(UndoWindow, DismissUndo);
+    }
+
+    public void UndoClear()
+    {
+        if (_snapshot is null)
+        {
+            return;
+        }
+
+        var snapshot = _snapshot;
+        CurrentType = snapshot.Type;
+        PaperMode = snapshot.PaperMode;
+        _cards.Clear();
+        _cards.AddRange(snapshot.Cards);
+        _nextId = snapshot.NextId;
+
+        _stateRepository.SaveComparisonType(CurrentType);
+        _stateRepository.SaveCards([.. _cards]);
+        Result = ComparisonEngine.Compare(CurrentType, _cards, new RuleOptions(PaperMode));
+        DismissUndo();
+    }
+
+    public void DismissUndo()
+    {
+        _undoTimer?.Cancel();
+        var hadState = UndoVisible || _snapshot is not null;
+        _snapshot = null;
+        UndoVisible = false;
+        if (hadState)
+        {
+            StateChanged?.Invoke(this, EventArgs.Empty);
+        }
+    }
+
     private void RecalculateAndNotify()
     {
         Result = ComparisonEngine.Compare(CurrentType, _cards, new RuleOptions(PaperMode));
@@ -184,4 +245,10 @@ public sealed class ComparatorSession : IComparatorSession
             Unit = defaultUnit,
             Layers = 1
         };
+
+    private sealed record ClearSnapshot(
+        ComparisonType Type,
+        PaperMode PaperMode,
+        IReadOnlyList<ProductInput> Cards,
+        int NextId);
 }

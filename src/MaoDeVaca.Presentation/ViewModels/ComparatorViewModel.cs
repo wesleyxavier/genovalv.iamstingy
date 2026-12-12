@@ -28,6 +28,9 @@ public sealed partial class ComparatorViewModel : ObservableObject
     [NotifyPropertyChangedFor(nameof(IsMetroMode))]
     private PaperMode _paperMode = PaperMode.Camada;
 
+    [ObservableProperty]
+    private bool _undoVisible;
+
     public ComparatorViewModel(IComparatorSession session)
     {
         ArgumentNullException.ThrowIfNull(session);
@@ -72,6 +75,12 @@ public sealed partial class ComparatorViewModel : ObservableObject
     [RelayCommand]
     private void SetMetroMode() => _session.SetPaperMode(PaperMode.Metro);
 
+    [RelayCommand]
+    private void ClearAll() => _session.ClearAll();
+
+    [RelayCommand]
+    private void UndoClear() => _session.UndoClear();
+
     private void OnSessionStateChanged(object? sender, EventArgs e) => SyncFromSession();
 
     private void SyncFromSession()
@@ -80,6 +89,7 @@ public sealed partial class ComparatorViewModel : ObservableObject
         var paperMode = _session.PaperMode == PaperMode.Metro ? PaperMode.Metro : PaperMode.Camada;
         SelectedType = currentType;
         PaperMode = paperMode;
+        UndoVisible = _session.UndoVisible;
         foreach (var option in TypeOptions)
         {
             option.IsSelected = option.Type == currentType;

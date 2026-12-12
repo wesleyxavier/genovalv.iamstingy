@@ -315,4 +315,109 @@ public class ComparatorViewModelTests
         Assert.True(vm.IsMetroMode);
         Assert.Equal("1º", vm.Cards[0].PositionText);
     }
+
+    [Fact]
+    public void ClearAllAndUndoClearCommands_ShouldToggleUndoVisibleAndRestoreCards()
+    {
+        var timer = new FakeViewModelUndoTimer();
+        var session = new ComparatorSession(new InMemoryStateRepository(), timer);
+        var vm = new ComparatorViewModel(session);
+
+        Assert.False(vm.UndoVisible);
+
+        vm.AddCardCommand.Execute(null);
+        vm.Cards[0].PriceText = "990";
+        vm.Cards[0].Qty = "500";
+        vm.Cards[1].PriceText = "1500";
+        vm.Cards[1].Qty = "1";
+        vm.Cards[1].SelectUnitCommand.Execute("kg");
+        vm.Cards[2].PriceText = "450";
+        vm.Cards[2].Qty = "250";
+
+        vm.ClearAllCommand.Execute(null);
+
+        Assert.True(vm.UndoVisible);
+        Assert.Equal(2, vm.Cards.Count);
+        Assert.Equal("Produto A", vm.Cards[0].Label);
+        Assert.Equal("Produto B", vm.Cards[1].Label);
+        Assert.Equal(string.Empty, vm.Cards[0].PriceText);
+        Assert.Equal(string.Empty, vm.Cards[0].Qty);
+        Assert.True(vm.Cards[0].ShowHint);
+
+        vm.UndoClearCommand.Execute(null);
+
+        Assert.False(vm.UndoVisible);
+        Assert.Equal(3, vm.Cards.Count);
+        Assert.Equal("9,90", vm.Cards[0].PriceText);
+        Assert.Equal("500", vm.Cards[0].Qty);
+        Assert.Equal("4,50", vm.Cards[2].PriceText);
+        Assert.True(vm.Cards[0].IsReadyWithCost);
+    }
+
+    [Fact]
+    public void UndoVisible_WhenTimerExpires_ShouldBecomeFalse()
+    {
+        var timer = new FakeViewModelUndoTimer();
+        var session = new ComparatorSession(new InMemoryStateRepository(), timer);
+        var vm = new ComparatorViewModel(session);
+
+        vm.Cards[0].PriceText = "500";
+        vm.ClearAllCommand.Execute(null);
+        Assert.True(vm.UndoVisible);
+
+        timer.TriggerElapsed();
+
+        Assert.False(vm.UndoVisible);
+    }
+
+    [Fact]
+    public void ClearAllAndUndoClearCommands_ShouldDelegateToSessionAndSyncUndoVisible()
+    {
+        var cards = new List<ProductInput>
+        {
+            new() { Id = 1 },
+            new() { Id = 2 }
+        };
+        var undoVisible = false;
+        var sessionMock = new Mock<IComparatorSession>();
+        sessionMock.SetupGet(s => s.Cards).Returns(() => cards.AsReadOnly());
+        sessionMock.SetupGet(s => s.UndoVisible).Returns(() => undoVisible);
+        sessionMock.Setup(s => s.ClearAll()).Callback(() =>
+        {
+            undoVisible = true;
+            sessionMock.Raise(s => s.StateChanged += null, EventArgs.Empty);
+        });
+        sessionMock.Setup(s => s.UndoClear()).Callback(() =>
+        {
+            undoVisible = false;
+            sessionMock.Raise(s => s.StateChanged += null, EventArgs.Empty);
+        });
+
+        var vm = new ComparatorViewModel(sessionMock.Object);
+        Assert.False(vm.UndoVisible);
+
+        vm.ClearAllCommand.Execute(null);
+        sessionMock.Verify(s => s.ClearAll(), Times.Once);
+        Assert.True(vm.UndoVisible);
+
+        vm.UndoClearCommand.Execute(null);
+        sessionMock.Verify(s => s.UndoClear(), Times.Once);
+        Assert.False(vm.UndoVisible);
+    }
+
+    private sealed class FakeViewModelUndoTimer : MaoDeVaca.Application.Abstractions.IUndoTimer
+    {
+        private Action? _onElapsed;
+
+        public void Schedule(TimeSpan delay, Action onElapsed) => _onElapsed = onElapsed;
+
+        public void Cancel() => _onElapsed = null;
+
+        public void TriggerElapsed()
+        {
+            var callback = _onElapsed;
+            _onElapsed = null;
+            callback?.Invoke();
+        }
+    }
 }

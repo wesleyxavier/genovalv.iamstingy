@@ -10,6 +10,24 @@ public sealed class PriceComparisonRankingE2ETests : IClassFixture<AppiumSession
     public PriceComparisonRankingE2ETests(AppiumSessionFixture fixture)
     {
         _fixture = fixture;
+        _fixture.ResetApp();
+    }
+
+    [Fact]
+    public void TypingPriceWithKeyEvents_ShouldFormCentsAndKeepAppOpen()
+    {
+        const int Digit3 = 10;
+        const int Digit8 = 15;
+
+        _fixture.WaitForAccessibilityId("PriceEntry_0").Click();
+
+        // Eventos de tecla reproduzem o teclado numérico na tela; SendKeys não reproduz.
+        _fixture.Driver.PressKeyCode(Digit8);
+        Assert.Equal("0,08", _fixture.WaitForAccessibilityId("PriceEntry_0").Text);
+        _fixture.Driver.PressKeyCode(Digit3);
+        Assert.Equal("0,83", _fixture.WaitForAccessibilityId("PriceEntry_0").Text);
+        _fixture.Driver.PressKeyCode(Digit3);
+        Assert.Equal("8,33", _fixture.WaitForAccessibilityId("PriceEntry_0").Text);
     }
 
     [Fact]
@@ -23,15 +41,13 @@ public sealed class PriceComparisonRankingE2ETests : IClassFixture<AppiumSession
         Assert.Equal("Preencha os campos", _fixture.WaitForAccessibilityId("CardHint_1").Text);
 
         var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.Click();
         priceA.SendKeys("833");
 
         var qtyA = _fixture.WaitForAccessibilityId("QtyEntry_0");
-        qtyA.Click();
         qtyA.SendKeys("700");
 
         Assert.Equal("•", _fixture.WaitForAccessibilityId("CardPosition_0").Text);
-        Assert.True(_fixture.IsDisplayed("CardHint_0"));
+        Assert.True(_fixture.WaitForAccessibilityId("CardHint_0").Displayed);
         Assert.False(_fixture.IsDisplayed("CardPrimaryCost_0"));
     }
 
@@ -41,19 +57,15 @@ public sealed class PriceComparisonRankingE2ETests : IClassFixture<AppiumSession
         _fixture.RestartApp();
 
         var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.Click();
         priceA.SendKeys("833");
 
         var qtyA = _fixture.WaitForAccessibilityId("QtyEntry_0");
-        qtyA.Click();
         qtyA.SendKeys("700");
 
         var priceB = _fixture.WaitForAccessibilityId("PriceEntry_1");
-        priceB.Click();
         priceB.SendKeys("1200");
 
         var qtyB = _fixture.WaitForAccessibilityId("QtyEntry_1");
-        qtyB.Click();
         qtyB.SendKeys("1");
 
         _fixture.WaitForAccessibilityId("UnitChip_1_kg").Click();
@@ -71,7 +83,6 @@ public sealed class PriceComparisonRankingE2ETests : IClassFixture<AppiumSession
         _fixture.WaitUntilAbsent("CardSecondaryCost_1");
         Assert.Equal("EMPATADO", _fixture.WaitForAccessibilityId("CardVerdict_1").Text);
 
-        priceB.Click();
         priceB.Clear();
         priceB.SendKeys("1500");
 
@@ -90,19 +101,15 @@ public sealed class PriceComparisonRankingE2ETests : IClassFixture<AppiumSession
         _fixture.WaitForAccessibilityId("TypeButton_Comprimento").Click();
 
         var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.Click();
         priceA.SendKeys("1200");
 
         var qtyA = _fixture.WaitForAccessibilityId("QtyEntry_0");
-        qtyA.Click();
         qtyA.SendKeys("50");
 
         var priceB = _fixture.WaitForAccessibilityId("PriceEntry_1");
-        priceB.Click();
         priceB.SendKeys("750");
 
         var qtyB = _fixture.WaitForAccessibilityId("QtyEntry_1");
-        qtyB.Click();
         qtyB.SendKeys("25");
 
         Assert.Equal("1º", _fixture.WaitForAccessibilityId("CardPosition_0").Text);

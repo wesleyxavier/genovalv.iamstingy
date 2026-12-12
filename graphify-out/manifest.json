@@ -80,13 +80,13 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1797056220.6522353,
-    "ast_hash": "8725b81018121a01d5899a79a6c9cbf2",
+    "mtime": 1797088505.0937164,
+    "ast_hash": "cab6760571af56de21428a9cd5c22b1c",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797072175.0832164,
-    "ast_hash": "d037ca7ec47857a5ae96453f89e2c264",
+    "mtime": 1797088505.0972264,
+    "ast_hash": "a67428b3a68211174304d473eefab4bb",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -135,13 +135,13 @@
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/MaoDeVaca.App.csproj": {
-    "mtime": 1797072175.0988371,
-    "ast_hash": "d07b28e73f375b7523df59bc632e63b1",
+    "mtime": 1797088505.1296797,
+    "ast_hash": "30c47e9379d9b8ee7396f6bd13f93a15",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/MauiProgram.cs": {
-    "mtime": 1797059681.8356209,
-    "ast_hash": "b31b42295ae29d1ad271ef37391e97e9",
+    "mtime": 1797088505.1296797,
+    "ast_hash": "c31c0a709b2e725ebe4d140f28d741f5",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Platforms/Android/MainActivity.cs": {
@@ -170,13 +170,13 @@
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Views/ProductCardView.xaml": {
-    "mtime": 1797058366.6293433,
-    "ast_hash": "5387ab675c4c68d2f6be071cb9daf1b6",
+    "mtime": 1797088505.1316795,
+    "ast_hash": "10c7e227ed4e972074184ae8f2178fcc",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.App/Views/ProductCardView.xaml.cs": {
-    "mtime": 1797056220.6751914,
-    "ast_hash": "8bb9b0962bff34fa303ca50c62bb9cd5",
+    "mtime": 1797088505.1326802,
+    "ast_hash": "7956970f655a4700771d6effdfd7f515",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Application/Abstractions/IStateRepository.cs": {
@@ -275,13 +275,13 @@
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.E2ETests/AppiumSessionFixture.cs": {
-    "mtime": 1797056220.6844144,
-    "ast_hash": "1b6e73cb94da4e1f028c869ec025e058",
+    "mtime": 1797088505.1346798,
+    "ast_hash": "7069db5129daf95a0880dc5fc47b3efe",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.E2ETests/CardManagementE2ETests.cs": {
-    "mtime": 1797056220.6844144,
-    "ast_hash": "c26218103b24ad749b6f1b77b1420d60",
+    "mtime": 1797088505.1356797,
+    "ast_hash": "4d2de83ae967eacf8ed6c9b1fe86b72e",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.E2ETests/MaoDeVaca.E2ETests.csproj": {
@@ -410,8 +410,8 @@
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.E2ETests/TypeSelectionE2ETests.cs": {
-    "mtime": 1797056924.7576787,
-    "ast_hash": "3d5a84c0385156cc920069ea82707967",
+    "mtime": 1797088505.1426787,
+    "ast_hash": "9a6c024a67718d85a34d5d99fc22092a",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Domain/ComparisonTypeCatalogTests.cs": {
@@ -490,8 +490,8 @@
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.E2ETests/PriceComparisonRankingE2ETests.cs": {
-    "mtime": 1797057694.4146008,
-    "ast_hash": "71c785a44b996a8de5698c79c17f04ff",
+    "mtime": 1797088505.14068,
+    "ast_hash": "b1e8c3f7073c68e3be7bb5c14407991b",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Domain/ComparisonEngineTests.cs": {
@@ -540,8 +540,8 @@
     "semantic_hash": ""
   },
   "openspec/specs/price-comparison-ranking/spec.md": {
-    "mtime": 1797057694.8234234,
-    "ast_hash": "e66c3c91c068bdd7d7805d902969b4df",
+    "mtime": 1797088512.8042502,
+    "ast_hash": "ba7a04f0fccefbac4df56c3bd6f97bb7",
     "semantic_hash": ""
   },
   "src/MaoDeVaca.Domain/Comparison/PapelCostRule.cs": {
@@ -550,8 +550,8 @@
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.E2ETests/ToiletPaperE2ETests.cs": {
-    "mtime": 1797058366.6323438,
-    "ast_hash": "da405f795ed765b7a3e9f8a03f173326",
+    "mtime": 1797088505.14168,
+    "ast_hash": "a8e88884578bd4c6ce9c4329af579582",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Domain/PapelCostRuleTests.cs": {
@@ -600,8 +600,8 @@
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.E2ETests/ClearAndUndoE2ETests.cs": {
-    "mtime": 1797058974.3573244,
-    "ast_hash": "3d6000a3087488b0049aa2f0ba35a47a",
+    "mtime": 1797088505.1366804,
+    "ast_hash": "0c5ee01c3e6131db41df40feb311dd3d",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Infrastructure/SystemUndoTimerTests.cs": {
@@ -645,8 +645,8 @@
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.E2ETests/PersistenceAndThemeE2ETests.cs": {
-    "mtime": 1797059681.83962,
-    "ast_hash": "72a0f8a2150e8e7e9f03f712d52d7fd1",
+    "mtime": 1797088505.1386793,
+    "ast_hash": "39471d9370126b30d167cf3ffb611563",
     "semantic_hash": ""
   },
   "tests/MaoDeVaca.UnitTests/Infrastructure/SqliteStateRepositoryTests.cs": {
@@ -685,8 +685,8 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1797072175.0822158,
-    "ast_hash": "e1ff19064fa028df1331bd045efc4ffc",
+    "mtime": 1797088505.0947175,
+    "ast_hash": "1dffa66b699ff75bb7ca9de9eba44616",
     "semantic_hash": ""
   },
   "openspec/changes/archive/2026-12-12-c20261212041500-release-v1-0-0/.openspec.yaml": {
@@ -727,6 +727,31 @@
   "openspec/changes/archive/2026-12-12-c20261212065543-fix-nu1903-v1-0-1/tasks.md": {
     "mtime": 1797072175.0983164,
     "ast_hash": "dc6b1d4ebda35cf7f85bd0afa5e8ad60",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/.openspec.yaml": {
+    "mtime": 1797088505.1226754,
+    "ast_hash": "ce8ff17b8cdd30a706a15e0dd678f241",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md": {
+    "mtime": 1797088505.1236756,
+    "ast_hash": "d05c2c4e8c973db00ca2a7bd3c87f7d0",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md": {
+    "mtime": 1797088505.1246774,
+    "ast_hash": "486db6b12005669b9c84475fc76752ae",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md": {
+    "mtime": 1797088505.126676,
+    "ast_hash": "8e294d0ea1cd82b4dcc48e1de548c9d5",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md": {
+    "mtime": 1797088505.1276753,
+    "ast_hash": "9d4fc699a7a515cb947393c77bfea6d4",
     "semantic_hash": ""
   }
 }

@@ -2,6 +2,15 @@
 
 Todas as alterações relevantes do aplicativo **Mão de Vaca (.NET 11 MAUI)** estão documentadas neste arquivo.
 
+## [1.0.2] - 2026-12-12
+
+### Fixed
+- O app fechava ao digitar o segundo dígito do `Preço` pelo teclado numérico (`IllegalArgumentException` no `EmojiCompat`). O erro foi reproduzido na `1.0.1`; a `1.0.0` tem o mesmo código de entrada, mas não foi testada.
+- Os testes E2E passam a localizar os elementos por `resource-id`, rolar a lista e começar com o app limpo.
+
+### Verificação
+- 14 testes E2E aprovados em emulador Android 14 `x86_64`. Sem teste em celular físico nem em `arm64`.
+
 ## [1.0.1] - 2026-12-12
 
 ### Segurança

@@ -12,6 +12,7 @@ public sealed class ClearAndUndoE2ETests : IClassFixture<AppiumSessionFixture>
     public ClearAndUndoE2ETests(AppiumSessionFixture fixture)
     {
         _fixture = fixture;
+        _fixture.ResetApp();
     }
 
     private AppiumElement FindOrScroll(string accessibilityId)
@@ -28,28 +29,22 @@ public sealed class ClearAndUndoE2ETests : IClassFixture<AppiumSessionFixture>
         Assert.Equal("Produto C", FindOrScroll("CardLabel_2").Text);
 
         var priceA = FindOrScroll("PriceEntry_0");
-        priceA.Click();
         priceA.SendKeys("833");
 
         var qtyA = FindOrScroll("QtyEntry_0");
-        qtyA.Click();
         qtyA.SendKeys("700");
 
         var priceB = FindOrScroll("PriceEntry_1");
-        priceB.Click();
         priceB.SendKeys("1500");
 
         var qtyB = FindOrScroll("QtyEntry_1");
-        qtyB.Click();
         qtyB.SendKeys("1");
         FindOrScroll("UnitChip_1_kg").Click();
 
         var priceC = FindOrScroll("PriceEntry_2");
-        priceC.Click();
         priceC.SendKeys("950");
 
         var qtyC = FindOrScroll("QtyEntry_2");
-        qtyC.Click();
         qtyC.SendKeys("500");
 
         _fixture.WaitForAccessibilityId("ClearAllButton").Click();
@@ -79,7 +74,6 @@ public sealed class ClearAndUndoE2ETests : IClassFixture<AppiumSessionFixture>
         _fixture.RestartApp();
 
         var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.Click();
         priceA.SendKeys("590");
 
         _fixture.WaitForAccessibilityId("ClearAllButton").Click();

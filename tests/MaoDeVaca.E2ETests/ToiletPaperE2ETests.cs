@@ -12,6 +12,7 @@ public sealed class ToiletPaperE2ETests : IClassFixture<AppiumSessionFixture>
     public ToiletPaperE2ETests(AppiumSessionFixture fixture)
     {
         _fixture = fixture;
+        _fixture.ResetApp();
     }
 
     private AppiumElement FindOrScroll(string accessibilityId)
@@ -32,29 +33,23 @@ public sealed class ToiletPaperE2ETests : IClassFixture<AppiumSessionFixture>
         Assert.True(_fixture.WaitForAccessibilityId("LayersDuplaButton_0").Displayed);
 
         var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.Click();
         priceA.SendKeys("2190");
 
         var rollsA = _fixture.WaitForAccessibilityId("RollsEntry_0");
-        rollsA.Click();
         rollsA.SendKeys("12");
 
         var metersA = _fixture.WaitForAccessibilityId("MetersEntry_0");
-        metersA.Click();
         metersA.SendKeys("30");
 
         _fixture.WaitForAccessibilityId("LayersSimplesButton_0").Click();
 
         var priceB = FindOrScroll("PriceEntry_1");
-        priceB.Click();
         priceB.SendKeys("1590");
 
         var rollsB = FindOrScroll("RollsEntry_1");
-        rollsB.Click();
         rollsB.SendKeys("4");
 
         var metersB = FindOrScroll("MetersEntry_1");
-        metersB.Click();
         metersB.SendKeys("60");
 
         FindOrScroll("LayersDuplaButton_1").Click();
@@ -99,23 +94,18 @@ public sealed class ToiletPaperE2ETests : IClassFixture<AppiumSessionFixture>
         Assert.True(_fixture.WaitForAccessibilityId("PaperModeCamadaButton").Displayed);
 
         var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.Click();
         priceA.SendKeys("1000");
 
         var metersA = _fixture.WaitForAccessibilityId("MetersEntry_0");
-        metersA.Click();
         metersA.SendKeys("100");
 
         var priceB = FindOrScroll("PriceEntry_1");
-        priceB.Click();
         priceB.SendKeys("1000");
 
         var rollsB = FindOrScroll("RollsEntry_1");
-        rollsB.Click();
         rollsB.SendKeys("1");
 
         var metersB = FindOrScroll("MetersEntry_1");
-        metersB.Click();
         metersB.SendKeys("100");
 
         Assert.Equal("COMPENSA MAIS!", FindOrScroll("CardVerdict_0").Text);

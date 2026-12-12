@@ -3,6 +3,9 @@ using OpenQA.Selenium.Appium;
 using OpenQA.Selenium.Appium.Android;
 using OpenQA.Selenium.Support.UI;
 
+// Um único emulador atende todas as classes: os testes rodam em série.
+[assembly: CollectionBehavior(DisableTestParallelization = true)]
+
 namespace MaoDeVaca.E2ETests;
 
 /// <summary>
@@ -18,7 +21,7 @@ public sealed class AppiumSessionFixture : IDisposable
         var appiumUrl = Environment.GetEnvironmentVariable("APPIUM_URL")
             ?? "http://android-emulator:4723";
         var apkPath = Environment.GetEnvironmentVariable("APK_PATH")
-            ?? "/src/src/MaoDeVaca.App/bin/Release/net11.0-android37/android-arm64/com.genovalv.maodevaca-Signed.apk";
+            ?? "/tmp/maodevaca.apk"; // caminho dentro do container do emulador
         var deviceName = Environment.GetEnvironmentVariable("ANDROID_DEVICE_NAME")
             ?? "Android Emulator";
 
@@ -44,6 +47,14 @@ public sealed class AppiumSessionFixture : IDisposable
 
     public AndroidDriver Driver { get; }
 
+    public void ResetApp()
+    {
+        Driver.TerminateApp(AppPackage);
+        Driver.ExecuteScript("mobile: clearApp", new Dictionary<string, object> { ["appId"] = AppPackage });
+        Driver.ActivateApp(AppPackage);
+        WaitForAccessibilityId("BrandTitle");
+    }
+
     public void RestartApp()
     {
         Driver.TerminateApp(AppPackage);
@@ -51,31 +62,51 @@ public sealed class AppiumSessionFixture : IDisposable
         WaitForAccessibilityId("BrandTitle");
     }
 
+    /// <summary>
+    /// Espera o elemento ficar visível e rola a lista de cartões quando ele está fora da tela.
+    /// O MAUI publica o <c>AutomationId</c> como <c>resource-id</c>.
+    /// </summary>
     public AppiumElement WaitForAccessibilityId(string accessibilityId, TimeSpan? timeout = null)
     {
         var wait = new WebDriverWait(Driver, timeout ?? DefaultWaitTimeout);
-        return wait.Until(d =>
-        {
-            var elements = d.FindElements(MobileBy.AccessibilityId(accessibilityId));
-            var visible = elements.FirstOrDefault(e => e.Displayed);
-            return visible as AppiumElement;
-        }) ?? throw new NoSuchElementException($"Elemento '{accessibilityId}' não ficou visível.");
+        return wait.Until(d => FindVisible(accessibilityId) ?? TryScroll(accessibilityId))
+            ?? throw new NoSuchElementException($"Elemento '{accessibilityId}' não ficou visível.");
     }
 
     public void WaitUntilAbsent(string accessibilityId, TimeSpan? timeout = null)
     {
         var wait = new WebDriverWait(Driver, timeout ?? DefaultWaitTimeout);
-        wait.Until(d => d.FindElements(MobileBy.AccessibilityId(accessibilityId)).All(e => !e.Displayed));
+        wait.Until(_ => !IsDisplayed(accessibilityId));
     }
 
+    /// <summary>Verifica somente a área visível da tela, sem rolar.</summary>
     public bool IsDisplayed(string accessibilityId)
-        => Driver.FindElements(MobileBy.AccessibilityId(accessibilityId)).Any(e => e.Displayed);
+        => FindVisible(accessibilityId) is not null;
 
     public AppiumElement ScrollToAccessibilityId(string accessibilityId)
     {
         var uiAutomatorSelector =
-            $"new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().description(\"{accessibilityId}\"))";
-        return Driver.FindElement(MobileBy.AndroidUIAutomator(uiAutomatorSelector));
+            "new UiScrollable(new UiSelector().scrollable(true)).setMaxSearchSwipes(60)" +
+            $".scrollIntoView(new UiSelector().resourceId(\"{ResourceId(accessibilityId)}\"))";
+        Driver.FindElement(MobileBy.AndroidUIAutomator(uiAutomatorSelector));
+        return Driver.FindElement(MobileBy.Id(ResourceId(accessibilityId)));
+    }
+
+    private static string ResourceId(string accessibilityId) => $"{AppPackage}:id/{accessibilityId}";
+
+    private AppiumElement? FindVisible(string accessibilityId)
+        => Driver.FindElements(MobileBy.Id(ResourceId(accessibilityId))).FirstOrDefault(e => e.Displayed) as AppiumElement;
+
+    private AppiumElement? TryScroll(string accessibilityId)
+    {
+        try
+        {
+            return ScrollToAccessibilityId(accessibilityId);
+        }
+        catch (WebDriverException)
+        {
+            return null;
+        }
     }
 
     public void Dispose()

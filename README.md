@@ -21,3 +21,10 @@ Resumo PRD MVP v1.2 + Fase 1:
 - Tipos: peso (`R$/kg`), líquido (`R$/L`), unidade (`R$/un`), papel higiênico (`R$/100 m de camada` ou `R$/100 m`), comprimento (`R$/m` e `R$/100 m`).
 - 2 a 20 produtos (`Produto A`..`Produto T`); resultado instantâneo com ≥ 2 cartões completos.
 - RN01–RN10: normalização, 2 casas na exibição, ranking sem reordenar cartões, % vs vencedor (1 casa), empate < 1%, decimal exato.
+- Limpar Tudo com Desfazer (5 s), persistência offline em SQLite (`sqlite-net-pcl`) e tema claro/escuro.
+
+## Arquitetura e Release
+- **Camadas:** `MaoDeVaca.Domain` → `MaoDeVaca.Application` → `MaoDeVaca.Infrastructure` / `MaoDeVaca.Presentation` → `MaoDeVaca.App`.
+- **Casos de uso entregues (OpenSpec):** UC01 (`card-management`), UC02 (`comparison-type-selection`), UC03 (`price-comparison-ranking`), UC04 (`toilet-paper-comparison`), UC05 (`clear-and-undo`), UC06 (`offline-persistence-and-theme`).
+- **Histórico:** veja [CHANGELOG.md](CHANGELOG.md).
+- **Nota E2E:** a suíte `MaoDeVaca.E2ETests` (`Appium.WebDriver`) exige emulador Android com `/dev/kvm` ou dispositivo físico Android conectado via ADB.

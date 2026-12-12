@@ -8,7 +8,7 @@
              Shell.NavBarIsVisible="False"
              BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}">
 
-    <Grid RowDefinitions="Auto,*,Auto" Padding="16,20,16,16" RowSpacing="16">
+    <Grid RowDefinitions="Auto,Auto,*,Auto" Padding="16,20,16,16" RowSpacing="12">
         <VerticalStackLayout Grid.Row="0" Spacing="4">
             <Label Text="{Binding BrandTitle}"
                    AutomationId="BrandTitle"
@@ -20,7 +20,46 @@
                    TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
         </VerticalStackLayout>
 
-        <ScrollView Grid.Row="1">
+        <FlexLayout Grid.Row="1"
+                    Wrap="Wrap"
+                    JustifyContent="Start"
+                    AlignItems="Center"
+                    BindableLayout.ItemsSource="{Binding TypeOptions}">
+            <BindableLayout.ItemTemplate>
+                <DataTemplate x:DataType="vm:ComparisonTypeOptionViewModel">
+                    <Button Text="{Binding Label}"
+                            AutomationId="{Binding AutomationId}"
+                            Command="{Binding SelectCommand}"
+                            Margin="0,0,8,8"
+                            Padding="12,6"
+                            CornerRadius="18"
+                            FontSize="13"
+                            HeightRequest="38"
+                            MinimumHeightRequest="38"
+                            BorderWidth="1"
+                            BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
+                            BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource SurfaceDark}}"
+                            TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
+                        <Button.Triggers>
+                            <DataTrigger TargetType="Button"
+                                         Binding="{Binding IsSelected}"
+                                         Value="True">
+                                <Setter Property="BackgroundColor"
+                                        Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                                <Setter Property="TextColor"
+                                        Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
+                                <Setter Property="FontAttributes"
+                                        Value="Bold" />
+                                <Setter Property="BorderColor"
+                                        Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                            </DataTrigger>
+                        </Button.Triggers>
+                    </Button>
+                </DataTemplate>
+            </BindableLayout.ItemTemplate>
+        </FlexLayout>
+
+        <ScrollView Grid.Row="2">
             <VerticalStackLayout Spacing="12"
                                  BindableLayout.ItemsSource="{Binding Cards}">
                 <BindableLayout.ItemTemplate>
@@ -31,7 +70,7 @@
             </VerticalStackLayout>
         </ScrollView>
 
-        <Button Grid.Row="2"
+        <Button Grid.Row="3"
                 Text="Adicionar produto"
                 AutomationId="AddProductButton"
                 IsVisible="{Binding CanAdd}"

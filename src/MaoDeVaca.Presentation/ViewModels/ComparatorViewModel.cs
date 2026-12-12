@@ -2,11 +2,13 @@ using System.Collections.ObjectModel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using MaoDeVaca.Application.Sessions;
+using MaoDeVaca.Domain;
+using MaoDeVaca.Domain.Enums;
 
 namespace MaoDeVaca.Presentation.ViewModels;
 
 /// <summary>
-/// ViewModel principal da tela de comparação de produtos (UC01).
+/// ViewModel principal da tela de comparação de produtos.
 /// </summary>
 public sealed partial class ComparatorViewModel : ObservableObject
 {
@@ -16,25 +18,49 @@ public sealed partial class ComparatorViewModel : ObservableObject
     [NotifyCanExecuteChangedFor(nameof(AddCardCommand))]
     private bool _canAdd;
 
+    [ObservableProperty]
+    private ComparisonType _selectedType;
+
     public ComparatorViewModel(IComparatorSession session)
     {
         ArgumentNullException.ThrowIfNull(session);
         _session = session;
+        foreach (var metadata in ComparisonTypeCatalog.All)
+        {
+            TypeOptions.Add(new ComparisonTypeOptionViewModel(
+                metadata.Type,
+                metadata.Label,
+                metadata.Type == _session.CurrentType,
+                SelectType));
+        }
+
         _session.StateChanged += OnSessionStateChanged;
         SyncFromSession();
     }
 
     public string BrandTitle => "Mão de Vaca";
 
+    public ObservableCollection<ComparisonTypeOptionViewModel> TypeOptions { get; } = [];
+
     public ObservableCollection<ProductCardViewModel> Cards { get; } = [];
 
     [RelayCommand(CanExecute = nameof(CanAdd))]
     private void AddCard() => _session.AddCard();
 
+    [RelayCommand]
+    private void SelectType(ComparisonType type) => _session.SetType(type);
+
     private void OnSessionStateChanged(object? sender, EventArgs e) => SyncFromSession();
 
     private void SyncFromSession()
     {
+        var currentType = _session.CurrentType;
+        SelectedType = currentType;
+        foreach (var option in TypeOptions)
+        {
+            option.IsSelected = option.Type == currentType;
+        }
+
         var sessionCards = _session.Cards;
         CanAdd = _session.CanAdd;
 
@@ -58,6 +84,7 @@ public sealed partial class ComparatorViewModel : ObservableObject
             {
                 existing.Index = i;
                 existing.CanRemove = canRemove;
+                existing.SyncFromModel(card, currentType);
                 var currentIndex = Cards.IndexOf(existing);
                 if (currentIndex != i)
                 {
@@ -66,7 +93,21 @@ public sealed partial class ComparatorViewModel : ObservableObject
             }
             else
             {
-                Cards.Insert(i, new ProductCardViewModel(card.Id, i, canRemove, id => _session.RemoveCard(id)));
+                Cards.Insert(i, new ProductCardViewModel(
+                    card.Id,
+                    i,
+                    canRemove,
+                    id => _session.RemoveCard(id),
+                    (id, patch) => _session.UpdateCard(
+                        id,
+                        priceCents: patch.PriceCents,
+                        qty: patch.Qty,
+                        unit: patch.Unit,
+                        rolls: patch.Rolls,
+                        meters: patch.Meters,
+                        layers: patch.Layers),
+                    currentType,
+                    card));
             }
         }
     }

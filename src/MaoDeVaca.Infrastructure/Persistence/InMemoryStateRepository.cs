@@ -10,7 +10,7 @@ namespace MaoDeVaca.Infrastructure.Persistence;
 public sealed class InMemoryStateRepository : IStateRepository
 {
     private List<ProductInput> _cards = [];
-    private ComparisonType _comparisonType = ComparisonType.Weight;
+    private ComparisonType _comparisonType = ComparisonType.Peso;
     private AppThemeMode _themeMode = AppThemeMode.System;
 
     public IReadOnlyList<ProductInput> LoadCards() => _cards.ToList().AsReadOnly();

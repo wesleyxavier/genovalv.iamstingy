@@ -31,7 +31,7 @@ Cada `git commit`, `git push`, PR, merge, tag e release exige `sim` explícito.
 
 - [x] 4.1 Registrar problema e solução no `MemoryGraph`; verificar com `memorygraph search`
 - [x] 4.2 Executar `git fetch` e `git merge origin/develop` e repetir os testes; verificar resultado verde
-- [ ] 4.3 Fazer `git commit` final, `git push` e criar PR → `develop`, com autorização
+- [x] 4.3 Fazer `git commit` final, `git push` e criar PR → `develop`, com autorização
 
 ## Workflow follow-up
 

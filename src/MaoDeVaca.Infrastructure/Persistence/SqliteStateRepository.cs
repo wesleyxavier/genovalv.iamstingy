@@ -58,6 +58,10 @@ public sealed class SqliteStateRepository : IStateRepository, IDisposable
         }
     }
 
+    [UnconditionalSuppressMessage(
+        "Trimming",
+        "IL2026:RequiresUnreferencedCode",
+        Justification = "ProductCardRecord possui DynamicallyAccessedMembers(All) e seu tipo em runtime é conhecido estaticamente.")]
     public void SaveCards(IReadOnlyList<ProductInput> cards)
     {
         ArgumentNullException.ThrowIfNull(cards);
@@ -179,6 +183,10 @@ public sealed class SqliteStateRepository : IStateRepository, IDisposable
         }
     }
 
+    [UnconditionalSuppressMessage(
+        "Trimming",
+        "IL2026:RequiresUnreferencedCode",
+        Justification = "AppSettingsRecord possui DynamicallyAccessedMembers(All) e seu tipo em runtime é conhecido estaticamente.")]
     private void UpdateSettings(Action<AppSettingsRecord> mutate)
     {
         lock (_syncLock)

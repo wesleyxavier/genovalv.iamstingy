@@ -19,7 +19,7 @@
       "source_file": "src",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_c20261213020304_habilitar_native_aot_src",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "community": 7,
       "norm_label": "src"
     },
@@ -79,7 +79,7 @@
       "source_file": "tests",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_c20261213020304_habilitar_native_aot_tests",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "community": 7,
       "norm_label": "tests"
     },
@@ -3391,7 +3391,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_canremove",
-      "community": 66,
+      "community": 56,
       "norm_label": ".canremove()"
     },
     {
@@ -3423,7 +3423,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_removecard",
-      "community": 66,
+      "community": 56,
       "norm_label": ".removecard()"
     },
     {
@@ -3455,7 +3455,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_settype",
-      "community": 116,
+      "community": 56,
       "norm_label": ".settype()"
     },
     {
@@ -3503,7 +3503,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_setthememode",
-      "community": 116,
+      "community": 21,
       "norm_label": ".setthememode()"
     },
     {
@@ -3567,7 +3567,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_sessions_icomparatorsession_maodevaca_application_sessions_icomparatorsession_updatecard",
-      "community": 98,
+      "community": 56,
       "norm_label": ".updatecard()"
     },
     {
@@ -3899,7 +3899,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_comparisonresult",
-      "community": 66,
+      "community": 56,
       "norm_label": "comparisonresult"
     },
     {
@@ -4280,7 +4280,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_appthememode",
-      "community": 116,
+      "community": 21,
       "norm_label": "appthememode.cs"
     },
     {
@@ -4311,7 +4311,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_appthememode_maodevaca_domain_enums_appthememode",
-      "community": 116,
+      "community": 21,
       "norm_label": "appthememode"
     },
     {
@@ -4347,7 +4347,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_comparisontype",
-      "community": 116,
+      "community": 42,
       "norm_label": "comparisontype.cs"
     },
     {
@@ -4363,7 +4363,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_comparisontype_maodevaca_domain_enums_comparisontype",
-      "community": 116,
+      "community": 42,
       "norm_label": "comparisontype"
     },
     {
@@ -4995,7 +4995,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository",
-      "community": 116,
+      "community": 42,
       "norm_label": "inmemorystaterepository"
     },
     {
@@ -5005,7 +5005,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_cs_list",
-      "community": 116,
+      "community": 42,
       "norm_label": "list"
     },
     {
@@ -5063,7 +5063,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadcomparisontype",
-      "community": 116,
+      "community": 42,
       "norm_label": ".loadcomparisontype()"
     },
     {
@@ -5079,7 +5079,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savecomparisontype",
-      "community": 116,
+      "community": 42,
       "norm_label": ".savecomparisontype()"
     },
     {
@@ -5127,7 +5127,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_loadthememode",
-      "community": 116,
+      "community": 21,
       "norm_label": ".loadthememode()"
     },
     {
@@ -5143,7 +5143,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_infrastructure_persistence_inmemorystaterepository_maodevaca_infrastructure_persistence_inmemorystaterepository_savethememode",
-      "community": 116,
+      "community": 21,
       "norm_label": ".savethememode()"
     },
     {
@@ -5179,7 +5179,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "idisposable",
-      "community": 47,
+      "community": 25,
       "norm_label": "idisposable"
     },
     {
@@ -5833,7 +5833,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_removeactivecard",
-      "community": 66,
+      "community": 56,
       "norm_label": ".removeactivecard()"
     },
     {
@@ -5945,7 +5945,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_presskey",
-      "community": 98,
+      "community": 56,
       "norm_label": ".presskey()"
     },
     {
@@ -5961,7 +5961,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_selecttype",
-      "community": 116,
+      "community": 56,
       "norm_label": ".selecttype()"
     },
     {
@@ -6137,7 +6137,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_selecttheme",
-      "community": 116,
+      "community": 21,
       "norm_label": ".selecttheme()"
     },
     {
@@ -6333,7 +6333,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_onsessionstatechanged",
-      "community": 66,
+      "community": 56,
       "norm_label": ".onsessionstatechanged()"
     },
     {
@@ -6343,7 +6343,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_cs_eventargs",
-      "community": 66,
+      "community": 56,
       "norm_label": "eventargs"
     },
     {
@@ -6359,7 +6359,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_syncfromsession",
-      "community": 66,
+      "community": 56,
       "norm_label": ".syncfromsession()"
     },
     {
@@ -6391,7 +6391,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_updatecardpresentationstates",
-      "community": 66,
+      "community": 98,
       "norm_label": ".updatecardpresentationstates()"
     },
     {
@@ -6407,7 +6407,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_updateactivecardbindings",
-      "community": 66,
+      "community": 6,
       "norm_label": ".updateactivecardbindings()"
     },
     {
@@ -6423,7 +6423,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_findcardresult",
-      "community": 66,
+      "community": 56,
       "norm_label": ".findcardresult()"
     },
     {
@@ -6755,7 +6755,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel",
-      "community": 41,
+      "community": 77,
       "norm_label": "unitoptionviewmodel.cs"
     },
     {
@@ -6771,7 +6771,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_maodevaca_presentation_viewmodels_unitoptionviewmodel",
-      "community": 41,
+      "community": 77,
       "norm_label": "unitoptionviewmodel"
     },
     {
@@ -6781,7 +6781,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_action",
-      "community": 41,
+      "community": 77,
       "norm_label": "action"
     },
     {
@@ -6791,7 +6791,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_int",
-      "community": 41,
+      "community": 77,
       "norm_label": "int"
     },
     {
@@ -6801,7 +6801,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_bool",
-      "community": 41,
+      "community": 77,
       "norm_label": "bool"
     },
     {
@@ -6817,7 +6817,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_maodevaca_presentation_viewmodels_unitoptionviewmodel_select",
-      "community": 41,
+      "community": 77,
       "norm_label": ".select()"
     },
     {
@@ -6827,7 +6827,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_relaycommand",
-      "community": 41,
+      "community": 77,
       "norm_label": "relaycommand"
     },
     {
@@ -10570,7 +10570,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer",
-      "community": 30,
+      "community": 25,
       "norm_label": "fakeviewmodelundotimer"
     },
     {
@@ -10580,7 +10580,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_action",
-      "community": 30,
+      "community": 25,
       "norm_label": "action"
     },
     {
@@ -10596,7 +10596,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_schedule",
-      "community": 30,
+      "community": 25,
       "norm_label": ".schedule()"
     },
     {
@@ -10606,7 +10606,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_timespan",
-      "community": 30,
+      "community": 25,
       "norm_label": "timespan"
     },
     {
@@ -10622,7 +10622,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_cancel",
-      "community": 30,
+      "community": 25,
       "norm_label": ".cancel()"
     },
     {
@@ -10638,7 +10638,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_triggerelapsed",
-      "community": 30,
+      "community": 25,
       "norm_label": ".triggerelapsed()"
     },
     {
@@ -15170,6 +15170,476 @@
       "norm_label": "acoes e navegacao"
     },
     {
+      "label": "concept.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept",
+      "community": 66,
+      "norm_label": "concept.md"
+    },
+    {
+      "label": "Concept \u2014 Habilitar Native AOT no Build Android (`c20261213020304-habilitar-native-aot`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
+      "community": 66,
+      "norm_label": "concept \u2014 habilitar native aot no build android (`c20261213020304-habilitar-native-aot`)"
+    },
+    {
+      "label": "Vis\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_vis\u00e3o",
+      "community": 66,
+      "norm_label": "visao"
+    },
+    {
+      "label": "Mapa Funcional",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_mapa_funcional",
+      "community": 66,
+      "norm_label": "mapa funcional"
+    },
+    {
+      "label": "Jornadas de Usu\u00e1rio",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_jornadas_de_usu\u00e1rio",
+      "community": 66,
+      "norm_label": "jornadas de usuario"
+    },
+    {
+      "label": "Arquitetura Macro",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L41",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_arquitetura_macro",
+      "community": 66,
+      "norm_label": "arquitetura macro"
+    },
+    {
+      "label": "Funcionalidades por \u00c1rea",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_funcionalidades_por_\u00e1rea",
+      "community": 66,
+      "norm_label": "funcionalidades por area"
+    },
+    {
+      "label": "Viabilidade",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_viabilidade",
+      "community": 66,
+      "norm_label": "viabilidade"
+    },
+    {
+      "label": "Riscos Iniciais",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L68",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_riscos_iniciais",
+      "community": 66,
+      "norm_label": "riscos iniciais"
+    },
+    {
+      "label": "Fora de Escopo",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L75",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_fora_de_escopo",
+      "community": 66,
+      "norm_label": "fora de escopo"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design",
+      "community": 95,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Technical Design \u2014 Habilitar Native AOT no Build Android",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
+      "community": 95,
+      "norm_label": "technical design \u2014 habilitar native aot no build android"
+    },
+    {
+      "label": "Context",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_context",
+      "community": 95,
+      "norm_label": "context"
+    },
+    {
+      "label": "Goals / Non-Goals",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_goals_non_goals",
+      "community": 95,
+      "norm_label": "goals / non-goals"
+    },
+    {
+      "label": "Decisions",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_decisions",
+      "community": 95,
+      "norm_label": "decisions"
+    },
+    {
+      "label": "1. `PublishAot` condicional a `Release` via `dotnet publish`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_1_publishaot_condicional_a_release_via_dotnet_publish",
+      "community": 95,
+      "norm_label": "1. `publishaot` condicional a `release` via `dotnet publish`"
+    },
+    {
+      "label": "2. An\u00e1lise est\u00e1tica `IsAotCompatible` nas bibliotecas",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_2_an\u00e1lise_est\u00e1tica_isaotcompatible_nas_bibliotecas",
+      "community": 95,
+      "norm_label": "2. analise estatica `isaotcompatible` nas bibliotecas"
+    },
+    {
+      "label": "Risks / Trade-offs",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_risks_trade_offs",
+      "community": 95,
+      "norm_label": "risks / trade-offs"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal",
+      "community": 101,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal \u2014 Habilitar Native AOT no Build Android",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
+      "community": 101,
+      "norm_label": "proposal \u2014 habilitar native aot no build android"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_why",
+      "community": 101,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_what_changes",
+      "community": 101,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_capabilities",
+      "community": 101,
+      "norm_label": "capabilities"
+    },
+    {
+      "label": "New Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_new_capabilities",
+      "community": 101,
+      "norm_label": "new capabilities"
+    },
+    {
+      "label": "Modified Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_modified_capabilities",
+      "community": 101,
+      "norm_label": "modified capabilities"
+    },
+    {
+      "label": "Impact",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_impact",
+      "community": 101,
+      "norm_label": "impact"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec",
+      "community": 104,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "native-aot-build Specification",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_native_aot_build_specification",
+      "community": 104,
+      "norm_label": "native-aot-build specification"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_added_requirements",
+      "community": 104,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Compila\u00e7\u00e3o Native AOT habilitada em Release Android",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compila\u00e7\u00e3o_native_aot_habilitada_em_release_android",
+      "community": 104,
+      "norm_label": "requirement: compilacao native aot habilitada em release android"
+    },
+    {
+      "label": "Scenario: Publish Release Android com Native AOT para arm64 e x64",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_scenario_publish_release_android_com_native_aot_para_arm64_e_x64",
+      "community": 104,
+      "norm_label": "scenario: publish release android com native aot para arm64 e x64"
+    },
+    {
+      "label": "Requirement: Compatibilidade runtime completa sob Native AOT",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compatibilidade_runtime_completa_sob_native_aot",
+      "community": 104,
+      "norm_label": "requirement: compatibilidade runtime completa sob native aot"
+    },
+    {
+      "label": "Scenario: Execu\u00e7\u00e3o da su\u00edte E2E completa no APK Native AOT",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_scenario_execu\u00e7\u00e3o_da_su\u00edte_e2e_completa_no_apk_native_aot",
+      "community": 104,
+      "norm_label": "scenario: execucao da suite e2e completa no apk native aot"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks",
+      "community": 109,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks \u2014 Habilitar Native AOT (`c20261213020304-habilitar-native-aot`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
+      "community": 109,
+      "norm_label": "tasks \u2014 habilitar native aot (`c20261213020304-habilitar-native-aot`)"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/tasks.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_0_branch",
+      "community": 109,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Configura\u00e7\u00e3o de Native AOT nos `.csproj` e Docker",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/tasks.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_1_configura\u00e7\u00e3o_de_native_aot_nos_csproj_e_docker",
+      "community": 109,
+      "norm_label": "1. configuracao de native aot nos `.csproj` e docker"
+    },
+    {
+      "label": "2. Valida\u00e7\u00e3o de Build, Unit\u00e1rios e E2E com APK Native AOT",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/tasks.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_2_valida\u00e7\u00e3o_de_build_unit\u00e1rios_e_e2e_com_apk_native_aot",
+      "community": 109,
+      "norm_label": "2. validacao de build, unitarios e e2e com apk native aot"
+    },
+    {
+      "label": "3. Pr\u00e9-PR e Final (PR)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/tasks.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_3_pr\u00e9_pr_e_final_pr",
+      "community": 109,
+      "norm_label": "3. pre-pr e final (pr)"
+    },
+    {
+      "label": "use-cases.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases",
+      "community": 105,
+      "norm_label": "use-cases.md"
+    },
+    {
+      "label": "Use Cases \u2014 Habilitar Native AOT",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_use_cases_habilitar_native_aot",
+      "community": 105,
+      "norm_label": "use cases \u2014 habilitar native aot"
+    },
+    {
+      "label": "UC-01: Gerar e validar APK Android com Native AOT em Docker",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
+      "community": 105,
+      "norm_label": "uc-01: gerar e validar apk android com native aot em docker"
+    },
+    {
+      "label": "Fluxo Principal",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_fluxo_principal",
+      "community": 105,
+      "norm_label": "fluxo principal"
+    },
+    {
+      "label": "Fluxos Alternativos",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_fluxos_alternativos",
+      "community": 105,
+      "norm_label": "fluxos alternativos"
+    },
+    {
+      "label": "Cen\u00e1rios de Teste \u2014 Backend Unit",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_cen\u00e1rios_de_teste_backend_unit",
+      "community": 105,
+      "norm_label": "cenarios de teste \u2014 backend unit"
+    },
+    {
+      "label": "Cen\u00e1rios de Teste \u2014 Backend Integra\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_cen\u00e1rios_de_teste_backend_integra\u00e7\u00e3o",
+      "community": 105,
+      "norm_label": "cenarios de teste \u2014 backend integracao"
+    },
+    {
+      "label": "ux-design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/ux-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_ux_design",
+      "community": 115,
+      "norm_label": "ux-design.md"
+    },
+    {
       "label": "design.md",
       "file_type": "document",
       "source_file": "openspec/changes/archive/c20261212120000-redesign-tela-comparar/design.md",
@@ -15820,476 +16290,6 @@
       "norm_label": "workflow follow-up"
     },
     {
-      "label": "concept.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_concept",
-      "community": 95,
-      "norm_label": "concept.md"
-    },
-    {
-      "label": "Concept \u2014 Habilitar Native AOT no Build Android (`c20261213020304-habilitar-native-aot`)",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
-      "community": 95,
-      "norm_label": "concept \u2014 habilitar native aot no build android (`c20261213020304-habilitar-native-aot`)"
-    },
-    {
-      "label": "Vis\u00e3o",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_concept_vis\u00e3o",
-      "community": 95,
-      "norm_label": "visao"
-    },
-    {
-      "label": "Mapa Funcional",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L9",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_concept_mapa_funcional",
-      "community": 95,
-      "norm_label": "mapa funcional"
-    },
-    {
-      "label": "Jornadas de Usu\u00e1rio",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L28",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_concept_jornadas_de_usu\u00e1rio",
-      "community": 95,
-      "norm_label": "jornadas de usuario"
-    },
-    {
-      "label": "Arquitetura Macro",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L41",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_concept_arquitetura_macro",
-      "community": 95,
-      "norm_label": "arquitetura macro"
-    },
-    {
-      "label": "Funcionalidades por \u00c1rea",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L51",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_concept_funcionalidades_por_\u00e1rea",
-      "community": 95,
-      "norm_label": "funcionalidades por area"
-    },
-    {
-      "label": "Viabilidade",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L60",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_concept_viabilidade",
-      "community": 95,
-      "norm_label": "viabilidade"
-    },
-    {
-      "label": "Riscos Iniciais",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L68",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_concept_riscos_iniciais",
-      "community": 95,
-      "norm_label": "riscos iniciais"
-    },
-    {
-      "label": "Fora de Escopo",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L75",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_concept_fora_de_escopo",
-      "community": 95,
-      "norm_label": "fora de escopo"
-    },
-    {
-      "label": "design.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_design",
-      "community": 101,
-      "norm_label": "design.md"
-    },
-    {
-      "label": "Technical Design \u2014 Habilitar Native AOT no Build Android",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
-      "community": 101,
-      "norm_label": "technical design \u2014 habilitar native aot no build android"
-    },
-    {
-      "label": "Context",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_design_context",
-      "community": 101,
-      "norm_label": "context"
-    },
-    {
-      "label": "Goals / Non-Goals",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_design_goals_non_goals",
-      "community": 101,
-      "norm_label": "goals / non-goals"
-    },
-    {
-      "label": "Decisions",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L18",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_design_decisions",
-      "community": 101,
-      "norm_label": "decisions"
-    },
-    {
-      "label": "1. `PublishAot` condicional a `Release` via `dotnet publish`",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L20",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_design_1_publishaot_condicional_a_release_via_dotnet_publish",
-      "community": 101,
-      "norm_label": "1. `publishaot` condicional a `release` via `dotnet publish`"
-    },
-    {
-      "label": "2. An\u00e1lise est\u00e1tica `IsAotCompatible` nas bibliotecas",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L24",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_design_2_an\u00e1lise_est\u00e1tica_isaotcompatible_nas_bibliotecas",
-      "community": 101,
-      "norm_label": "2. analise estatica `isaotcompatible` nas bibliotecas"
-    },
-    {
-      "label": "Risks / Trade-offs",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L27",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_design_risks_trade_offs",
-      "community": 101,
-      "norm_label": "risks / trade-offs"
-    },
-    {
-      "label": "proposal.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_proposal",
-      "community": 102,
-      "norm_label": "proposal.md"
-    },
-    {
-      "label": "Proposal \u2014 Habilitar Native AOT no Build Android",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
-      "community": 102,
-      "norm_label": "proposal \u2014 habilitar native aot no build android"
-    },
-    {
-      "label": "Why",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_why",
-      "community": 102,
-      "norm_label": "why"
-    },
-    {
-      "label": "What Changes",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_what_changes",
-      "community": 102,
-      "norm_label": "what changes"
-    },
-    {
-      "label": "Capabilities",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L14",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_capabilities",
-      "community": 102,
-      "norm_label": "capabilities"
-    },
-    {
-      "label": "New Capabilities",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L16",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_new_capabilities",
-      "community": 102,
-      "norm_label": "new capabilities"
-    },
-    {
-      "label": "Modified Capabilities",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L19",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_modified_capabilities",
-      "community": 102,
-      "norm_label": "modified capabilities"
-    },
-    {
-      "label": "Impact",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L22",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_impact",
-      "community": 102,
-      "norm_label": "impact"
-    },
-    {
-      "label": "spec.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec",
-      "community": 104,
-      "norm_label": "spec.md"
-    },
-    {
-      "label": "native-aot-build Specification",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_native_aot_build_specification",
-      "community": 104,
-      "norm_label": "native-aot-build specification"
-    },
-    {
-      "label": "ADDED Requirements",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_added_requirements",
-      "community": 104,
-      "norm_label": "added requirements"
-    },
-    {
-      "label": "Requirement: Compila\u00e7\u00e3o Native AOT habilitada em Release Android",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compila\u00e7\u00e3o_native_aot_habilitada_em_release_android",
-      "community": 104,
-      "norm_label": "requirement: compilacao native aot habilitada em release android"
-    },
-    {
-      "label": "Scenario: Publish Release Android com Native AOT para arm64 e x64",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L8",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_scenario_publish_release_android_com_native_aot_para_arm64_e_x64",
-      "community": 104,
-      "norm_label": "scenario: publish release android com native aot para arm64 e x64"
-    },
-    {
-      "label": "Requirement: Compatibilidade runtime completa sob Native AOT",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L12",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compatibilidade_runtime_completa_sob_native_aot",
-      "community": 104,
-      "norm_label": "requirement: compatibilidade runtime completa sob native aot"
-    },
-    {
-      "label": "Scenario: Execu\u00e7\u00e3o da su\u00edte E2E completa no APK Native AOT",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L15",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_scenario_execu\u00e7\u00e3o_da_su\u00edte_e2e_completa_no_apk_native_aot",
-      "community": 104,
-      "norm_label": "scenario: execucao da suite e2e completa no apk native aot"
-    },
-    {
-      "label": "tasks.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/tasks.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_tasks",
-      "community": 109,
-      "norm_label": "tasks.md"
-    },
-    {
-      "label": "Tasks \u2014 Habilitar Native AOT (`c20261213020304-habilitar-native-aot`)",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/tasks.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
-      "community": 109,
-      "norm_label": "tasks \u2014 habilitar native aot (`c20261213020304-habilitar-native-aot`)"
-    },
-    {
-      "label": "0. Branch",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/tasks.md",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_0_branch",
-      "community": 109,
-      "norm_label": "0. branch"
-    },
-    {
-      "label": "1. Configura\u00e7\u00e3o de Native AOT nos `.csproj` e Docker",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/tasks.md",
-      "source_location": "L11",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_1_configura\u00e7\u00e3o_de_native_aot_nos_csproj_e_docker",
-      "community": 109,
-      "norm_label": "1. configuracao de native aot nos `.csproj` e docker"
-    },
-    {
-      "label": "2. Valida\u00e7\u00e3o de Build, Unit\u00e1rios e E2E com APK Native AOT",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/tasks.md",
-      "source_location": "L20",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_2_valida\u00e7\u00e3o_de_build_unit\u00e1rios_e_e2e_com_apk_native_aot",
-      "community": 109,
-      "norm_label": "2. validacao de build, unitarios e e2e com apk native aot"
-    },
-    {
-      "label": "3. Pr\u00e9-PR e Final (PR)",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/tasks.md",
-      "source_location": "L29",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_3_pr\u00e9_pr_e_final_pr",
-      "community": 109,
-      "norm_label": "3. pre-pr e final (pr)"
-    },
-    {
-      "label": "use-cases.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases",
-      "community": 105,
-      "norm_label": "use-cases.md"
-    },
-    {
-      "label": "Use Cases \u2014 Habilitar Native AOT",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_use_cases_habilitar_native_aot",
-      "community": 105,
-      "norm_label": "use cases \u2014 habilitar native aot"
-    },
-    {
-      "label": "UC-01: Gerar e validar APK Android com Native AOT em Docker",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
-      "community": 105,
-      "norm_label": "uc-01: gerar e validar apk android com native aot em docker"
-    },
-    {
-      "label": "Fluxo Principal",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L9",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_fluxo_principal",
-      "community": 105,
-      "norm_label": "fluxo principal"
-    },
-    {
-      "label": "Fluxos Alternativos",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L15",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_fluxos_alternativos",
-      "community": 105,
-      "norm_label": "fluxos alternativos"
-    },
-    {
-      "label": "Cen\u00e1rios de Teste \u2014 Backend Unit",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L19",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_cen\u00e1rios_de_teste_backend_unit",
-      "community": 105,
-      "norm_label": "cenarios de teste \u2014 backend unit"
-    },
-    {
-      "label": "Cen\u00e1rios de Teste \u2014 Backend Integra\u00e7\u00e3o",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L24",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_cen\u00e1rios_de_teste_backend_integra\u00e7\u00e3o",
-      "community": 105,
-      "norm_label": "cenarios de teste \u2014 backend integracao"
-    },
-    {
-      "label": "ux-design.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/ux-design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_c20261213020304_habilitar_native_aot_ux_design",
-      "community": 115,
-      "norm_label": "ux-design.md"
-    },
-    {
       "label": "spec.md",
       "file_type": "document",
       "source_file": "openspec/specs/card-management/spec.md",
@@ -16618,6 +16618,86 @@
       "id": "openspec_specs_comparison_type_selection_spec_scenario_selecionar_novamente_o_tipo_j\u00e1_ativo",
       "community": 23,
       "norm_label": "scenario: selecionar novamente o tipo ja ativo"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_native_aot_build_spec",
+      "community": 102,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "native-aot-build Specification",
+      "file_type": "document",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_native_aot_build_spec_native_aot_build_specification",
+      "community": 102,
+      "norm_label": "native-aot-build specification"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_specs_native_aot_build_spec_purpose",
+      "community": 102,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_specs_native_aot_build_spec_requirements",
+      "community": 102,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Requirement: Compila\u00e7\u00e3o Native AOT habilitada em Release Android",
+      "file_type": "document",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_specs_native_aot_build_spec_requirement_compila\u00e7\u00e3o_native_aot_habilitada_em_release_android",
+      "community": 102,
+      "norm_label": "requirement: compilacao native aot habilitada em release android"
+    },
+    {
+      "label": "Scenario: Publish Release Android com Native AOT para arm64 e x64",
+      "file_type": "document",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_specs_native_aot_build_spec_scenario_publish_release_android_com_native_aot_para_arm64_e_x64",
+      "community": 102,
+      "norm_label": "scenario: publish release android com native aot para arm64 e x64"
+    },
+    {
+      "label": "Requirement: Compatibilidade runtime completa sob Native AOT",
+      "file_type": "document",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_specs_native_aot_build_spec_requirement_compatibilidade_runtime_completa_sob_native_aot",
+      "community": 102,
+      "norm_label": "requirement: compatibilidade runtime completa sob native aot"
+    },
+    {
+      "label": "Scenario: Execu\u00e7\u00e3o da su\u00edte E2E completa no APK Native AOT",
+      "file_type": "document",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_specs_native_aot_build_spec_scenario_execu\u00e7\u00e3o_da_su\u00edte_e2e_completa_no_apk_native_aot",
+      "community": 102,
+      "norm_label": "scenario: execucao da suite e2e completa no apk native aot"
     },
     {
       "label": "spec.md",
@@ -17317,7 +17397,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_c20261213020304_habilitar_native_aot_src",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "confidence_score": 1.0
     },
     {
@@ -17326,7 +17406,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_c20261213020304_habilitar_native_aot_tests",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "confidence_score": 1.0
     },
     {
@@ -40964,6 +41044,406 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_arquitetura_macro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_fora_de_escopo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_funcionalidades_por_\u00e1rea",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_jornadas_de_usu\u00e1rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_mapa_funcional",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_riscos_iniciais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_viabilidade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/concept.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_concept_vis\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_decisions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_goals_non_goals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_risks_trade_offs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_decisions",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_1_publishaot_condicional_a_release_via_dotnet_publish",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/design.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_decisions",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_design_2_an\u00e1lise_est\u00e1tica_isaotcompatible_nas_bibliotecas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_impact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_modified_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/proposal.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_proposal_new_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_native_aot_build_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_native_aot_build_specification",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compatibilidade_runtime_completa_sob_native_aot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compila\u00e7\u00e3o_native_aot_habilitada_em_release_android",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compila\u00e7\u00e3o_native_aot_habilitada_em_release_android",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_scenario_publish_release_android_com_native_aot_para_arm64_e_x64",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compatibilidade_runtime_completa_sob_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_scenario_execu\u00e7\u00e3o_da_su\u00edte_e2e_completa_no_apk_native_aot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/tasks.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/tasks.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_1_configura\u00e7\u00e3o_de_native_aot_nos_csproj_e_docker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/tasks.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_2_valida\u00e7\u00e3o_de_build_unit\u00e1rios_e_e2e_com_apk_native_aot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/tasks.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_tasks_3_pr\u00e9_pr_e_final_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_use_cases_habilitar_native_aot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_use_cases_habilitar_native_aot",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_cen\u00e1rios_de_teste_backend_integra\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_cen\u00e1rios_de_teste_backend_unit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_fluxo_principal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-13-c20261213020304-habilitar-native-aot/use-cases.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
+      "target": "openspec_changes_archive_2026_12_13_c20261213020304_habilitar_native_aot_use_cases_fluxos_alternativos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/changes/archive/c20261212120000-redesign-tela-comparar/design.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -41574,406 +42054,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_concept",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L41",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_concept_arquitetura_macro",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L75",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_concept_fora_de_escopo",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L51",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_concept_funcionalidades_por_\u00e1rea",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L28",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_concept_jornadas_de_usu\u00e1rio",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L9",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_concept_mapa_funcional",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L68",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_concept_riscos_iniciais",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L60",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_concept_viabilidade",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/concept.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_concept_concept_habilitar_native_aot_no_build_android_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_concept_vis\u00e3o",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_design",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_design_context",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_design_decisions",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_design_goals_non_goals",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L27",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_design_technical_design_habilitar_native_aot_no_build_android",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_design_risks_trade_offs",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L20",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_design_decisions",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_design_1_publishaot_condicional_a_release_via_dotnet_publish",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/design.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_design_decisions",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_design_2_an\u00e1lise_est\u00e1tica_isaotcompatible_nas_bibliotecas",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_proposal",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L14",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_capabilities",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L22",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_impact",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_what_changes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_proposal_habilitar_native_aot_no_build_android",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_why",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L19",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_capabilities",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_modified_capabilities",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/proposal.md",
-      "source_location": "L16",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_capabilities",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_proposal_new_capabilities",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_native_aot_build_specification",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_native_aot_build_specification",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_added_requirements",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L12",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_added_requirements",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compatibilidade_runtime_completa_sob_native_aot",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_added_requirements",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compila\u00e7\u00e3o_native_aot_habilitada_em_release_android",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L8",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compila\u00e7\u00e3o_native_aot_habilitada_em_release_android",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_scenario_publish_release_android_com_native_aot_para_arm64_e_x64",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/specs/native-aot-build/spec.md",
-      "source_location": "L15",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_requirement_compatibilidade_runtime_completa_sob_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_specs_native_aot_build_spec_scenario_execu\u00e7\u00e3o_da_su\u00edte_e2e_completa_no_apk_native_aot",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/tasks.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_tasks",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/tasks.md",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_0_branch",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/tasks.md",
-      "source_location": "L11",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_1_configura\u00e7\u00e3o_de_native_aot_nos_csproj_e_docker",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/tasks.md",
-      "source_location": "L20",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_2_valida\u00e7\u00e3o_de_build_unit\u00e1rios_e_e2e_com_apk_native_aot",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/tasks.md",
-      "source_location": "L29",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_tasks_habilitar_native_aot_c20261213020304_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_tasks_3_pr\u00e9_pr_e_final_pr",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_use_cases_habilitar_native_aot",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_use_cases_habilitar_native_aot",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L24",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_cen\u00e1rios_de_teste_backend_integra\u00e7\u00e3o",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L19",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_cen\u00e1rios_de_teste_backend_unit",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L9",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_fluxo_principal",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261213020304-habilitar-native-aot/use-cases.md",
-      "source_location": "L15",
-      "weight": 1.0,
-      "source": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_uc_01_gerar_e_validar_apk_android_com_native_aot_em_docker",
-      "target": "openspec_changes_c20261213020304_habilitar_native_aot_use_cases_fluxos_alternativos",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "openspec/specs/card-management/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -42269,6 +42349,76 @@
       "weight": 1.0,
       "source": "openspec_specs_comparison_type_selection_spec_requirement_preserva\u00e7\u00e3o_de_pre\u00e7o_e_limpeza_de_medidas_ao_trocar_de_tipo",
       "target": "openspec_specs_comparison_type_selection_spec_scenario_trocar_de_peso_para_l\u00edquido_com_cart\u00e3o_preenchido",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_specs_native_aot_build_spec",
+      "target": "openspec_specs_native_aot_build_spec_native_aot_build_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_specs_native_aot_build_spec_native_aot_build_specification",
+      "target": "openspec_specs_native_aot_build_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_specs_native_aot_build_spec_native_aot_build_specification",
+      "target": "openspec_specs_native_aot_build_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_specs_native_aot_build_spec_requirements",
+      "target": "openspec_specs_native_aot_build_spec_requirement_compatibilidade_runtime_completa_sob_native_aot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_specs_native_aot_build_spec_requirements",
+      "target": "openspec_specs_native_aot_build_spec_requirement_compila\u00e7\u00e3o_native_aot_habilitada_em_release_android",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_specs_native_aot_build_spec_requirement_compila\u00e7\u00e3o_native_aot_habilitada_em_release_android",
+      "target": "openspec_specs_native_aot_build_spec_scenario_publish_release_android_com_native_aot_para_arm64_e_x64",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/native-aot-build/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_specs_native_aot_build_spec_requirement_compatibilidade_runtime_completa_sob_native_aot",
+      "target": "openspec_specs_native_aot_build_spec_scenario_execu\u00e7\u00e3o_da_su\u00edte_e2e_completa_no_apk_native_aot",
       "confidence_score": 1.0
     },
     {
@@ -42913,5 +43063,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "dc7bb614ca0cd272deb668fb53068b09d694c610"
+  "built_at_commit": "28fdf518f3f72309477401aa2d470a7c7a79ae71"
 }

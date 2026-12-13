@@ -754,31 +754,6 @@
     "ast_hash": "9d4fc699a7a515cb947393c77bfea6d4",
     "semantic_hash": ""
   },
-  "openspec/changes/c20261212120000-redesign-tela-comparar/.openspec.yaml": {
-    "mtime": 1797096031.71188,
-    "ast_hash": "d6725309071cac89f4a154e1c675e982",
-    "semantic_hash": ""
-  },
-  "openspec/changes/c20261212120000-redesign-tela-comparar/design.md": {
-    "mtime": 1797096204.3559003,
-    "ast_hash": "b8e60d019eb4c097fb1037821763a988",
-    "semantic_hash": ""
-  },
-  "openspec/changes/c20261212120000-redesign-tela-comparar/proposal.md": {
-    "mtime": 1797096077.3111475,
-    "ast_hash": "b4c2adb5980a6b8962c986cbfe4a00c3",
-    "semantic_hash": ""
-  },
-  "openspec/changes/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md": {
-    "mtime": 1797096312.728726,
-    "ast_hash": "d09b0170ba9a9f9f9eac185f626e0548",
-    "semantic_hash": ""
-  },
-  "openspec/changes/c20261212120000-redesign-tela-comparar/tasks.md": {
-    "mtime": 1797096444.3560283,
-    "ast_hash": "e8f360a2b262d8dba45746f83625b5f8",
-    "semantic_hash": ""
-  },
   "openspec/specs/redesenho-tela-comparar/spec.md": {
     "mtime": 1797099926.4715621,
     "ast_hash": "4e539b981ef8512d9c0018a8788087fe",
@@ -917,6 +892,31 @@
   "openspec/specs/novo-design-comparar/spec.md": {
     "mtime": 1797138766.106928,
     "ast_hash": "83ef5548c735b4502f0c190c5542a344",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/c20261212120000-redesign-tela-comparar/.openspec.yaml": {
+    "mtime": 1797096031.71188,
+    "ast_hash": "d6725309071cac89f4a154e1c675e982",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/c20261212120000-redesign-tela-comparar/design.md": {
+    "mtime": 1797096204.3559003,
+    "ast_hash": "b8e60d019eb4c097fb1037821763a988",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/c20261212120000-redesign-tela-comparar/proposal.md": {
+    "mtime": 1797096077.3111475,
+    "ast_hash": "b4c2adb5980a6b8962c986cbfe4a00c3",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/c20261212120000-redesign-tela-comparar/specs/redesign-comparar/spec.md": {
+    "mtime": 1797096312.728726,
+    "ast_hash": "d09b0170ba9a9f9f9eac185f626e0548",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/c20261212120000-redesign-tela-comparar/tasks.md": {
+    "mtime": 1797096444.3560283,
+    "ast_hash": "e8f360a2b262d8dba45746f83625b5f8",
     "semantic_hash": ""
   }
 }

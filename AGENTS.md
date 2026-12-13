@@ -30,15 +30,15 @@ App mobile offline-first que mostra em segundos qual produto compensa mais no co
 | Ação | Comando |
 | ---- | ------- |
 | Imagem | `docker compose build` |
-| Build APK | `docker compose run --rm -e USER=root -e LOGNAME=root android-build bash -c "dotnet build src/MaoDeVaca.App/MaoDeVaca.App.csproj -f net11.0-android37 -c Release -r android-arm64 -p:AndroidPackageFormat=apk"` |
+| Build APK (Native AOT) | `docker compose run --rm -e USER=root -e LOGNAME=root android-build bash -c "dotnet publish src/MaoDeVaca.App/MaoDeVaca.App.csproj -f net11.0-android37 -c Release -r android-arm64 -p:AndroidPackageFormat=apk"` |
 | Testes Unit | `docker compose run --rm -e USER=root -e LOGNAME=root android-build bash -c "dotnet test tests/MaoDeVaca.UnitTests/MaoDeVaca.UnitTests.csproj"` |
 | Testes E2E | ver "Como rodar o E2E" |
 
 ## Como rodar o E2E
 ```bash
 docker compose -f ../../../../../docker-composes/AndroidEmulator/docker-compose.yml up -d
-docker compose run --rm -e USER=root -e LOGNAME=root android-build bash -c "dotnet build src/MaoDeVaca.App/MaoDeVaca.App.csproj -f net11.0-android37 -c Release -r android-x64 -p:AndroidPackageFormat=apk"
-docker cp src/MaoDeVaca.App/bin/Release/net11.0-android37/android-x64/com.genovalv.maodevaca-Signed.apk android-emulator:/tmp/maodevaca.apk
+docker compose run --rm -e USER=root -e LOGNAME=root android-build bash -c "dotnet publish src/MaoDeVaca.App/MaoDeVaca.App.csproj -f net11.0-android37 -c Release -r android-x64 -p:AndroidPackageFormat=apk"
+docker cp src/MaoDeVaca.App/bin/Release/net11.0-android37/android-x64/publish/com.genovalv.maodevaca-Signed.apk android-emulator:/tmp/maodevaca.apk
 docker exec android-emulator adb uninstall com.genovalv.maodevaca
 docker run --rm --network androidemulator_default -v "${PWD}:/src" -v maodevaca-nuget:/root/.nuget/packages maodevaca-android-build dotnet test tests/MaoDeVaca.E2ETests/MaoDeVaca.E2ETests.csproj
 ```

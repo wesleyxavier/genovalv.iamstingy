@@ -39,6 +39,8 @@ public sealed partial class ProductCardViewModel : ObservableObject
 
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(Label))]
+    [NotifyPropertyChangedFor(nameof(Letter))]
+    [NotifyPropertyChangedFor(nameof(ShortName))]
     [NotifyPropertyChangedFor(nameof(CardLabelAutomationId))]
     [NotifyPropertyChangedFor(nameof(RemoveButtonAutomationId))]
     [NotifyPropertyChangedFor(nameof(PriceAutomationId))]
@@ -94,6 +96,49 @@ public sealed partial class ProductCardViewModel : ObservableObject
     [ObservableProperty]
     private string _verdictText = string.Empty;
 
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ShowWinVisual))]
+    [NotifyPropertyChangedFor(nameof(ShowWorseVisual))]
+    [NotifyPropertyChangedFor(nameof(ShowCrown))]
+    [NotifyPropertyChangedFor(nameof(ShowCouponBest))]
+    [NotifyPropertyChangedFor(nameof(ShowCouponWorse))]
+    [NotifyPropertyChangedFor(nameof(CardBadgeText))]
+    private bool _isResultRevealed;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ShowWinVisual))]
+    [NotifyPropertyChangedFor(nameof(ShowWorseVisual))]
+    [NotifyPropertyChangedFor(nameof(ShowCrown))]
+    [NotifyPropertyChangedFor(nameof(ShowCouponBest))]
+    [NotifyPropertyChangedFor(nameof(ShowCouponWorse))]
+    [NotifyPropertyChangedFor(nameof(CardBadgeText))]
+    private bool _isCalculating;
+
+    [ObservableProperty]
+    private bool _isActiveCard;
+
+    [ObservableProperty]
+    private double _hpFraction = 1.0;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ShowWorseVisual))]
+    [NotifyPropertyChangedFor(nameof(ShowCouponWorse))]
+    [NotifyPropertyChangedFor(nameof(CardBadgeText))]
+    private bool _isWorse;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(CardBadgeText))]
+    private string _diffBadgeText = string.Empty;
+
+    [ObservableProperty]
+    private decimal? _primaryCostValue;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ShowCouponBest))]
+    [NotifyPropertyChangedFor(nameof(ShowCouponWorse))]
+    [NotifyPropertyChangedFor(nameof(IsIncomplete))]
+    private bool _hasOwnCost;
+
     public ProductCardViewModel(
         int id,
         int index,
@@ -128,6 +173,47 @@ public sealed partial class ProductCardViewModel : ObservableObject
     public int Id { get; }
 
     public string Label => ProductLabelFormatter.Format(Index);
+
+    public string Letter => Index is >= 0 and < 26 ? ((char)('A' + Index)).ToString() : (Index + 1).ToString();
+
+    public string ShortName => $"Produto {Letter}";
+
+    public int PriceCents => _priceCents;
+
+    public string SelectedUnit => UnitOptions.FirstOrDefault(u => u.IsSelected)?.Value
+        ?? ComparisonTypeCatalog.Get(_comparisonType ?? ComparisonType.Peso).DefaultUnit;
+
+    public string VisorPriceText => $"R$ {(_priceCents > 0 ? PriceText : "0,00")}";
+
+    public string VisorQtyText => _comparisonType == ComparisonType.Papel
+        ? $"{(string.IsNullOrEmpty(Meters) ? "0" : Meters)} m"
+        : $"{(string.IsNullOrEmpty(Qty) ? "0" : Qty)} {SelectedUnit}";
+
+    public string VisorRollsText => string.IsNullOrEmpty(Rolls) ? "1" : Rolls;
+
+    public bool IsIncomplete => !HasOwnCost;
+
+    public bool ShowWinVisual => IsResultRevealed && !IsCalculating && IsWinnerOrTie;
+
+    public bool ShowWorseVisual => IsResultRevealed && !IsCalculating && IsWorse;
+
+    public bool ShowCrown => IsResultRevealed && !IsCalculating && IsWinner;
+
+    public bool ShowCouponBest => IsResultRevealed && !IsCalculating && IsWinnerOrTie;
+
+    public bool ShowCouponWorse => IsResultRevealed && !IsCalculating && IsWorse;
+
+    public string CardBadgeText => IsCalculating
+        ? "..."
+        : !IsResultRevealed
+            ? string.Empty
+            : IsWinner
+                ? "VENCEU"
+                : IsTie
+                    ? "EMPATADO"
+                    : IsWorse
+                        ? DiffBadgeText
+                        : string.Empty;
 
     public string CardLabelAutomationId => $"CardLabel_{Index}";
 
@@ -339,7 +425,12 @@ public sealed partial class ProductCardViewModel : ObservableObject
             Rolls = model.Rolls;
             Meters = model.Meters;
 
-            ApplyResult(cardResult, comparisonReady);
+            OnPropertyChanged(nameof(VisorPriceText));
+            OnPropertyChanged(nameof(VisorQtyText));
+            OnPropertyChanged(nameof(VisorRollsText));
+            OnPropertyChanged(nameof(SelectedUnit));
+
+            ApplyResult(model, comparisonType, normalizedMode, cardResult, comparisonReady);
         }
         finally
         {
@@ -347,12 +438,27 @@ public sealed partial class ProductCardViewModel : ObservableObject
         }
     }
 
-    private void ApplyResult(CardResult? cardResult, bool comparisonReady)
+    private void ApplyResult(
+        ProductInput model,
+        ComparisonType comparisonType,
+        PaperMode paperMode,
+        CardResult? cardResult,
+        bool comparisonReady)
     {
         IsReady = comparisonReady;
 
-        var cost = cardResult?.Cost;
-        var readyWithCost = comparisonReady && cost is not null;
+        var ownCost = cardResult?.Cost
+            ?? CostRuleRegistry.Get(comparisonType).Compute(model, new RuleOptions(paperMode));
+
+        HasOwnCost = ownCost is not null;
+        PrimaryCostValue = ownCost?.Primary.Value;
+        PrimaryCostText = ownCost is not null ? CostFormatter.FormatCostLine(ownCost.Primary) : string.Empty;
+        HasSecondaryCost = ownCost?.Secondary is not null;
+        SecondaryCostText = ownCost?.Secondary is not null
+            ? CostFormatter.FormatCostLine(ownCost.Secondary)
+            : string.Empty;
+
+        var readyWithCost = comparisonReady && cardResult?.Cost is not null;
         IsReadyWithCost = readyWithCost;
 
         if (!readyWithCost)
@@ -360,21 +466,18 @@ public sealed partial class ProductCardViewModel : ObservableObject
             PositionText = "•";
             IsWinner = false;
             IsTie = false;
-            PrimaryCostText = string.Empty;
-            SecondaryCostText = string.Empty;
-            HasSecondaryCost = false;
+            IsWorse = false;
+            DiffBadgeText = string.Empty;
             VerdictText = string.Empty;
+            HpFraction = 1.0;
             return;
         }
 
         PositionText = cardResult!.Position.HasValue ? $"{cardResult.Position.Value}º" : "•";
         IsWinner = cardResult.Status == CardStatus.Winner;
         IsTie = cardResult.Status is CardStatus.Tie or CardStatus.Tied;
-        PrimaryCostText = CostFormatter.FormatCostLine(cost!.Primary);
-        HasSecondaryCost = cost.Secondary is not null;
-        SecondaryCostText = cost.Secondary is not null
-            ? CostFormatter.FormatCostLine(cost.Secondary)
-            : string.Empty;
+        IsWorse = cardResult.Status == CardStatus.Worse;
+        DiffBadgeText = cardResult.DiffPct.HasValue ? CostFormatter.FormatDiffPct(cardResult.DiffPct.Value) : string.Empty;
         VerdictText = cardResult.Status switch
         {
             CardStatus.Winner => "COMPENSA MAIS!",

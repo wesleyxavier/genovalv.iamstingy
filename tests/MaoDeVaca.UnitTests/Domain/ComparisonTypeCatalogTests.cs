@@ -24,9 +24,9 @@ public class ComparisonTypeCatalogTests
     [Theory]
     [InlineData(ComparisonType.Peso, "Peso", "g", new[] { "g", "kg" })]
     [InlineData(ComparisonType.Liquido, "Líquido", "ml", new[] { "ml", "L" })]
-    [InlineData(ComparisonType.Unidade, "Unidade", "un", new[] { "un" })]
-    [InlineData(ComparisonType.Papel, "Papel hig.", "m", new string[0])]
-    [InlineData(ComparisonType.Comprimento, "Comprimento", "m", new[] { "cm", "m" })]
+    [InlineData(ComparisonType.Unidade, "Unidade", "un", new[] { "un", "dúzia" })]
+    [InlineData(ComparisonType.Papel, "Papel", "m", new string[0])]
+    [InlineData(ComparisonType.Comprimento, "Compr.", "m", new[] { "cm", "m" })]
     public void Get_ShouldReturnExpectedLabelDefaultUnitAndUnitOptions(
         ComparisonType type,
         string expectedLabel,

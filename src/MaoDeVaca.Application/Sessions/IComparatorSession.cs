@@ -22,6 +22,7 @@ public interface IComparatorSession
     bool CanRemove(int index);
     bool AddCard();
     bool RemoveCard(int id);
+    bool RemoveIncompleteCards();
     void SetType(ComparisonType type);
     void SetPaperMode(PaperMode mode);
     void ToggleTheme();

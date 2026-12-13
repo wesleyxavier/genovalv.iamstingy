@@ -1,9 +1,7 @@
-using OpenQA.Selenium.Appium;
-
 namespace MaoDeVaca.E2ETests;
 
 /// <summary>
-/// Testes E2E do UC01 (Gerenciar cartões) executados no Android via Appium.
+/// Testes E2E de gerenciamento de cartões no carrossel circular executados no Android via Appium.
 /// </summary>
 public sealed class CardManagementE2ETests : IClassFixture<AppiumSessionFixture>
 {
@@ -16,21 +14,20 @@ public sealed class CardManagementE2ETests : IClassFixture<AppiumSessionFixture>
     }
 
     [Fact]
-    public void OpeningApp_ShouldDisplayTwoInitialCardsWithoutRemoveButtonsAndAddEnabled()
+    public void OpeningApp_ShouldDisplayTwoInitialCardsWithoutRemoveButtonAndAddEnabled()
     {
         _fixture.RestartApp();
 
         var brandTitle = _fixture.WaitForAccessibilityId("BrandTitle");
         var cardA = _fixture.WaitForAccessibilityId("CardLabel_0");
         var cardB = _fixture.WaitForAccessibilityId("CardLabel_1");
-        var addButton = _fixture.WaitForAccessibilityId("AddProductButton");
+        var addButton = _fixture.WaitForAccessibilityId("AddCardButton");
 
         Assert.Equal("Mão de Vaca", brandTitle.Text);
         Assert.Equal("Produto A", cardA.Text);
         Assert.Equal("Produto B", cardB.Text);
-        Assert.False(_fixture.IsDisplayed("RemoveCardButton_0"));
-        Assert.False(_fixture.IsDisplayed("RemoveCardButton_1"));
-        Assert.True(addButton.Enabled);
+        Assert.False(_fixture.IsDisplayed("RemoveActiveCardButton"));
+        Assert.True(addButton.Displayed);
     }
 
     [Fact]
@@ -38,25 +35,20 @@ public sealed class CardManagementE2ETests : IClassFixture<AppiumSessionFixture>
     {
         _fixture.RestartApp();
 
-        var addButton = _fixture.WaitForAccessibilityId("AddProductButton");
-        addButton.Click();
+        _fixture.WaitForAccessibilityId("AddCardButton").Click();
 
         var cardC = _fixture.WaitForAccessibilityId("CardLabel_2");
-        var removeC = _fixture.WaitForAccessibilityId("RemoveCardButton_2");
+        var removeActive = _fixture.WaitForAccessibilityId("RemoveActiveCardButton");
 
         Assert.Equal("Produto C", cardC.Text);
-        Assert.True(removeC.Displayed);
-        Assert.False(_fixture.IsDisplayed("RemoveCardButton_0"));
-        Assert.False(_fixture.IsDisplayed("RemoveCardButton_1"));
+        Assert.True(removeActive.Displayed);
 
-        removeC.Click();
+        removeActive.Click();
         _fixture.WaitUntilAbsent("CardLabel_2");
 
         Assert.True(_fixture.WaitForAccessibilityId("CardLabel_0").Displayed);
-        Assert.True(_fixture.WaitForAccessibilityId("CardLabel_1").Displayed);
-        Assert.False(_fixture.IsDisplayed("RemoveCardButton_0"));
-        Assert.False(_fixture.IsDisplayed("RemoveCardButton_1"));
-        Assert.True(_fixture.WaitForAccessibilityId("AddProductButton").Displayed);
+        Assert.False(_fixture.IsDisplayed("RemoveActiveCardButton"));
+        Assert.True(_fixture.WaitForAccessibilityId("AddCardButton").Displayed);
     }
 
     [Fact]
@@ -66,13 +58,13 @@ public sealed class CardManagementE2ETests : IClassFixture<AppiumSessionFixture>
 
         for (var count = 2; count < 20; count++)
         {
-            _fixture.WaitForAccessibilityId("AddProductButton").Click();
+            _fixture.WaitForAccessibilityId("AddCardButton").Click();
         }
 
-        _fixture.WaitUntilAbsent("AddProductButton");
+        _fixture.WaitUntilAbsent("AddCardButton");
 
-        var cardT = _fixture.ScrollToAccessibilityId("CardLabel_19");
+        var cardT = _fixture.WaitForAccessibilityId("CardLabel_19");
         Assert.Equal("Produto T", cardT.Text);
-        Assert.True(_fixture.IsDisplayed("RemoveCardButton_19"));
+        Assert.True(_fixture.IsDisplayed("RemoveActiveCardButton"));
     }
 }

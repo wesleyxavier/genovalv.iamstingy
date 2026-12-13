@@ -40,6 +40,7 @@ public sealed class AppiumSessionFixture : IDisposable
         options.AddAdditionalAppiumOption("appium:adbExecTimeout", 120000);
         options.AddAdditionalAppiumOption("appium:uiautomator2ServerInstallTimeout", 120000);
         options.AddAdditionalAppiumOption("appium:uiautomator2ServerLaunchTimeout", 120000);
+        options.AddAdditionalAppiumOption("appium:settings[waitForIdleTimeout]", 100);
 
         Driver = new AndroidDriver(new Uri(appiumUrl), options, TimeSpan.FromMinutes(3));
         Driver.Manage().Timeouts().ImplicitWait = TimeSpan.Zero;
@@ -106,6 +107,22 @@ public sealed class AppiumSessionFixture : IDisposable
         catch (WebDriverException)
         {
             return null;
+        }
+    }
+
+    public void TapKey(string keyId) => WaitForAccessibilityId(keyId).Click();
+
+    public void TypeWithKeypad(string text)
+    {
+        foreach (var ch in text)
+        {
+            var id = ch switch
+            {
+                >= '0' and <= '9' => $"Key{ch}",
+                ',' or '.' => "KeyComma",
+                _ => throw new ArgumentException($"Caractere não suportado: {ch}")
+            };
+            WaitForAccessibilityId(id).Click();
         }
     }
 

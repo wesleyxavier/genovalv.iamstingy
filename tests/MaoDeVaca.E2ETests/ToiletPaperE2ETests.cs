@@ -1,9 +1,7 @@
-using OpenQA.Selenium.Appium;
-
 namespace MaoDeVaca.E2ETests;
 
 /// <summary>
-/// Testes E2E do UC04 (Papel higiênico por Camada ou Metro) executados no Android via Appium.
+/// Testes E2E de Papel higiênico no novo design (visores M/ROLO e ROLOS + Simples/Dupla).
 /// </summary>
 public sealed class ToiletPaperE2ETests : IClassFixture<AppiumSessionFixture>
 {
@@ -15,104 +13,40 @@ public sealed class ToiletPaperE2ETests : IClassFixture<AppiumSessionFixture>
         _fixture.ResetApp();
     }
 
-    private AppiumElement FindOrScroll(string accessibilityId)
-        => _fixture.IsDisplayed(accessibilityId)
-            ? _fixture.WaitForAccessibilityId(accessibilityId)
-            : _fixture.ScrollToAccessibilityId(accessibilityId);
-
     [Fact]
-    public void PapelHigienico_CamadaVsMetro_ShouldRankAndToggleLayersSelector()
+    public void Papel_SimplesVsDupla_ShouldRankByLayerAfterRoulette()
     {
         _fixture.RestartApp();
 
         _fixture.WaitForAccessibilityId("TypeButton_Papel").Click();
+        Assert.True(_fixture.WaitForAccessibilityId("RollsVisorButton").Displayed);
+        Assert.True(_fixture.WaitForAccessibilityId("PaperSimplesChip").Displayed);
+        Assert.True(_fixture.WaitForAccessibilityId("PaperDuplaChip").Displayed);
 
-        Assert.True(_fixture.WaitForAccessibilityId("PaperModeCamadaButton").Displayed);
-        Assert.True(_fixture.WaitForAccessibilityId("PaperModeMetroButton").Displayed);
-        Assert.True(_fixture.WaitForAccessibilityId("LayersSimplesButton_0").Displayed);
-        Assert.True(_fixture.WaitForAccessibilityId("LayersDuplaButton_0").Displayed);
+        // Produto A: R$ 21,90, 30 m/rolo, 12 rolos, folha simples
+        _fixture.TypeWithKeypad("2190");
+        _fixture.TapKey("KeyOk");
+        _fixture.TypeWithKeypad("30");
+        _fixture.TapKey("KeyOk");
+        _fixture.TypeWithKeypad("12");
+        _fixture.WaitForAccessibilityId("PaperSimplesChip").Click();
 
-        var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.SendKeys("2190");
+        // Produto B: R$ 15,90, 60 m/rolo, 4 rolos, folha dupla
+        _fixture.WaitForAccessibilityId("NextCardButton").Click();
+        _fixture.TypeWithKeypad("1590");
+        _fixture.TapKey("KeyOk");
+        _fixture.TypeWithKeypad("60");
+        _fixture.TapKey("KeyOk");
+        _fixture.TypeWithKeypad("4");
+        _fixture.WaitForAccessibilityId("PaperDuplaChip").Click();
 
-        var rollsA = _fixture.WaitForAccessibilityId("RollsEntry_0");
-        rollsA.SendKeys("12");
+        _fixture.TapKey("KeyOk");
+        _fixture.WaitForAccessibilityId("CelebrateContinueButton", TimeSpan.FromSeconds(10)).Click();
 
-        var metersA = _fixture.WaitForAccessibilityId("MetersEntry_0");
-        metersA.SendKeys("30");
+        Assert.Equal("R$ 3,31/100 m de camada", _fixture.WaitForAccessibilityId("CardPrimaryCost_1").Text);
+        Assert.Equal("VENCEU", _fixture.WaitForAccessibilityId("CardVerdict_1").Text);
 
-        _fixture.WaitForAccessibilityId("LayersSimplesButton_0").Click();
-
-        var priceB = FindOrScroll("PriceEntry_1");
-        priceB.SendKeys("1590");
-
-        var rollsB = FindOrScroll("RollsEntry_1");
-        rollsB.SendKeys("4");
-
-        var metersB = FindOrScroll("MetersEntry_1");
-        metersB.SendKeys("60");
-
-        FindOrScroll("LayersDuplaButton_1").Click();
-
-        Assert.Equal("1º", FindOrScroll("CardPosition_1").Text);
-        Assert.Equal("R$ 3,31/100 m de camada", FindOrScroll("CardPrimaryCost_1").Text);
-        Assert.Equal("R$ 6,63/100 m", FindOrScroll("CardSecondaryCost_1").Text);
-        Assert.Equal("COMPENSA MAIS!", FindOrScroll("CardVerdict_1").Text);
-
-        Assert.Equal("2º", FindOrScroll("CardPosition_0").Text);
-        Assert.Equal("R$ 6,08/100 m de camada", FindOrScroll("CardPrimaryCost_0").Text);
-        Assert.Equal("R$ 6,08/100 m", FindOrScroll("CardSecondaryCost_0").Text);
-        Assert.Equal("+83,6% que o vencedor", FindOrScroll("CardVerdict_0").Text);
-
-        _fixture.WaitForAccessibilityId("PaperModeMetroButton").Click();
-
-        _fixture.WaitUntilAbsent("LayersSimplesButton_0");
-        _fixture.WaitUntilAbsent("LayersDuplaButton_0");
-        _fixture.WaitUntilAbsent("LayersSimplesButton_1");
-        _fixture.WaitUntilAbsent("LayersDuplaButton_1");
-
-        Assert.Equal("1º", FindOrScroll("CardPosition_0").Text);
-        Assert.Equal("R$ 6,08/100 m", FindOrScroll("CardPrimaryCost_0").Text);
-        Assert.Equal("R$ 6,08/100 m de camada", FindOrScroll("CardSecondaryCost_0").Text);
-        Assert.Equal("COMPENSA MAIS!", FindOrScroll("CardVerdict_0").Text);
-
-        Assert.Equal("2º", FindOrScroll("CardPosition_1").Text);
-        Assert.Equal("R$ 6,63/100 m", FindOrScroll("CardPrimaryCost_1").Text);
-        Assert.Equal("R$ 3,31/100 m de camada", FindOrScroll("CardSecondaryCost_1").Text);
-        Assert.Equal("+8,9% que o vencedor", FindOrScroll("CardVerdict_1").Text);
-    }
-
-    [Fact]
-    public void PapelHigienico_EmptyRollsShouldTieWithOneRollAndModeHiddenOutsidePapel()
-    {
-        _fixture.RestartApp();
-
-        Assert.False(_fixture.IsDisplayed("PaperModeCamadaButton"));
-        Assert.False(_fixture.IsDisplayed("PaperModeMetroButton"));
-
-        _fixture.WaitForAccessibilityId("TypeButton_Papel").Click();
-        Assert.True(_fixture.WaitForAccessibilityId("PaperModeCamadaButton").Displayed);
-
-        var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.SendKeys("1000");
-
-        var metersA = _fixture.WaitForAccessibilityId("MetersEntry_0");
-        metersA.SendKeys("100");
-
-        var priceB = FindOrScroll("PriceEntry_1");
-        priceB.SendKeys("1000");
-
-        var rollsB = FindOrScroll("RollsEntry_1");
-        rollsB.SendKeys("1");
-
-        var metersB = FindOrScroll("MetersEntry_1");
-        metersB.SendKeys("100");
-
-        Assert.Equal("COMPENSA MAIS!", FindOrScroll("CardVerdict_0").Text);
-        Assert.Equal("EMPATADO", FindOrScroll("CardVerdict_1").Text);
-
-        _fixture.WaitForAccessibilityId("TypeButton_Peso").Click();
-        _fixture.WaitUntilAbsent("PaperModeCamadaButton");
-        _fixture.WaitUntilAbsent("PaperModeMetroButton");
+        Assert.Equal("R$ 6,08/100 m de camada", _fixture.WaitForAccessibilityId("CardPrimaryCost_0").Text);
+        Assert.Equal("+83,6%", _fixture.WaitForAccessibilityId("CardVerdict_0").Text);
     }
 }

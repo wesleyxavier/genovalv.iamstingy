@@ -109,5 +109,10 @@
   "107": "CelebrateAvatar",
   "108": "RouletteWheel",
   "109": "CostRuleRegistry.cs",
-  "110": "WatermarkView"
+  "110": "WatermarkView",
+  "111": "Requirement: Ranking instantâneo sem reordenação de cartões e diferença percentual",
+  "112": "MODIFIED Requirements",
+  "113": "MODIFIED Requirements",
+  "114": "CardStatus.cs",
+  "115": "ux-design.md"
 }

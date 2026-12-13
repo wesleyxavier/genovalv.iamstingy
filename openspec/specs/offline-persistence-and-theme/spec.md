@@ -18,8 +18,8 @@ O sistema SHALL persistir localmente via SQLite (`sqlite-net-pcl`) o tipo de com
 - **THEN** o sistema completa para no mínimo 2 cartões, corrige a unidade para o padrão do tipo e define `Layers = 1` (e `PaperMode = Camada` se inválido).
 
 ### Requirement: Alternância e persistência de tema claro e escuro
-O sistema SHALL permitir alternar entre tema claro e tema escuro pela barra superior, aplicando `UserAppTheme` imediatamente na interface e persistindo a escolha no SQLite.
+O sistema SHALL permitir escolher entre os quatro temas completos (`Lavanda`, `Lavanda + laranja`, `Vivo` e `Terracota`) por meio de um modal com preview de cores (swatches), aplicando as cores imediatamente na interface e persistindo a escolha localmente (SQLite), com `Lavanda` como padrão.
 
 #### Scenario: Alternar para tema escuro e persistir
-- **WHEN** o usuário aciona o botão de tema com o tema claro ativo
-- **THEN** o tema muda para escuro (`Dark`), persiste no SQLite e permanece escuro após reiniciar o aplicativo.
+- **WHEN** o usuário abre o seletor de tema pelo botão do cabeçalho, escolhe `Vivo` e reinicia o aplicativo
+- **THEN** toda a interface assume imediatamente a paleta `Vivo`, persiste no SQLite e permanece com ela após reiniciar.

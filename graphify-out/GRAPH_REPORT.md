@@ -1,16 +1,16 @@
-# Graph Report - c20261212211144-novo-design-comparar  (2026-12-13)
+# Graph Report - genovalv.iamstingy  (2026-12-13)
 
 ## Corpus Check
-- 157 files · ~82,430 words
+- 165 files · ~84,783 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1398 nodes · 2195 edges · 111 communities (100 shown, 11 thin omitted)
-- Extraction: 91% EXTRACTED · 9% INFERRED · 0% AMBIGUOUS · INFERRED: 190 edges (avg confidence: 0.8)
+- 1463 nodes · 2252 edges · 116 communities (106 shown, 10 thin omitted)
+- Extraction: 92% EXTRACTED · 8% INFERRED · 0% AMBIGUOUS · INFERRED: 190 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6771e2b5`
+- Built from commit: `fd329652`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -116,6 +116,10 @@
 - RouletteWheel
 - CostRuleRegistry.cs
 - WatermarkView
+- Requirement: Ranking instantâneo sem reordenação de cartões e diferença percentual
+- MODIFIED Requirements
+- MODIFIED Requirements
+- CardStatus.cs
 
 ## God Nodes (most connected - your core abstractions)
 1. `ContentPage` - 79 edges
@@ -130,10 +134,10 @@
 10. `ProductCardViewModel` - 23 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `FakeViewModelUndoTimer` --implements--> `IUndoTimer`  [EXTRACTED]
-  tests/MaoDeVaca.UnitTests/Presentation/ComparatorViewModelTests.cs → src/MaoDeVaca.Application/Abstractions/IUndoTimer.cs
 - `FakeUndoTimer` --implements--> `IUndoTimer`  [EXTRACTED]
   tests/MaoDeVaca.UnitTests/Application/ComparatorSessionTests.cs → src/MaoDeVaca.Application/Abstractions/IUndoTimer.cs
+- `FakeViewModelUndoTimer` --implements--> `IUndoTimer`  [EXTRACTED]
+  tests/MaoDeVaca.UnitTests/Presentation/ComparatorViewModelTests.cs → src/MaoDeVaca.Application/Abstractions/IUndoTimer.cs
 - `App` --inherits--> `Application`  [EXTRACTED]
   src/MaoDeVaca.App/App.xaml.cs → src/MaoDeVaca.App/App.xaml
 - `App` --references--> `IComparatorSession`  [EXTRACTED]
@@ -144,7 +148,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (111 total, 11 thin omitted)
+## Communities (116 total, 10 thin omitted)
 
 ### Community 0 - "Mão de Vaca (genovalv.iamstingy) — Instruções para Agentes de IA"
 Cohesion: 0.06
@@ -167,8 +171,8 @@ Cohesion: 0.25
 Nodes (7): Answers to common questions, Checking things, Set up checks and actions, Setting things up, Something is wrong, Stores, Where things live
 
 ### Community 5 - "Mão de Vaca (genovalv.iamstingy)"
-Cohesion: 0.24
-Nodes (5): MaoDeVaca.Domain.Entities, MaoDeVaca.UnitTests.Domain, MaoDeVaca.Domain.Formatting, MaoDeVaca.Domain.Comparison, MeasureUnit
+Cohesion: 0.19
+Nodes (7): MaoDeVaca.Domain.Enums, MaoDeVaca.Domain.Entities, MaoDeVaca.UnitTests.Domain, MaoDeVaca.Domain.Formatting, MaoDeVaca.Domain.Comparison, MeasureUnit, ProductInputPatch
 
 ### Community 6 - "ComparatorViewModel"
 Cohesion: 0.14
@@ -179,12 +183,12 @@ Cohesion: 0.06
 Nodes (32): net11.0-android37, Appium.WebDriver (9.1.0), coverlet.collector (6.0.4), Microsoft.Extensions.DependencyInjection (11.0.1), Microsoft.Extensions.Logging.Debug (11.0.0), Microsoft.Maui.Controls ($(MauiVersion)), Moq (4.21.0), sqlite-net-pcl (1.11.285) (+24 more)
 
 ### Community 20 - "MaoDeVaca.App"
-Cohesion: 0.12
-Nodes (13): IEnumerable, NumberFormatInfo, IReadOnlyList, string, ComparisonEngine, CostFormatter, Fact, int (+5 more)
+Cohesion: 0.08
+Nodes (21): IEnumerable, NumberFormatInfo, IReadOnlyList, string, ComparisonEngine, CardResult, CostLine, IReadOnlyDictionary (+13 more)
 
 ### Community 21 - "ComparatorSession"
 Cohesion: 0.07
-Nodes (21): ClearSnapshot, Mock, IReadOnlyList, IStateRepository, int, IReadOnlyList, List, TimeSpan (+13 more)
+Nodes (19): ClearSnapshot, Mock, IReadOnlyList, IStateRepository, int, IReadOnlyList, List, TimeSpan (+11 more)
 
 ### Community 22 - "AppiumSessionFixture"
 Cohesion: 0.11
@@ -199,8 +203,8 @@ Cohesion: 0.27
 Nodes (5): MaoDeVaca.Domain.Helpers, ComparisonHelpers, InlineData, Theory, ComparisonHelpersTests
 
 ### Community 25 - ".Format"
-Cohesion: 0.11
-Nodes (16): Action, TimeSpan, IUndoTimer, Action, bool, CancellationTokenSource, object, Task (+8 more)
+Cohesion: 0.22
+Nodes (10): Action, bool, CancellationTokenSource, object, Task, TimeSpan, SystemUndoTimer, Fact (+2 more)
 
 ### Community 26 - "ContentView"
 Cohesion: 0.06
@@ -219,8 +223,8 @@ Cohesion: 0.14
 Nodes (13): price-comparison-ranking Specification, Purpose, Requirement: Cartões incompletos fora do ranking e verificação de compatibilidade, Requirement: Digitação estável nos campos numéricos, Requirement: Normalização em unidade-base e custo secundário com aritmética decimal exata, Requirement: Ranking instantâneo sem reordenação de cartões e diferença percentual, Requirements, Scenario: Apenas um cartão completo ou um cartão incompleto entre três (+5 more)
 
 ### Community 30 - "Tasks"
-Cohesion: 0.15
-Nodes (5): Action, Fact, TimeSpan, ComparatorViewModelTests, FakeViewModelUndoTimer
+Cohesion: 0.09
+Nodes (11): Action, TimeSpan, IUndoTimer, Action, TimeSpan, FakeUndoTimer, Action, Fact (+3 more)
 
 ### Community 31 - "Design"
 Cohesion: 0.25
@@ -246,6 +250,10 @@ Nodes (71): ActiveCard.IsDupla, ActiveCard.IsSimples, ActiveCard.SetDuplaCommand
 Cohesion: 0.20
 Nodes (9): ADDED Requirements, Requirement: Adaptação de unidades e campos conforme o tipo selecionado, Requirement: Exibição e seleção dos cinco tipos de comparação, Requirement: Preservação de preço e limpeza de medidas ao trocar de tipo, Scenario: Alternar para Líquido e depois Unidade e Comprimento, Scenario: Alternar para Papel higiênico, Scenario: Estado inicial do seletor de tipos, Scenario: Selecionar novamente o tipo já ativo (+1 more)
 
+### Community 37 - "ProductCardViewModelTests"
+Cohesion: 0.13
+Nodes (7): int, MoneyInputHelper, InlineData, Theory, MoneyInputHelperTests, Fact, ProductCardViewModelTests
+
 ### Community 38 - "Proposal"
 Cohesion: 0.25
 Nodes (7): Capabilities, Impact, Modified Capabilities, New Capabilities, Proposal, What Changes, Why
@@ -263,8 +271,8 @@ Cohesion: 0.17
 Nodes (9): double, Action, bool, decimal, int, ObservableCollection, RelayCommand, string (+1 more)
 
 ### Community 42 - "DecimalInputHelper"
-Cohesion: 0.07
-Nodes (25): CardResult, ComparisonResult, Cost, CostLine, RuleOptions, ICostRule, decimal, IReadOnlyDictionary (+17 more)
+Cohesion: 0.08
+Nodes (22): GeneratedRegex, Regex, Cost, RuleOptions, ICostRule, decimal, IReadOnlyDictionary, string (+14 more)
 
 ### Community 43 - "ADDED Requirements"
 Cohesion: 0.20
@@ -283,8 +291,8 @@ Cohesion: 0.29
 Nodes (6): 0. Branch, 1. Motor de Cálculo e Ranking no Domínio (TDD), 2. Aplicação, Presentation MVVM e UI MAUI (TDD), 3. Build Android e Testes E2E (UC03), 4. Pré-PR e Fechamento, Tasks
 
 ### Community 47 - "ComparisonTypeCatalog.cs"
-Cohesion: 0.13
-Nodes (14): AppSettingsRecord, IDisposable, SQLiteConnection, Action, bool, int, IReadOnlyList, object (+6 more)
+Cohesion: 0.07
+Nodes (20): AppSettingsRecord, IDisposable, SQLiteConnection, AppThemeMode, ComparisonType, List, InMemoryStateRepository, Action (+12 more)
 
 ### Community 48 - "Design"
 Cohesion: 0.33
@@ -335,16 +343,12 @@ Cohesion: 0.33
 Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
 
 ### Community 62 - "MaoDeVaca.Application.Abstractions"
-Cohesion: 0.18
-Nodes (9): MaoDeVaca.Infrastructure, MaoDeVaca.Infrastructure.Timers, MaoDeVaca.Infrastructure.Persistence, MaoDeVaca.Application.Abstractions, MaoDeVaca.UnitTests.Infrastructure, MaoDeVaca.Application.Sessions, ClearSnapshot, AppSettingsRecord (+1 more)
-
-### Community 63 - "MaoDeVaca.Domain"
-Cohesion: 0.20
-Nodes (7): MaoDeVaca.UnitTests.Application, MaoDeVaca.UnitTests.Presentation, MaoDeVaca.Domain.Enums, MaoDeVaca.Presentation.ViewModels, MaoDeVaca.Domain, CardStatus, ProductInputPatch
+Cohesion: 0.16
+Nodes (11): MaoDeVaca.UnitTests.Application, MaoDeVaca.Infrastructure, MaoDeVaca.Infrastructure.Timers, MaoDeVaca.Infrastructure.Persistence, MaoDeVaca.Application.Abstractions, MaoDeVaca.UnitTests.Infrastructure, MaoDeVaca.Application.Sessions, IServiceCollection (+3 more)
 
 ### Community 64 - "MaoDeVaca.App"
-Cohesion: 0.10
-Nodes (11): MaoDeVaca.App, MaoDeVaca.App.Themes, MauiAppCompatActivity, MauiApplication, Shell, AppShell, MauiApp, MauiProgram (+3 more)
+Cohesion: 0.17
+Nodes (6): MaoDeVaca.App, MaoDeVaca.App.Themes, MauiAppCompatActivity, Shell, AppShell, MainActivity
 
 ### Community 65 - ".CreateMauiApp"
 Cohesion: 0.25
@@ -361,6 +365,14 @@ Nodes (8): offline-persistence-and-theme Specification, Purpose, Requirement: Al
 ### Community 69 - "Design"
 Cohesion: 0.33
 Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
+
+### Community 70 - "ComparisonConstantsTests.cs"
+Cohesion: 0.14
+Nodes (8): MaoDeVaca.Domain, ClearSnapshot, decimal, int, ComparisonConstants, UnitOption, Fact, ComparisonConstantsTests
+
+### Community 71 - "DependencyInjection"
+Cohesion: 0.12
+Nodes (16): Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Fluxo Principal, Fluxo Principal (+8 more)
 
 ### Community 72 - "App"
 Cohesion: 0.40
@@ -386,10 +398,6 @@ Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
 Cohesion: 0.15
 Nodes (10): ObservableObject, Action, bool, RelayCommand, ComparisonTypeOptionViewModel, Action, bool, int (+2 more)
 
-### Community 78 - "PaperMode"
-Cohesion: 0.23
-Nodes (3): PaperMode, Fact, DependencyInjectionTests
-
 ### Community 79 - "App"
 Cohesion: 0.25
 Nodes (5): IActivationState, Application, EventArgs, App, Window
@@ -412,7 +420,7 @@ Nodes (7): 0. Branch, 1. Correção do crash, 2. Suíte E2E, 3. Versão 1.0.2, 4
 
 ### Community 84 - "Tasks"
 Cohesion: 0.12
-Nodes (16): Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Fluxo Principal, Fluxo Principal (+8 more)
+Nodes (15): novo-design-comparar Specification, Purpose, Requirement: Avatar do usuário e balão de fala dinâmico, Requirement: Carrossel circular de produtos, Requirement: Cupom resumo e navegação inferior, Requirement: Estrutura visual e identidade da tela Comparar, Requirement: Roleta de cálculo, aviso de incompletos e modal de comemoração, Requirement: Visor escuro e teclado numérico próprio (+7 more)
 
 ### Community 85 - "CostModels.cs"
 Cohesion: 0.50
@@ -435,36 +443,36 @@ Cohesion: 0.13
 Nodes (14): Constraints, REQ-10: Toast, REQ-11: Animações, REQ-1: Temas Dinâmicos, REQ-2: Tipografia, REQ-3: Mascote SVG, REQ-4: Product Cards Redesign, REQ-5: Visor Escuro (+6 more)
 
 ### Community 90 - ".CreateMauiApp"
-Cohesion: 0.20
-Nodes (7): GeneratedRegex, Regex, int, DecimalInputHelper, InlineData, Theory, DecimalInputHelperTests
+Cohesion: 0.13
+Nodes (14): ADDED Requirements, novo-design-comparar Specification, Requirement: Avatar do usuário e balão de fala dinâmico, Requirement: Carrossel circular de produtos, Requirement: Cupom resumo e navegação inferior, Requirement: Estrutura visual e identidade da tela Comparar, Requirement: Roleta de cálculo, aviso de incompletos e modal de comemoração, Requirement: Visor escuro e teclado numérico próprio (+6 more)
 
 ### Community 91 - "Proposal"
 Cohesion: 0.25
 Nodes (7): Capabilities, Impact, Modified Capabilities, New Capabilities, Proposal, What Changes, Why
 
 ### Community 92 - "ADDED Requirements"
-Cohesion: 0.13
-Nodes (14): ADDED Requirements, novo-design-comparar Specification, Requirement: Avatar do usuário e balão de fala dinâmico, Requirement: Carrossel circular de produtos, Requirement: Cupom resumo e navegação inferior, Requirement: Estrutura visual e identidade da tela Comparar, Requirement: Roleta de cálculo, aviso de incompletos e modal de comemoração, Requirement: Visor escuro e teclado numérico próprio (+6 more)
+Cohesion: 0.18
+Nodes (10): 1. Temas dinâmicos via `ResourceDictionary` + `DynamicResource` (AOT-safe), 2. Avatar, Marca d'Água e Ícones via `Microsoft.Maui.Controls.Shapes` e `GraphicsView`, 3. Carrossel Circular em `AbsoluteLayout` com matemática do protótipo, 4. Entrada via Teclado Próprio + Visor Escuro, 5. Unidade `dúzia` e Fluxo de Roleta / Revelação Tardia, Context, Decisions, Goals / Non-Goals (+2 more)
 
 ### Community 93 - "EnumEqualsConverter"
 Cohesion: 0.20
 Nodes (8): MaoDeVaca.App.Converters, IValueConverter, CultureInfo, Type, EnumEqualsConverter, CultureInfo, Type, InverseBoolConverter
 
 ### Community 94 - "Decisions"
-Cohesion: 0.18
-Nodes (10): 1. Temas dinâmicos via `ResourceDictionary` + `DynamicResource` (AOT-safe), 2. Avatar, Marca d'Água e Ícones via `Microsoft.Maui.Controls.Shapes` e `GraphicsView`, 3. Carrossel Circular em `AbsoluteLayout` com matemática do protótipo, 4. Entrada via Teclado Próprio + Visor Escuro, 5. Unidade `dúzia` e Fluxo de Roleta / Revelação Tardia, Context, Decisions, Goals / Non-Goals (+2 more)
-
-### Community 95 - "Concept — Novo Design da Tela Comparar (Mão de Vaca)"
 Cohesion: 0.20
 Nodes (9): Arquitetura Macro, Concept — Novo Design da Tela Comparar (Mão de Vaca), Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade (+1 more)
 
-### Community 96 - "MoneyInputHelper"
-Cohesion: 0.27
-Nodes (5): int, MoneyInputHelper, InlineData, Theory, MoneyInputHelperTests
+### Community 95 - "Concept — Novo Design da Tela Comparar (Mão de Vaca)"
+Cohesion: 0.20
+Nodes (9): Arquitetura Macro, Concept — Habilitar Native AOT no Build Android (`c20261213020304-habilitar-native-aot`), Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade (+1 more)
 
-### Community 97 - "Tela Comparar (`MainPage`)"
+### Community 96 - "MoneyInputHelper"
 Cohesion: 0.22
 Nodes (8): Ações e Navegação, Componentes, Estados da Tela, Fluxo de Navegação, Tela Comparar (`MainPage`), Telas, UX Design — Novo Design da Tela Comparar, Wireframe
+
+### Community 97 - "Tela Comparar (`MainPage`)"
+Cohesion: 0.25
+Nodes (5): MauiApplication, MauiApp, MauiProgram, MauiApp, MainApplication
 
 ### Community 99 - "Proposal — Novo Design da Tela Comparar"
 Cohesion: 0.25
@@ -475,24 +483,24 @@ Cohesion: 0.25
 Nodes (7): 0. Branch, 1. Fontes e Sistema de 4 Temas Dinâmicos, 2. Domínio, Application e ViewModels para o Novo Fluxo, 3. Reconstrução da UI da Tela `Comparar` em `.NET MAUI`, 4. Testes (Unitários e E2E em Docker), 5. Pré-PR e Final (PR), Tasks — Novo Design da Tela Comparar (`c20261212211144-novo-design-comparar`)
 
 ### Community 101 - "MODIFIED Requirements"
-Cohesion: 0.33
-Nodes (5): MODIFIED Requirements, Requirement: Adaptação de unidades e campos conforme o tipo selecionado, Requirement: Exibição e seleção dos cinco tipos de comparação, Scenario: Alternar para Unidade e depois Papel, Scenario: Estado inicial do seletor de tipos
+Cohesion: 0.25
+Nodes (7): 1. `PublishAot` condicional a `Release` via `dotnet publish`, 2. Análise estática `IsAotCompatible` nas bibliotecas, Context, Decisions, Goals / Non-Goals, Risks / Trade-offs, Technical Design — Habilitar Native AOT no Build Android
 
 ### Community 102 - "MODIFIED Requirements"
-Cohesion: 0.50
-Nodes (3): MODIFIED Requirements, Requirement: Limpar todos os cartões mantendo o estado mínimo inicial, Scenario: Confirmar limpeza de comparação com 3 cartões preenchidos
+Cohesion: 0.25
+Nodes (7): Capabilities, Impact, Modified Capabilities, New Capabilities, Proposal — Habilitar Native AOT no Build Android, What Changes, Why
 
 ### Community 103 - "MODIFIED Requirements"
-Cohesion: 0.50
-Nodes (3): MODIFIED Requirements, Requirement: Alternância e persistência de tema claro e escuro, Scenario: Selecionar tema Vivo e persistir
+Cohesion: 0.29
+Nodes (6): MODIFIED Requirements, Requirement: Adaptação de unidades e campos conforme o tipo selecionado, Requirement: Exibição e seleção dos cinco tipos de comparação, Scenario: Alternar para Líquido e depois Unidade e Comprimento, Scenario: Alternar para Papel higiênico, Scenario: Estado inicial do seletor de tipos
 
 ### Community 104 - "MODIFIED Requirements"
-Cohesion: 0.50
-Nodes (3): MODIFIED Requirements, Requirement: Ranking instantâneo sem reordenação de cartões e diferença percentual, Scenario: Cartões permanecem neutros durante a digitação e revelam após a roleta
+Cohesion: 0.29
+Nodes (6): ADDED Requirements, native-aot-build Specification, Requirement: Compatibilidade runtime completa sob Native AOT, Requirement: Compilação Native AOT habilitada em Release Android, Scenario: Execução da suíte E2E completa no APK Native AOT, Scenario: Publish Release Android com Native AOT para arm64 e x64
 
 ### Community 105 - "ComparisonConstants"
-Cohesion: 0.50
-Nodes (3): decimal, int, ComparisonConstants
+Cohesion: 0.29
+Nodes (6): Cenários de Teste — Backend Integração, Cenários de Teste — Backend Unit, Fluxo Principal, Fluxos Alternativos, UC-01: Gerar e validar APK Android com Native AOT em Docker, Use Cases — Habilitar Native AOT
 
 ### Community 106 - "CarouselHost"
 Cohesion: 0.67
@@ -506,22 +514,38 @@ Nodes (3): CelebrateAvatar, HeaderAvatar, AvatarView
 Cohesion: 0.67
 Nodes (3): RouletteWheel, SpeechBubble, Grid
 
+### Community 109 - "CostRuleRegistry.cs"
+Cohesion: 0.33
+Nodes (5): 0. Branch, 1. Configuração de Native AOT nos `.csproj` e Docker, 2. Validação de Build, Unitários e E2E com APK Native AOT, 3. Pré-PR e Final (PR), Tasks — Habilitar Native AOT (`c20261213020304-habilitar-native-aot`)
+
+### Community 111 - "Requirement: Ranking instantâneo sem reordenação de cartões e diferença percentual"
+Cohesion: 0.40
+Nodes (4): MODIFIED Requirements, Requirement: Ranking instantâneo sem reordenação de cartões e diferença percentual, Scenario: Empate abaixo de 1% e limite exato de 1%, Scenario: Menor custo vence sem reordenar cartões e exibe percentual
+
+### Community 112 - "MODIFIED Requirements"
+Cohesion: 0.50
+Nodes (3): MODIFIED Requirements, Requirement: Limpar todos os cartões mantendo o estado mínimo inicial, Scenario: Limpar comparação com 3 cartões preenchidos
+
+### Community 113 - "MODIFIED Requirements"
+Cohesion: 0.50
+Nodes (3): MODIFIED Requirements, Requirement: Alternância e persistência de tema claro e escuro, Scenario: Alternar para tema escuro e persistir
+
 ## Knowledge Gaps
-- **479 isolated node(s):** `GraphicsView`, `BrandTitle`, `OpenThemeModalCommand`, `BubbleTitle`, `BubbleText` (+474 more)
+- **516 isolated node(s):** `GraphicsView`, `BrandTitle`, `OpenThemeModalCommand`, `BubbleTitle`, `BubbleText` (+511 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **11 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **10 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `ComparatorViewModel` connect `ComparatorViewModel` to `Colors.xaml`, `.RunRouletteAsync`, `Proposal`, `.Compare`, `DecimalInputHelper`, `ComparisonType`, `PaperMode`, `MaoDeVaca.App`, `ComparatorSession`, `Proposal`, `Tasks`, `MaoDeVaca.Domain`?**
-  _High betweenness centrality (0.121) - this node is a cross-community bridge._
+- **Why does `ComparatorViewModel` connect `ComparatorViewModel` to `Colors.xaml`, `.RunRouletteAsync`, `Proposal`, `.Compare`, `ComparisonType`, `PaperMode`, `ComparisonTypeCatalog.cs`, `MaoDeVaca.App`, `Proposal`, `Tasks`, `MaoDeVaca.Domain`?**
+  _High betweenness centrality (0.112) - this node is a cross-community bridge._
 - **Why does `MainPage` connect `Colors.xaml` to `MaoDeVaca.App`, `.Compare`, `ContentPage`, `ComparatorViewModel`?**
-  _High betweenness centrality (0.101) - this node is a cross-community bridge._
+  _High betweenness centrality (0.094) - this node is a cross-community bridge._
 - **Why does `ContentPage` connect `ContentPage` to `Colors.xaml`, `CarouselHost`, `CelebrateAvatar`, `RouletteWheel`, `WatermarkView`?**
-  _High betweenness centrality (0.066) - this node is a cross-community bridge._
+  _High betweenness centrality (0.062) - this node is a cross-community bridge._
 - **What connects `GraphicsView`, `BrandTitle`, `OpenThemeModalCommand` to the rest of the system?**
-  _479 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _516 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Mão de Vaca (genovalv.iamstingy) — Instruções para Agentes de IA` be split into smaller, more focused modules?**
   _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
 - **Should `ComparatorViewModel` be split into smaller, more focused modules?**

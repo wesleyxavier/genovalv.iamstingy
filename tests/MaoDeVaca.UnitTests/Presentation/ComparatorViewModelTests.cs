@@ -178,7 +178,8 @@ public class ComparatorViewModelTests
         Assert.True(vm.Cards[0].UnitOptions[0].IsSelected);
 
         vm.SelectTypeCommand.Execute(ComparisonType.Unidade);
-        Assert.False(vm.Cards[0].ShowUnitSelector);
+        Assert.True(vm.Cards[0].ShowUnitSelector);
+        Assert.Equal(["un", "dúzia"], vm.Cards[0].UnitOptions.Select(u => u.Value).ToArray());
         Assert.False(vm.Cards[0].IsPaper);
 
         vm.SelectTypeCommand.Execute(ComparisonType.Comprimento);
@@ -406,69 +407,62 @@ public class ComparatorViewModelTests
     }
 
     [Fact]
-    public void ToggleThemeCommand_ShouldUpdateThemeModeButtonTextAndAccessibilityLabels()
+    public void ToggleThemeCommand_ShouldCycleThroughFourThemes()
     {
         var repo = new InMemoryStateRepository();
-        repo.SaveThemeMode(AppThemeMode.Light);
+        repo.SaveThemeMode(AppThemeMode.Lavanda);
         var session = new ComparatorSession(repo);
         var vm = new ComparatorViewModel(session);
 
         var changedProperties = new List<string?>();
         vm.PropertyChanged += (_, args) => changedProperties.Add(args.PropertyName);
 
-        Assert.Equal(AppThemeMode.Light, vm.ThemeMode);
-        Assert.False(vm.IsDarkTheme);
-        Assert.Equal("Escuro", vm.ThemeButtonText);
-        Assert.Equal("Ativar tema escuro", vm.ThemeAccessibilityLabel);
-        Assert.Equal("Ativar tema escuro", vm.ThemeToggleAccessibilityLabel);
+        Assert.Equal(AppThemeMode.Lavanda, vm.ThemeMode);
+        Assert.True(vm.IsLavandaTheme);
 
         vm.ToggleThemeCommand.Execute(null);
-
-        Assert.Equal(AppThemeMode.Dark, vm.ThemeMode);
-        Assert.True(vm.IsDarkTheme);
-        Assert.Equal("Claro", vm.ThemeButtonText);
-        Assert.Equal("Ativar tema claro", vm.ThemeAccessibilityLabel);
-        Assert.Equal("Ativar tema claro", vm.ThemeToggleAccessibilityLabel);
+        Assert.Equal(AppThemeMode.LavandaLaranja, vm.ThemeMode);
+        Assert.True(vm.IsLavandaLaranjaTheme);
         Assert.Contains(nameof(ComparatorViewModel.ThemeMode), changedProperties);
-        Assert.Contains(nameof(ComparatorViewModel.IsDarkTheme), changedProperties);
-        Assert.Contains(nameof(ComparatorViewModel.ThemeButtonText), changedProperties);
-        Assert.Contains(nameof(ComparatorViewModel.ThemeAccessibilityLabel), changedProperties);
-        Assert.Contains(nameof(ComparatorViewModel.ThemeToggleAccessibilityLabel), changedProperties);
 
-        vm.ToggleThemeCommand.Execute(null);
-
-        Assert.Equal(AppThemeMode.Light, vm.ThemeMode);
-        Assert.False(vm.IsDarkTheme);
-        Assert.Equal("Escuro", vm.ThemeButtonText);
-        Assert.Equal("Ativar tema escuro", vm.ThemeAccessibilityLabel);
+        vm.SelectThemeCommand.Execute(AppThemeMode.Vivo);
+        Assert.Equal(AppThemeMode.Vivo, vm.ThemeMode);
+        Assert.True(vm.IsVivoTheme);
     }
 
     [Fact]
-    public void ToggleThemeCommand_WithMockSession_ShouldDelegateAndSyncThemeMode()
+    public void PressKeyCommand_ShouldInputPriceQtyAndAdvanceFields()
     {
-        var cards = new List<ProductInput>
-        {
-            new() { Id = 1 },
-            new() { Id = 2 }
-        };
-        var themeMode = AppThemeMode.Light;
-        var sessionMock = new Mock<IComparatorSession>();
-        sessionMock.SetupGet(s => s.Cards).Returns(() => cards.AsReadOnly());
-        sessionMock.SetupGet(s => s.ThemeMode).Returns(() => themeMode);
-        sessionMock.Setup(s => s.ToggleTheme()).Callback(() =>
-        {
-            themeMode = themeMode == AppThemeMode.Dark ? AppThemeMode.Light : AppThemeMode.Dark;
-            sessionMock.Raise(s => s.StateChanged += null, EventArgs.Empty);
-        });
+        var session = new ComparatorSession(new InMemoryStateRepository());
+        var vm = new ComparatorViewModel(session);
 
-        var vm = new ComparatorViewModel(sessionMock.Object);
-        Assert.False(vm.IsDarkTheme);
+        Assert.True(vm.IsPriceFieldActive);
+        vm.PressKeyCommand.Execute("1");
+        vm.PressKeyCommand.Execute("6");
+        vm.PressKeyCommand.Execute("9");
+        vm.PressKeyCommand.Execute("0");
+        Assert.Equal("R$ 16,90", vm.VisorPriceText);
 
-        vm.ToggleThemeCommand.Execute(null);
+        vm.PressKeyCommand.Execute("OK");
+        Assert.True(vm.IsQtyFieldActive);
 
-        sessionMock.Verify(s => s.ToggleTheme(), Times.Once);
-        Assert.True(vm.IsDarkTheme);
-        Assert.Equal(AppThemeMode.Dark, vm.ThemeMode);
+        vm.PressKeyCommand.Execute("1");
+        vm.PressKeyCommand.Execute(",");
+        vm.PressKeyCommand.Execute("5");
+        Assert.Equal("1,5 g", vm.VisorQtyText);
+    }
+
+    [Fact]
+    public void DuziaUnit_ShouldComputeExactCostPerUnit()
+    {
+        var session = new ComparatorSession(new InMemoryStateRepository());
+        session.SetType(ComparisonType.Unidade);
+        session.UpdateCard(session.Cards[0].Id, priceCents: 1200, qty: "1", unit: "dúzia");
+        session.UpdateCard(session.Cards[1].Id, priceCents: 150, qty: "1", unit: "un");
+
+        var vm = new ComparatorViewModel(session);
+        Assert.Equal("R$ 1,00/un", vm.Cards[0].PrimaryCostText);
+        Assert.True(vm.Cards[0].IsWinner);
     }
 
     private sealed class FakeViewModelUndoTimer : MaoDeVaca.Application.Abstractions.IUndoTimer

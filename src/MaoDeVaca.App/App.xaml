@@ -1,4 +1,7 @@
-﻿<Application xmlns:local="clr-namespace:MaoDeVaca.App"
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:MaoDeVaca.App"
+             xmlns:conv="clr-namespace:MaoDeVaca.App.Converters"
              x:Class="MaoDeVaca.App.App">
     <Application.Resources>
         <ResourceDictionary>
@@ -6,6 +9,35 @@
                 <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
                 <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
             </ResourceDictionary.MergedDictionaries>
+
+            <conv:InverseBoolConverter x:Key="InverseBoolConverter" />
+            <conv:EnumEqualsConverter x:Key="EnumEqualsConverter" />
+
+            <Style x:Key="KeypadNumStyle" TargetType="Button">
+                <Setter Property="HeightRequest" Value="46" />
+                <Setter Property="MinimumHeightRequest" Value="46" />
+                <Setter Property="CornerRadius" Value="14" />
+                <Setter Property="FontFamily" Value="Baloo2" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="FontSize" Value="20" />
+                <Setter Property="BackgroundColor" Value="{DynamicResource ThemeCard}" />
+                <Setter Property="TextColor" Value="{DynamicResource ThemeInk}" />
+                <Setter Property="Shadow">
+                    <Shadow Brush="{DynamicResource ThemeKeySh}" Offset="0,3" Radius="0" Opacity="1" />
+                </Setter>
+            </Style>
+
+            <Style x:Key="KeypadAltStyle" TargetType="Button" BasedOn="{StaticResource KeypadNumStyle}">
+                <Setter Property="BackgroundColor" Value="{DynamicResource ThemeKeyAlt}" />
+            </Style>
+
+            <Style x:Key="KeypadOkStyle" TargetType="Button" BasedOn="{StaticResource KeypadNumStyle}">
+                <Setter Property="BackgroundColor" Value="{DynamicResource ThemeBtn}" />
+                <Setter Property="TextColor" Value="{DynamicResource ThemeBtnInk}" />
+                <Setter Property="Shadow">
+                    <Shadow Brush="{DynamicResource ThemeBtnSh}" Offset="0,3" Radius="0" Opacity="1" />
+                </Setter>
+            </Style>
         </ResourceDictionary>
     </Application.Resources>
 </Application>

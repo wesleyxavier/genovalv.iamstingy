@@ -530,13 +530,13 @@ public class ComparatorSessionTests
         var repoMock = CreateEmptyRepositoryMock();
         repoMock.Setup(r => r.LoadComparisonType()).Returns(ComparisonType.Papel);
         repoMock.Setup(r => r.LoadPaperMode()).Returns(PaperMode.Metro);
-        repoMock.Setup(r => r.LoadThemeMode()).Returns(AppThemeMode.Dark);
+        repoMock.Setup(r => r.LoadThemeMode()).Returns(AppThemeMode.Vivo);
 
         var session = new ComparatorSession(repoMock.Object);
 
         Assert.Equal(ComparisonType.Papel, session.CurrentType);
         Assert.Equal(PaperMode.Metro, session.PaperMode);
-        Assert.Equal(AppThemeMode.Dark, session.ThemeMode);
+        Assert.Equal(AppThemeMode.Vivo, session.ThemeMode);
     }
 
     [Fact]
@@ -561,7 +561,7 @@ public class ComparatorSessionTests
         var session = new ComparatorSession(repoMock.Object);
 
         Assert.Equal(PaperMode.Camada, session.PaperMode);
-        Assert.Equal(AppThemeMode.Light, session.ThemeMode);
+        Assert.Equal(AppThemeMode.Lavanda, session.ThemeMode);
         Assert.Equal(2, session.Cards.Count);
 
         Assert.Equal(7, session.Cards[0].Id);
@@ -619,28 +619,28 @@ public class ComparatorSessionTests
     public void ToggleTheme_AndSetThemeMode_ShouldPersistAndRaiseStateChanged()
     {
         var repoMock = CreateEmptyRepositoryMock();
-        repoMock.Setup(r => r.LoadThemeMode()).Returns(AppThemeMode.Light);
+        repoMock.Setup(r => r.LoadThemeMode()).Returns(AppThemeMode.Lavanda);
         var session = new ComparatorSession(repoMock.Object);
         var stateChangedCount = 0;
         session.StateChanged += (_, _) => stateChangedCount++;
 
-        Assert.Equal(AppThemeMode.Light, session.ThemeMode);
+        Assert.Equal(AppThemeMode.Lavanda, session.ThemeMode);
 
         session.ToggleTheme();
 
-        Assert.Equal(AppThemeMode.Dark, session.ThemeMode);
+        Assert.Equal(AppThemeMode.LavandaLaranja, session.ThemeMode);
         Assert.Equal(1, stateChangedCount);
-        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.Dark), Times.Once);
+        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.LavandaLaranja), Times.Once);
 
         session.ToggleTheme();
 
-        Assert.Equal(AppThemeMode.Light, session.ThemeMode);
+        Assert.Equal(AppThemeMode.Vivo, session.ThemeMode);
         Assert.Equal(2, stateChangedCount);
-        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.Light), Times.Once);
+        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.Vivo), Times.Once);
 
-        session.SetThemeMode(AppThemeMode.Light);
+        session.SetThemeMode(AppThemeMode.Vivo);
         Assert.Equal(2, stateChangedCount);
-        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.Light), Times.Once);
+        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.Vivo), Times.Once);
     }
 
     [Fact]

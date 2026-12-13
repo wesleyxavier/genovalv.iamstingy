@@ -1,4 +1,4 @@
-schema: spec-driven
+schema: genova-workflow
 
 context: |
   Language: pt-BR

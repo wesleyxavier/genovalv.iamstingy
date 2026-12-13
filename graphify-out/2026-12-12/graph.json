@@ -19,7 +19,7 @@
       "source_file": "src",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_fix_crash_preco_v1_0_2_src",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "community": 7,
       "norm_label": "src"
     },
@@ -79,7 +79,7 @@
       "source_file": "tests",
       "source_location": null,
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_fix_crash_preco_v1_0_2_tests",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "community": 7,
       "norm_label": "tests"
     },
@@ -581,7 +581,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram",
-      "community": 62,
+      "community": 64,
       "norm_label": "mauiprogram.cs"
     },
     {
@@ -597,7 +597,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram",
-      "community": 52,
+      "community": 64,
       "norm_label": "mauiprogram"
     },
     {
@@ -613,7 +613,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_maodevaca_app_mauiprogram_createmauiapp",
-      "community": 52,
+      "community": 64,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -623,7 +623,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_mauiprogram_cs_mauiapp",
-      "community": 52,
+      "community": 64,
       "norm_label": "mauiapp"
     },
     {
@@ -669,7 +669,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication",
-      "community": 52,
+      "community": 64,
       "norm_label": "mainapplication.cs"
     },
     {
@@ -685,7 +685,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication",
-      "community": 52,
+      "community": 64,
       "norm_label": "mainapplication"
     },
     {
@@ -695,7 +695,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "mauiapplication",
-      "community": 52,
+      "community": 64,
       "norm_label": "mauiapplication"
     },
     {
@@ -711,7 +711,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_maodevaca_app_mainapplication_createmauiapp",
-      "community": 52,
+      "community": 64,
       "norm_label": ".createmauiapp()"
     },
     {
@@ -721,7 +721,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_app_platforms_android_mainapplication_cs_mauiapp",
-      "community": 52,
+      "community": 64,
       "norm_label": "mauiapp"
     },
     {
@@ -1417,7 +1417,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_istaterepository_maodevaca_application_abstractions_istaterepository_savethememode",
-      "community": 56,
+      "community": 21,
       "norm_label": ".savethememode()"
     },
     {
@@ -1427,7 +1427,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer",
-      "community": 41,
+      "community": 25,
       "norm_label": "iundotimer.cs"
     },
     {
@@ -1443,7 +1443,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer",
-      "community": 41,
+      "community": 25,
       "norm_label": "iundotimer"
     },
     {
@@ -1459,7 +1459,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer_schedule",
-      "community": 41,
+      "community": 25,
       "norm_label": ".schedule()"
     },
     {
@@ -1469,7 +1469,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_cs_timespan",
-      "community": 41,
+      "community": 25,
       "norm_label": "timespan"
     },
     {
@@ -1479,7 +1479,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_cs_action",
-      "community": 41,
+      "community": 25,
       "norm_label": "action"
     },
     {
@@ -1495,7 +1495,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_application_abstractions_iundotimer_maodevaca_application_abstractions_iundotimer_cancel",
-      "community": 41,
+      "community": 25,
       "norm_label": ".cancel()"
     },
     {
@@ -2101,7 +2101,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants",
-      "community": 63,
+      "community": 70,
       "norm_label": "comparisonconstants.cs"
     },
     {
@@ -2116,7 +2116,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:f3bb7428d155c2fa",
-      "community": 63,
+      "community": 70,
       "norm_label": "maodevaca.domain"
     },
     {
@@ -2132,7 +2132,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_maodevaca_domain_comparisonconstants",
-      "community": 63,
+      "community": 70,
       "norm_label": "comparisonconstants"
     },
     {
@@ -2142,7 +2142,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_cs_int",
-      "community": 63,
+      "community": 70,
       "norm_label": "int"
     },
     {
@@ -2152,7 +2152,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisonconstants_cs_decimal",
-      "community": 63,
+      "community": 70,
       "norm_label": "decimal"
     },
     {
@@ -2162,7 +2162,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog",
-      "community": 21,
+      "community": 70,
       "norm_label": "comparisontypecatalog.cs"
     },
     {
@@ -2178,7 +2178,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparisontypecatalog_maodevaca_domain_unitoption",
-      "community": 21,
+      "community": 70,
       "norm_label": "unitoption"
     },
     {
@@ -2359,7 +2359,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels",
-      "community": 85,
+      "community": 42,
       "norm_label": "costmodels.cs"
     },
     {
@@ -2375,7 +2375,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_costline",
-      "community": 85,
+      "community": 20,
       "norm_label": "costline"
     },
     {
@@ -2407,7 +2407,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_cardresult",
-      "community": 85,
+      "community": 37,
       "norm_label": "cardresult"
     },
     {
@@ -2423,7 +2423,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costmodels_maodevaca_domain_comparison_comparisonresult",
-      "community": 85,
+      "community": 66,
       "norm_label": "comparisonresult"
     },
     {
@@ -2449,7 +2449,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_comparison_costruleregistry",
-      "community": 5,
+      "community": 63,
       "norm_label": "costruleregistry.cs"
     },
     {
@@ -2819,7 +2819,7 @@
       },
       "_origin": "ast",
       "id": "csharp_namespace:8ad34920f721a0ac",
-      "community": 5,
+      "community": 63,
       "norm_label": "maodevaca.domain.enums"
     },
     {
@@ -2845,7 +2845,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus",
-      "community": 5,
+      "community": 63,
       "norm_label": "cardstatus.cs"
     },
     {
@@ -2861,7 +2861,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_domain_enums_cardstatus_maodevaca_domain_enums_cardstatus",
-      "community": 5,
+      "community": 63,
       "norm_label": "cardstatus"
     },
     {
@@ -4445,7 +4445,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_comparatorviewmodel_maodevaca_presentation_viewmodels_comparatorviewmodel_findcardresult",
-      "community": 85,
+      "community": 66,
       "norm_label": ".findcardresult()"
     },
     {
@@ -4559,7 +4559,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel",
-      "community": 37,
+      "community": 41,
       "norm_label": "productcardviewmodel"
     },
     {
@@ -4569,7 +4569,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_action",
-      "community": 37,
+      "community": 41,
       "norm_label": "action"
     },
     {
@@ -4579,7 +4579,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_int",
-      "community": 37,
+      "community": 41,
       "norm_label": "int"
     },
     {
@@ -4589,7 +4589,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_bool",
-      "community": 37,
+      "community": 41,
       "norm_label": "bool"
     },
     {
@@ -4599,7 +4599,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_string",
-      "community": 37,
+      "community": 41,
       "norm_label": "string"
     },
     {
@@ -4609,7 +4609,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_observablecollection",
-      "community": 37,
+      "community": 41,
       "norm_label": "observablecollection"
     },
     {
@@ -4657,7 +4657,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_onindexchanged",
-      "community": 37,
+      "community": 41,
       "norm_label": ".onindexchanged()"
     },
     {
@@ -4673,7 +4673,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_remove",
-      "community": 37,
+      "community": 41,
       "norm_label": ".remove()"
     },
     {
@@ -4683,7 +4683,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_cs_relaycommand",
-      "community": 37,
+      "community": 41,
       "norm_label": "relaycommand"
     },
     {
@@ -4699,7 +4699,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_selectunit",
-      "community": 37,
+      "community": 41,
       "norm_label": ".selectunit()"
     },
     {
@@ -4715,7 +4715,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_setlayers",
-      "community": 37,
+      "community": 41,
       "norm_label": ".setlayers()"
     },
     {
@@ -4731,7 +4731,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_setsimples",
-      "community": 37,
+      "community": 41,
       "norm_label": ".setsimples()"
     },
     {
@@ -4747,7 +4747,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_productcardviewmodel_maodevaca_presentation_viewmodels_productcardviewmodel_setdupla",
-      "community": 37,
+      "community": 41,
       "norm_label": ".setdupla()"
     },
     {
@@ -4757,7 +4757,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel",
-      "community": 37,
+      "community": 77,
       "norm_label": "unitoptionviewmodel.cs"
     },
     {
@@ -4773,7 +4773,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_maodevaca_presentation_viewmodels_unitoptionviewmodel",
-      "community": 37,
+      "community": 77,
       "norm_label": "unitoptionviewmodel"
     },
     {
@@ -4783,7 +4783,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_action",
-      "community": 37,
+      "community": 77,
       "norm_label": "action"
     },
     {
@@ -4793,7 +4793,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_int",
-      "community": 37,
+      "community": 77,
       "norm_label": "int"
     },
     {
@@ -4803,7 +4803,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_bool",
-      "community": 37,
+      "community": 77,
       "norm_label": "bool"
     },
     {
@@ -4819,7 +4819,7 @@
       },
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_maodevaca_presentation_viewmodels_unitoptionviewmodel_select",
-      "community": 37,
+      "community": 77,
       "norm_label": ".select()"
     },
     {
@@ -4829,7 +4829,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_maodevaca_presentation_viewmodels_unitoptionviewmodel_cs_relaycommand",
-      "community": 37,
+      "community": 77,
       "norm_label": "relaycommand"
     },
     {
@@ -6216,7 +6216,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer",
-      "community": 41,
+      "community": 25,
       "norm_label": "fakeundotimer"
     },
     {
@@ -6226,7 +6226,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_cs_timespan",
-      "community": 41,
+      "community": 25,
       "norm_label": "timespan"
     },
     {
@@ -6236,7 +6236,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_cs_action",
-      "community": 41,
+      "community": 25,
       "norm_label": "action"
     },
     {
@@ -6252,7 +6252,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer_schedule",
-      "community": 41,
+      "community": 25,
       "norm_label": ".schedule()"
     },
     {
@@ -6268,7 +6268,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_application_comparatorsessiontests_maodevaca_unittests_application_fakeundotimer_cancel",
-      "community": 41,
+      "community": 25,
       "norm_label": ".cancel()"
     },
     {
@@ -6741,7 +6741,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests",
-      "community": 63,
+      "community": 70,
       "norm_label": "comparisontypecatalogtests.cs"
     },
     {
@@ -6757,7 +6757,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_maodevaca_unittests_domain_comparisontypecatalogtests",
-      "community": 21,
+      "community": 84,
       "norm_label": "comparisontypecatalogtests"
     },
     {
@@ -6773,7 +6773,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_maodevaca_unittests_domain_comparisontypecatalogtests_all_shouldexposefivetypesinfixedorder",
-      "community": 21,
+      "community": 84,
       "norm_label": ".all_shouldexposefivetypesinfixedorder()"
     },
     {
@@ -6783,7 +6783,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_cs_fact",
-      "community": 21,
+      "community": 84,
       "norm_label": "fact"
     },
     {
@@ -6799,7 +6799,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_maodevaca_unittests_domain_comparisontypecatalogtests_get_shouldreturnexpectedlabeldefaultunitandunitoptions",
-      "community": 21,
+      "community": 84,
       "norm_label": ".get_shouldreturnexpectedlabeldefaultunitandunitoptions()"
     },
     {
@@ -6809,7 +6809,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_cs_theory",
-      "community": 21,
+      "community": 84,
       "norm_label": "theory"
     },
     {
@@ -6819,7 +6819,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_cs_inlinedata",
-      "community": 21,
+      "community": 84,
       "norm_label": "inlinedata"
     },
     {
@@ -6835,7 +6835,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_domain_comparisontypecatalogtests_maodevaca_unittests_domain_comparisontypecatalogtests_get_invalidcomparisontype_shouldthrowargumentoutofrangeexception",
-      "community": 21,
+      "community": 84,
       "norm_label": ".get_invalidcomparisontype_shouldthrowargumentoutofrangeexception()"
     },
     {
@@ -8634,7 +8634,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer",
-      "community": 41,
+      "community": 25,
       "norm_label": "fakeviewmodelundotimer"
     },
     {
@@ -8644,7 +8644,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_action",
-      "community": 41,
+      "community": 25,
       "norm_label": "action"
     },
     {
@@ -8660,7 +8660,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_schedule",
-      "community": 41,
+      "community": 25,
       "norm_label": ".schedule()"
     },
     {
@@ -8670,7 +8670,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_cs_timespan",
-      "community": 41,
+      "community": 25,
       "norm_label": "timespan"
     },
     {
@@ -8686,7 +8686,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_cancel",
-      "community": 41,
+      "community": 25,
       "norm_label": ".cancel()"
     },
     {
@@ -8702,7 +8702,7 @@
       },
       "_origin": "ast",
       "id": "tests_maodevaca_unittests_presentation_comparatorviewmodeltests_maodevaca_unittests_presentation_fakeviewmodelundotimer_triggerelapsed",
-      "community": 41,
+      "community": 25,
       "norm_label": ".triggerelapsed()"
     },
     {
@@ -11976,281 +11976,281 @@
     {
       "label": "design.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design",
+      "community": 52,
       "norm_label": "design.md"
     },
     {
       "label": "Design",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "community": 52,
       "norm_label": "design"
     },
     {
       "label": "Context",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_context",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_context",
+      "community": 52,
       "norm_label": "context"
     },
     {
       "label": "Goals / Non-Goals",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_goals_non_goals",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_goals_non_goals",
+      "community": 52,
       "norm_label": "goals / non-goals"
     },
     {
       "label": "Decisions",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_decisions",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_decisions",
+      "community": 52,
       "norm_label": "decisions"
     },
     {
       "label": "Evid\u00eancia",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_evid\u00eancia",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_evid\u00eancia",
+      "community": 52,
       "norm_label": "evidencia"
     },
     {
       "label": "Risks / Trade-offs",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L48",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_risks_trade_offs",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_risks_trade_offs",
+      "community": 52,
       "norm_label": "risks / trade-offs"
     },
     {
       "label": "Migration Plan",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L54",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_migration_plan",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_migration_plan",
+      "community": 52,
       "norm_label": "migration plan"
     },
     {
       "label": "proposal.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal",
-      "community": 83,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal",
+      "community": 65,
       "norm_label": "proposal.md"
     },
     {
       "label": "Proposal",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
-      "community": 83,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "community": 65,
       "norm_label": "proposal"
     },
     {
       "label": "Why",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_why",
-      "community": 83,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_why",
+      "community": 65,
       "norm_label": "why"
     },
     {
       "label": "What Changes",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_what_changes",
-      "community": 83,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_what_changes",
+      "community": 65,
       "norm_label": "what changes"
     },
     {
       "label": "Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L16",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
-      "community": 83,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
+      "community": 65,
       "norm_label": "capabilities"
     },
     {
       "label": "New Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L18",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_new_capabilities",
-      "community": 83,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_new_capabilities",
+      "community": 65,
       "norm_label": "new capabilities"
     },
     {
       "label": "Modified Capabilities",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L22",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_modified_capabilities",
-      "community": 83,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_modified_capabilities",
+      "community": 65,
       "norm_label": "modified capabilities"
     },
     {
       "label": "Impact",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L26",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_impact",
-      "community": 83,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_impact",
+      "community": 65,
       "norm_label": "impact"
     },
     {
       "label": "spec.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec",
-      "community": 86,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec",
+      "community": 85,
       "norm_label": "spec.md"
     },
     {
       "label": "ADDED Requirements",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_added_requirements",
-      "community": 86,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_added_requirements",
+      "community": 85,
       "norm_label": "added requirements"
     },
     {
       "label": "Requirement: Digita\u00e7\u00e3o est\u00e1vel nos campos num\u00e9ricos",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
-      "community": 86,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
+      "community": 85,
       "norm_label": "requirement: digitacao estavel nos campos numericos"
     },
     {
       "label": "Scenario: Pre\u00e7o digitado pelo teclado num\u00e9rico",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_scenario_pre\u00e7o_digitado_pelo_teclado_num\u00e9rico",
-      "community": 86,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_scenario_pre\u00e7o_digitado_pelo_teclado_num\u00e9rico",
+      "community": 85,
       "norm_label": "scenario: preco digitado pelo teclado numerico"
     },
     {
       "label": "tasks.md",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks",
-      "community": 84,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks",
+      "community": 83,
       "norm_label": "tasks.md"
     },
     {
       "label": "Tasks",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
-      "community": 84,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "community": 83,
       "norm_label": "tasks"
     },
     {
       "label": "0. Branch",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_0_branch",
-      "community": 84,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_0_branch",
+      "community": 83,
       "norm_label": "0. branch"
     },
     {
       "label": "1. Corre\u00e7\u00e3o do crash",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_1_corre\u00e7\u00e3o_do_crash",
-      "community": 84,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_1_corre\u00e7\u00e3o_do_crash",
+      "community": 83,
       "norm_label": "1. correcao do crash"
     },
     {
       "label": "2. Su\u00edte E2E",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L16",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_2_su\u00edte_e2e",
-      "community": 84,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_2_su\u00edte_e2e",
+      "community": 83,
       "norm_label": "2. suite e2e"
     },
     {
       "label": "3. Vers\u00e3o 1.0.2",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_3_vers\u00e3o_1_0_2",
-      "community": 84,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_3_vers\u00e3o_1_0_2",
+      "community": 83,
       "norm_label": "3. versao 1.0.2"
     },
     {
       "label": "4. Pr\u00e9-PR e PR",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_4_pr\u00e9_pr_e_pr",
-      "community": 84,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_4_pr\u00e9_pr_e_pr",
+      "community": 83,
       "norm_label": "4. pre-pr e pr"
     },
     {
       "label": "Workflow follow-up",
       "file_type": "document",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L36",
       "_origin": "ast",
-      "id": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_workflow_follow_up",
-      "community": 84,
+      "id": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_workflow_follow_up",
+      "community": 83,
       "norm_label": "workflow follow-up"
     },
     {
@@ -12794,6 +12794,26 @@
       "norm_label": "scenario: apenas um cartao completo ou um cartao incompleto entre tres"
     },
     {
+      "label": "Requirement: Digita\u00e7\u00e3o est\u00e1vel nos campos num\u00e9ricos",
+      "file_type": "document",
+      "source_file": "openspec/specs/price-comparison-ranking/spec.md",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "openspec_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
+      "community": 29,
+      "norm_label": "requirement: digitacao estavel nos campos numericos"
+    },
+    {
+      "label": "Scenario: Pre\u00e7o digitado pelo teclado num\u00e9rico",
+      "file_type": "document",
+      "source_file": "openspec/specs/price-comparison-ranking/spec.md",
+      "source_location": "L41",
+      "_origin": "ast",
+      "id": "openspec_specs_price_comparison_ranking_spec_scenario_pre\u00e7o_digitado_pelo_teclado_num\u00e9rico",
+      "community": 29,
+      "norm_label": "scenario: preco digitado pelo teclado numerico"
+    },
+    {
       "label": "spec.md",
       "file_type": "document",
       "source_file": "openspec/specs/toilet-paper-comparison/spec.md",
@@ -12891,7 +12911,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_fix_crash_preco_v1_0_2_src",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_src",
       "confidence_score": 1.0
     },
     {
@@ -12900,7 +12920,7 @@
       "source_file": "MaoDeVaca.sln",
       "weight": 1.0,
       "source": "maodevaca",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_worktrees_fix_crash_preco_v1_0_2_tests",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovalv_iamstingy_tests",
       "confidence_score": 1.0
     },
     {
@@ -32277,241 +32297,241 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_design",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_context",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_context",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L19",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_decisions",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_decisions",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L30",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_evid\u00eancia",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_evid\u00eancia",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L9",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_goals_non_goals",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_goals_non_goals",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L54",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_migration_plan",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_migration_plan",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/design.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/design.md",
       "source_location": "L48",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_design",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_design_risks_trade_offs",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_design",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_design_risks_trade_offs",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L16",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L26",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_impact",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_impact",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L9",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_what_changes",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_what_changes",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_why",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_why",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L22",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_modified_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_modified_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/proposal.md",
       "source_location": "L18",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_proposal_new_capabilities",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_proposal_new_capabilities",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_added_requirements",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_added_requirements",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_added_requirements",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/specs/price-comparison-ranking/spec.md",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_scenario_pre\u00e7o_digitado_pelo_teclado_num\u00e9rico",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_specs_price_comparison_ranking_spec_scenario_pre\u00e7o_digitado_pelo_teclado_num\u00e9rico",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L5",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_0_branch",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_0_branch",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L9",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_1_corre\u00e7\u00e3o_do_crash",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_1_corre\u00e7\u00e3o_do_crash",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L16",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_2_su\u00edte_e2e",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_2_su\u00edte_e2e",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L23",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_3_vers\u00e3o_1_0_2",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_3_vers\u00e3o_1_0_2",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L30",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_4_pr\u00e9_pr_e_pr",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_4_pr\u00e9_pr_e_pr",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-12-c20261212085343-fix-crash-preco-v1-0-2/tasks.md",
       "source_location": "L36",
       "weight": 1.0,
-      "source": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
-      "target": "openspec_changes_c20261212085343_fix_crash_preco_v1_0_2_tasks_workflow_follow_up",
+      "source": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_12_c20261212085343_fix_crash_preco_v1_0_2_tasks_workflow_follow_up",
       "confidence_score": 1.0
     },
     {
@@ -32938,6 +32958,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/specs/price-comparison-ranking/spec.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "openspec_specs_price_comparison_ranking_spec_requirements",
+      "target": "openspec_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/price-comparison-ranking/spec.md",
       "source_location": "L9",
       "weight": 1.0,
       "source": "openspec_specs_price_comparison_ranking_spec_requirements",
@@ -33002,6 +33032,16 @@
       "weight": 1.0,
       "source": "openspec_specs_price_comparison_ranking_spec_requirement_cart\u00f5es_incompletos_fora_do_ranking_e_verifica\u00e7\u00e3o_de_compatibilidade",
       "target": "openspec_specs_price_comparison_ranking_spec_scenario_apenas_um_cart\u00e3o_completo_ou_um_cart\u00e3o_incompleto_entre_tr\u00eas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/price-comparison-ranking/spec.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "openspec_specs_price_comparison_ranking_spec_requirement_digita\u00e7\u00e3o_est\u00e1vel_nos_campos_num\u00e9ricos",
+      "target": "openspec_specs_price_comparison_ranking_spec_scenario_pre\u00e7o_digitado_pelo_teclado_num\u00e9rico",
       "confidence_score": 1.0
     },
     {
@@ -33086,5 +33126,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "474bdd8846b30ff14d25417e1ac181fdf3448736"
+  "built_at_commit": "f6cc552584a890508220505c0ced5ecde7628a41"
 }

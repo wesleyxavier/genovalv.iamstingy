@@ -16,6 +16,8 @@ public static class MauiProgram
             {
                 fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                 fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
+                fonts.AddFont("Baloo2.ttf", "Baloo2");
+                fonts.AddFont("Nunito.ttf", "Nunito");
             });
 
         var databasePath = Path.Combine(FileSystem.AppDataDirectory, "maodevaca.db3");

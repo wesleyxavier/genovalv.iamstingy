@@ -1,9 +1,7 @@
-using OpenQA.Selenium.Appium;
-
 namespace MaoDeVaca.E2ETests;
 
 /// <summary>
-/// Testes E2E do UC05 (Limpar tudo e desfazer) executados no Android via Appium.
+/// Testes E2E de Limpar tudo com confirmação modal e Toast Desfazer (5 s).
 /// </summary>
 public sealed class ClearAndUndoE2ETests : IClassFixture<AppiumSessionFixture>
 {
@@ -15,71 +13,46 @@ public sealed class ClearAndUndoE2ETests : IClassFixture<AppiumSessionFixture>
         _fixture.ResetApp();
     }
 
-    private AppiumElement FindOrScroll(string accessibilityId)
-        => _fixture.IsDisplayed(accessibilityId)
-            ? _fixture.WaitForAccessibilityId(accessibilityId)
-            : _fixture.ScrollToAccessibilityId(accessibilityId);
-
     [Fact]
-    public void ClearAllAndUndo_ShouldResetToTwoEmptyCardsShowSnackbarAndRestoreThreeCards()
+    public void ClearAllAndUndo_ShouldConfirmModalShowToastAndRestoreCards()
     {
         _fixture.RestartApp();
 
-        _fixture.WaitForAccessibilityId("AddProductButton").Click();
-        Assert.Equal("Produto C", FindOrScroll("CardLabel_2").Text);
+        _fixture.WaitForAccessibilityId("AddCardButton").Click();
+        Assert.Equal("Produto C", _fixture.WaitForAccessibilityId("CardLabel_2").Text);
 
-        var priceA = FindOrScroll("PriceEntry_0");
-        priceA.SendKeys("833");
-
-        var qtyA = FindOrScroll("QtyEntry_0");
-        qtyA.SendKeys("700");
-
-        var priceB = FindOrScroll("PriceEntry_1");
-        priceB.SendKeys("1500");
-
-        var qtyB = FindOrScroll("QtyEntry_1");
-        qtyB.SendKeys("1");
-        FindOrScroll("UnitChip_1_kg").Click();
-
-        var priceC = FindOrScroll("PriceEntry_2");
-        priceC.SendKeys("950");
-
-        var qtyC = FindOrScroll("QtyEntry_2");
-        qtyC.SendKeys("500");
+        _fixture.WaitForAccessibilityId("PrevCardButton").Click();
+        _fixture.WaitForAccessibilityId("PrevCardButton").Click();
+        _fixture.TypeWithKeypad("833");
+        _fixture.TapKey("KeyOk");
+        _fixture.TypeWithKeypad("700");
 
         _fixture.WaitForAccessibilityId("ClearAllButton").Click();
+        _fixture.WaitForAccessibilityId("ConfirmClearButton").Click();
 
         _fixture.WaitUntilAbsent("CardLabel_2");
-        Assert.Equal("Produto A", _fixture.WaitForAccessibilityId("CardLabel_0").Text);
-        Assert.Equal("Produto B", _fixture.WaitForAccessibilityId("CardLabel_1").Text);
-        Assert.NotEqual("8,33", _fixture.WaitForAccessibilityId("PriceEntry_0").Text);
-        Assert.True(_fixture.WaitForAccessibilityId("CardHint_0").Displayed);
+        Assert.Equal("R$ 0,00", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
+        Assert.Equal("Tudo limpo", _fixture.WaitForAccessibilityId("UndoSnackbarLabel").Text);
 
-        Assert.True(_fixture.WaitForAccessibilityId("UndoSnackbar").Displayed);
-        Assert.Equal("Cartões limpos", _fixture.WaitForAccessibilityId("UndoSnackbarLabel").Text);
-        var undoButton = _fixture.WaitForAccessibilityId("UndoClearButton");
-        Assert.True(undoButton.Displayed);
+        _fixture.WaitForAccessibilityId("UndoButton").Click();
+        _fixture.WaitUntilAbsent("UndoButton");
 
-        undoButton.Click();
-
-        _fixture.WaitUntilAbsent("UndoSnackbar");
-        Assert.Equal("Produto C", FindOrScroll("CardLabel_2").Text);
-        Assert.Equal("8,33", FindOrScroll("PriceEntry_0").Text);
-        Assert.Equal("1º", FindOrScroll("CardPosition_0").Text);
+        Assert.Equal("Produto C", _fixture.WaitForAccessibilityId("CardLabel_2").Text);
+        Assert.Equal("R$ 8,33", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
     }
 
     [Fact]
-    public void ClearAll_WithoutUndo_ShouldAutoDismissSnackbarAfterFiveSeconds()
+    public void ClearAll_WithoutUndo_ShouldAutoDismissToastAfterFiveSeconds()
     {
         _fixture.RestartApp();
 
-        var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.SendKeys("590");
+        _fixture.TypeWithKeypad("590");
 
         _fixture.WaitForAccessibilityId("ClearAllButton").Click();
+        _fixture.WaitForAccessibilityId("ConfirmClearButton").Click();
 
-        Assert.True(_fixture.WaitForAccessibilityId("UndoSnackbar").Displayed);
-        _fixture.WaitUntilAbsent("UndoSnackbar", TimeSpan.FromSeconds(8));
-        Assert.NotEqual("5,90", _fixture.WaitForAccessibilityId("PriceEntry_0").Text);
+        Assert.True(_fixture.WaitForAccessibilityId("UndoButton").Displayed);
+        _fixture.WaitUntilAbsent("UndoButton", TimeSpan.FromSeconds(8));
+        Assert.Equal("R$ 0,00", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
     }
 }

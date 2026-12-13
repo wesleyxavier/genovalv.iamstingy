@@ -32,7 +32,7 @@ public sealed class ComparatorSession : IComparatorSession
 
     public PaperMode PaperMode { get; private set; } = PaperMode.Camada;
 
-    public AppThemeMode ThemeMode { get; private set; } = AppThemeMode.Light;
+    public AppThemeMode ThemeMode { get; private set; } = AppThemeMode.Lavanda;
 
     public IReadOnlyList<ProductInput> Cards => _cards.AsReadOnly();
 
@@ -58,7 +58,7 @@ public sealed class ComparatorSession : IComparatorSession
         PaperMode = loadedPaperMode == PaperMode.Metro ? PaperMode.Metro : PaperMode.Camada;
 
         var loadedThemeMode = _stateRepository.LoadThemeMode();
-        ThemeMode = Enum.IsDefined(loadedThemeMode) ? loadedThemeMode : AppThemeMode.Light;
+        ThemeMode = NormalizeThemeMode(loadedThemeMode);
 
         var metadata = ComparisonTypeCatalog.Get(CurrentType);
         var defaultUnit = metadata.DefaultUnit;
@@ -147,6 +147,21 @@ public sealed class ComparatorSession : IComparatorSession
         return true;
     }
 
+    public bool RemoveIncompleteCards()
+    {
+        var complete = _cards.Where(c => CostRuleRegistry.Get(CurrentType).IsComplete(c)).ToList();
+        if (complete.Count < ComparisonConstants.MinCards || complete.Count == _cards.Count)
+        {
+            return false;
+        }
+
+        _cards.Clear();
+        _cards.AddRange(complete);
+        _stateRepository.SaveCards([.. _cards]);
+        RecalculateAndNotify();
+        return true;
+    }
+
     public void SetType(ComparisonType type)
     {
         if (type == CurrentType)
@@ -189,13 +204,19 @@ public sealed class ComparatorSession : IComparatorSession
 
     public void ToggleTheme()
     {
-        var next = ThemeMode == AppThemeMode.Dark ? AppThemeMode.Light : AppThemeMode.Dark;
+        var next = ThemeMode switch
+        {
+            AppThemeMode.Lavanda => AppThemeMode.LavandaLaranja,
+            AppThemeMode.LavandaLaranja => AppThemeMode.Vivo,
+            AppThemeMode.Vivo => AppThemeMode.Terracota,
+            _ => AppThemeMode.Lavanda
+        };
         SetThemeMode(next);
     }
 
     public void SetThemeMode(AppThemeMode mode)
     {
-        var normalized = Enum.IsDefined(mode) ? mode : AppThemeMode.Light;
+        var normalized = NormalizeThemeMode(mode);
         if (normalized == ThemeMode)
         {
             return;
@@ -205,6 +226,11 @@ public sealed class ComparatorSession : IComparatorSession
         _stateRepository.SaveThemeMode(ThemeMode);
         StateChanged?.Invoke(this, EventArgs.Empty);
     }
+
+    private static AppThemeMode NormalizeThemeMode(AppThemeMode mode)
+        => mode is AppThemeMode.Lavanda or AppThemeMode.LavandaLaranja or AppThemeMode.Vivo or AppThemeMode.Terracota
+            ? mode
+            : AppThemeMode.Lavanda;
 
     public void UpdateCard(
         int id,

@@ -22,7 +22,7 @@ public static class CostRuleRegistry
                 subSuffix: "/100ml"),
             [ComparisonType.Unidade] = new MeasureCostRule(
                 ComparisonType.Unidade,
-                [new("un", 1m)],
+                [new("un", 1m), new("dúzia", 1m, 12m)],
                 "/un"),
             [ComparisonType.Comprimento] = new MeasureCostRule(
                 ComparisonType.Comprimento,

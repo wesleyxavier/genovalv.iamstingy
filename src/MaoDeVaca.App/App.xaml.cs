@@ -1,4 +1,4 @@
-﻿using MaoDeVaca.Application.Sessions;
+using MaoDeVaca.Application.Sessions;
 using MaoDeVaca.Domain.Enums;
 
 namespace MaoDeVaca.App;
@@ -36,11 +36,7 @@ public partial class App : Microsoft.Maui.Controls.Application
 
     private void ApplyTheme(AppThemeMode mode)
     {
-        UserAppTheme = mode switch
-        {
-            AppThemeMode.Dark => AppTheme.Dark,
-            AppThemeMode.Light => AppTheme.Light,
-            _ => AppTheme.Unspecified
-        };
+        UserAppTheme = AppTheme.Light;
+        Themes.ThemePalette.ApplyToResources(Resources, mode);
     }
 }

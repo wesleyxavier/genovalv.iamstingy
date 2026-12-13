@@ -3,307 +3,128 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:vm="clr-namespace:MaoDeVaca.Presentation.ViewModels;assembly=MaoDeVaca.Presentation"
              x:Class="MaoDeVaca.App.Views.ProductCardView"
-             x:DataType="vm:ProductCardViewModel">
-    <Border Padding="16"
-            StrokeThickness="1"
-            Stroke="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
-            BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceLight}, Dark={StaticResource SurfaceDark}}"
-            StrokeShape="RoundRectangle 12">
-        <Border.Triggers>
-            <DataTrigger TargetType="Border"
-                         Binding="{Binding IsWinnerOrTie}"
-                         Value="True">
-                <Setter Property="StrokeThickness" Value="2" />
-                <Setter Property="Stroke"
-                        Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
-            </DataTrigger>
-        </Border.Triggers>
-        <VerticalStackLayout Spacing="10">
-            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="10">
-                <Border Grid.Column="0"
-                        Padding="8,4"
-                        StrokeThickness="0"
-                        BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource BackgroundDark}}"
-                        StrokeShape="RoundRectangle 8"
-                        VerticalOptions="Center">
-                    <Border.Triggers>
-                        <DataTrigger TargetType="Border"
-                                     Binding="{Binding IsWinnerOrTie}"
-                                     Value="True">
-                            <Setter Property="BackgroundColor"
-                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
-                        </DataTrigger>
-                    </Border.Triggers>
-                    <Label Text="{Binding PositionText}"
-                           AutomationId="{Binding CardPositionAutomationId}"
-                           FontSize="14"
+             x:DataType="vm:ProductCardViewModel"
+             WidthRequest="116">
+    <Grid RowDefinitions="Auto" Padding="0,0,0,4">
+        <!-- Sombra inferior 4px (fiel ao box-shadow: 0 4px 0) -->
+        <Border x:Name="ShadowLayer"
+                StrokeThickness="0"
+                BackgroundColor="{DynamicResource ThemeLine3}"
+                Margin="0,4,0,-4">
+            <Border.StrokeShape>
+                <RoundRectangle CornerRadius="18" />
+            </Border.StrokeShape>
+            <Border.Triggers>
+                <DataTrigger TargetType="Border" Binding="{Binding ShowWinVisual}" Value="True">
+                    <Setter Property="BackgroundColor" Value="{DynamicResource ThemeWinSh}" />
+                </DataTrigger>
+            </Border.Triggers>
+        </Border>
+
+        <!-- Corpo do Cartão -->
+        <Border x:Name="CardBody"
+                Padding="9,7"
+                StrokeThickness="3"
+                Stroke="{DynamicResource ThemeLine}"
+                BackgroundColor="{DynamicResource ThemeCard}">
+            <Border.StrokeShape>
+                <RoundRectangle CornerRadius="18" />
+            </Border.StrokeShape>
+            <Border.Triggers>
+                <DataTrigger TargetType="Border" Binding="{Binding IsActiveCard}" Value="True">
+                    <Setter Property="Stroke" Value="{DynamicResource ThemeInk}" />
+                </DataTrigger>
+                <DataTrigger TargetType="Border" Binding="{Binding ShowWinVisual}" Value="True">
+                    <Setter Property="Stroke" Value="{DynamicResource ThemeWin}" />
+                    <Setter Property="BackgroundColor" Value="{DynamicResource ThemeWinBg}" />
+                </DataTrigger>
+            </Border.Triggers>
+            <Border.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnCardTapped" />
+            </Border.GestureRecognizers>
+
+            <VerticalStackLayout Spacing="0">
+                <!-- Linha 1: Nome + Coroa SVG -->
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="4">
+                    <Label Grid.Column="0"
+                           Text="{Binding ShortName}"
+                           AutomationId="{Binding CardLabelAutomationId}"
+                           FontFamily="Baloo2"
                            FontAttributes="Bold"
-                           HorizontalTextAlignment="Center"
-                           MinimumWidthRequest="20"
-                           TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
-                        <Label.Triggers>
-                            <DataTrigger TargetType="Label"
-                                         Binding="{Binding IsWinnerOrTie}"
-                                         Value="True">
-                                <Setter Property="TextColor"
-                                        Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
-                            </DataTrigger>
-                        </Label.Triggers>
-                    </Label>
-                </Border>
-                <Label Grid.Column="1"
-                       Text="{Binding Label}"
-                       AutomationId="{Binding CardLabelAutomationId}"
-                       FontSize="18"
-                       FontAttributes="Bold"
-                       TextColor="{AppThemeBinding Light={StaticResource Gray900}, Dark={StaticResource White}}"
-                       VerticalOptions="Center" />
-                <Button Grid.Column="2"
-                        Text="Remover"
-                        AutomationId="{Binding RemoveButtonAutomationId}"
-                        IsVisible="{Binding CanRemove}"
-                        Command="{Binding RemoveCommand}"
-                        BackgroundColor="{StaticResource Danger}"
-                        TextColor="White"
-                        CornerRadius="8"
-                        Padding="12,6"
-                        FontSize="13"
-                        MinimumHeightRequest="36" />
-            </Grid>
-
-            <VerticalStackLayout Spacing="4">
-                <Label Text="Preço (R$)"
-                       FontSize="12"
-                       TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
-                <Border Padding="10,2"
-                        StrokeThickness="1"
-                        Stroke="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
-                        BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}"
-                        StrokeShape="RoundRectangle 8">
-                    <Entry Text="{Binding PriceText, Mode=TwoWay}"
-                           TextChanged="OnPriceTextChanged"
-                           AutomationId="{Binding PriceAutomationId}"
-                           Placeholder="0,00"
-                           Keyboard="Numeric"
-                           FontSize="16" />
-                </Border>
-            </VerticalStackLayout>
-
-            <VerticalStackLayout Spacing="4"
-                                 IsVisible="{Binding ShowQuantityInput}">
-                <Label Text="Quantidade"
-                       FontSize="12"
-                       TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
-                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
-                    <Border Grid.Column="0"
-                            Padding="10,2"
-                            StrokeThickness="1"
-                            Stroke="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
-                            BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}"
-                            StrokeShape="RoundRectangle 8">
-                        <Entry Text="{Binding Qty, Mode=TwoWay}"
-                               AutomationId="{Binding QtyAutomationId}"
-                               Placeholder="0"
-                               Keyboard="Numeric"
-                               FontSize="16" />
-                    </Border>
-                    <HorizontalStackLayout Grid.Column="1"
-                                           Spacing="6"
-                                           IsVisible="{Binding ShowUnitSelector}"
-                                           BindableLayout.ItemsSource="{Binding UnitOptions}">
-                        <BindableLayout.ItemTemplate>
-                            <DataTemplate x:DataType="vm:UnitOptionViewModel">
-                                <Button Text="{Binding Label}"
-                                        AutomationId="{Binding AutomationId}"
-                                        Command="{Binding SelectCommand}"
-                                        Padding="12,0"
-                                        CornerRadius="8"
-                                        FontSize="14"
-                                        HeightRequest="44"
-                                        MinimumHeightRequest="44"
-                                        MinimumWidthRequest="44"
-                                        BorderWidth="1"
-                                        BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
-                                        BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource BackgroundDark}}"
-                                        TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
-                                    <Button.Triggers>
-                                        <DataTrigger TargetType="Button"
-                                                     Binding="{Binding IsSelected}"
-                                                     Value="True">
-                                            <Setter Property="BackgroundColor"
-                                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
-                                            <Setter Property="TextColor"
-                                                    Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
-                                            <Setter Property="FontAttributes"
-                                                    Value="Bold" />
-                                            <Setter Property="BorderColor"
-                                                    Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
-                                        </DataTrigger>
-                                    </Button.Triggers>
-                                </Button>
-                            </DataTemplate>
-                        </BindableLayout.ItemTemplate>
-                    </HorizontalStackLayout>
-                </Grid>
-            </VerticalStackLayout>
-
-            <Grid ColumnDefinitions="*,*"
-                  ColumnSpacing="10"
-                  IsVisible="{Binding IsPaper}">
-                <VerticalStackLayout Grid.Column="0" Spacing="4">
-                    <Label Text="Rolos"
-                           FontSize="12"
-                           TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
-                    <Border Padding="10,2"
-                            StrokeThickness="1"
-                            Stroke="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
-                            BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}"
-                            StrokeShape="RoundRectangle 8">
-                        <Entry Text="{Binding Rolls, Mode=TwoWay}"
-                               AutomationId="{Binding RollsAutomationId}"
-                               Placeholder="0"
-                               Keyboard="Numeric"
-                               FontSize="16" />
-                    </Border>
-                </VerticalStackLayout>
-                <VerticalStackLayout Grid.Column="1" Spacing="4">
-                    <Label Text="Metros por rolo"
-                           FontSize="12"
-                           TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
-                    <Border Padding="10,2"
-                            StrokeThickness="1"
-                            Stroke="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
-                            BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}"
-                            StrokeShape="RoundRectangle 8">
-                        <Entry Text="{Binding Meters, Mode=TwoWay}"
-                               AutomationId="{Binding MetersAutomationId}"
-                               Placeholder="0"
-                               Keyboard="Numeric"
-                               FontSize="16" />
-                    </Border>
-                </VerticalStackLayout>
-            </Grid>
-
-            <VerticalStackLayout Spacing="4"
-                                 IsVisible="{Binding ShowLayersSelector}">
-                <Label Text="Folha"
-                       FontSize="12"
-                       TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
-                <HorizontalStackLayout Spacing="8">
-                    <Button Text="Simples"
-                            AutomationId="{Binding LayersSimplesAutomationId}"
-                            Command="{Binding SetSimplesCommand}"
-                            Padding="14,0"
-                            CornerRadius="8"
-                            FontSize="14"
-                            HeightRequest="40"
-                            MinimumHeightRequest="40"
-                            BorderWidth="1"
-                            BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
-                            BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource BackgroundDark}}"
-                            TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
-                        <Button.Triggers>
-                            <DataTrigger TargetType="Button"
-                                         Binding="{Binding IsSimples}"
-                                         Value="True">
-                                <Setter Property="BackgroundColor"
-                                        Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
-                                <Setter Property="TextColor"
-                                        Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
-                                <Setter Property="FontAttributes"
-                                        Value="Bold" />
-                                <Setter Property="BorderColor"
-                                        Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
-                            </DataTrigger>
-                        </Button.Triggers>
-                    </Button>
-                    <Button Text="Dupla"
-                            AutomationId="{Binding LayersDuplaAutomationId}"
-                            Command="{Binding SetDuplaCommand}"
-                            Padding="14,0"
-                            CornerRadius="8"
-                            FontSize="14"
-                            HeightRequest="40"
-                            MinimumHeightRequest="40"
-                            BorderWidth="1"
-                            BorderColor="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}"
-                            BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource BackgroundDark}}"
-                            TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}">
-                        <Button.Triggers>
-                            <DataTrigger TargetType="Button"
-                                         Binding="{Binding IsDupla}"
-                                         Value="True">
-                                <Setter Property="BackgroundColor"
-                                        Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
-                                <Setter Property="TextColor"
-                                        Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}" />
-                                <Setter Property="FontAttributes"
-                                        Value="Bold" />
-                                <Setter Property="BorderColor"
-                                        Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
-                            </DataTrigger>
-                        </Button.Triggers>
-                    </Button>
-                </HorizontalStackLayout>
-            </VerticalStackLayout>
-
-            <BoxView HeightRequest="1"
-                     Color="{AppThemeBinding Light={StaticResource CardBorderLight}, Dark={StaticResource CardBorderDark}}" />
-
-            <Label Text="{Binding HintText}"
-                   AutomationId="{Binding CardHintAutomationId}"
-                   IsVisible="{Binding ShowHint}"
-                   FontSize="13"
-                   TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
-
-            <Grid ColumnDefinitions="*,Auto"
-                  ColumnSpacing="12"
-                  IsVisible="{Binding IsReadyWithCost}">
-                <VerticalStackLayout Grid.Column="0" Spacing="2" VerticalOptions="Center">
-                    <Label Text="{Binding PrimaryCostText}"
-                           AutomationId="{Binding CardPrimaryCostAutomationId}"
-                           IsVisible="{Binding IsReadyWithCost}"
                            FontSize="15"
-                           FontAttributes="Bold"
-                           TextColor="{AppThemeBinding Light={StaticResource Gray900}, Dark={StaticResource White}}" />
-                    <Label Text="{Binding SecondaryCostText}"
-                           AutomationId="{Binding CardSecondaryCostAutomationId}"
-                           IsVisible="{Binding HasSecondaryCost}"
-                           FontSize="12"
-                           TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
-                </VerticalStackLayout>
+                           LineBreakMode="TailTruncation"
+                           TextColor="{DynamicResource ThemeInk}"
+                           VerticalOptions="Center" />
 
-                <Border Grid.Column="1"
-                        Padding="10,6"
+                    <Path Grid.Column="1"
+                          IsVisible="{Binding ShowCrown}"
+                          WidthRequest="22"
+                          HeightRequest="20"
+                          Aspect="Uniform"
+                          Fill="#FFD76A"
+                          Stroke="#B9822A"
+                          StrokeThickness="1.6"
+                          StrokeLineJoin="Round"
+                          Data="M2,7 L7,11 L12,3 L17,11 L22,7 L20,19 L4,19 Z"
+                          VerticalOptions="Center" />
+                </Grid>
+
+                <!-- Linha 2: Preço por unidade -->
+                <Label Text="{Binding PrimaryCostText}"
+                       AutomationId="{Binding CardPrimaryCostAutomationId}"
+                       FontFamily="Nunito"
+                       FontAttributes="Bold"
+                       FontSize="12"
+                       HeightRequest="16"
+                       LineBreakMode="TailTruncation"
+                       TextColor="{DynamicResource ThemeMuted}" />
+
+                <!-- Linha 3: Barra de eficiência -->
+                <Border x:Name="HpTrack"
+                        HeightRequest="10"
+                        Padding="2"
+                        Margin="0,4,0,0"
                         StrokeThickness="0"
-                        StrokeShape="RoundRectangle 8"
-                        BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}"
-                        VerticalOptions="Center">
-                    <Border.Triggers>
-                        <DataTrigger TargetType="Border"
-                                     Binding="{Binding IsWinnerOrTie}"
-                                     Value="True">
-                            <Setter Property="BackgroundColor"
-                                    Value="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource PrimaryDark}}" />
-                        </DataTrigger>
-                    </Border.Triggers>
-                    <Label Text="{Binding VerdictText}"
-                           AutomationId="{Binding CardVerdictAutomationId}"
-                           IsVisible="{Binding IsReadyWithCost}"
-                           FontSize="13"
-                           FontAttributes="Bold"
-                           TextColor="{AppThemeBinding Light={StaticResource Gray600}, Dark={StaticResource Gray200}}">
-                        <Label.Triggers>
-                            <DataTrigger TargetType="Label"
-                                         Binding="{Binding IsWinnerOrTie}"
-                                         Value="True">
-                                <Setter Property="TextColor"
-                                        Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDarkText}}" />
+                        BackgroundColor="{DynamicResource ThemeTrack}"
+                        SizeChanged="OnHpTrackSizeChanged">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="6" />
+                    </Border.StrokeShape>
+                    <Border x:Name="HpFill"
+                            HorizontalOptions="Start"
+                            VerticalOptions="Fill"
+                            StrokeThickness="0"
+                            BackgroundColor="{DynamicResource ThemeAcc}">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="4" />
+                        </Border.StrokeShape>
+                        <Border.Triggers>
+                            <DataTrigger TargetType="Border" Binding="{Binding ShowWinVisual}" Value="True">
+                                <Setter Property="BackgroundColor" Value="{DynamicResource ThemeWin}" />
                             </DataTrigger>
-                        </Label.Triggers>
-                    </Label>
+                            <DataTrigger TargetType="Border" Binding="{Binding ShowWorseVisual}" Value="True">
+                                <Setter Property="BackgroundColor" Value="{DynamicResource ThemeBad}" />
+                            </DataTrigger>
+                        </Border.Triggers>
+                    </Border>
                 </Border>
-            </Grid>
-        </VerticalStackLayout>
-    </Border>
+
+                <!-- Linha 4: Badge de resultado -->
+                <Label Text="{Binding CardBadgeText}"
+                       AutomationId="{Binding CardVerdictAutomationId}"
+                       FontFamily="Baloo2"
+                       FontAttributes="Bold"
+                       FontSize="13"
+                       HeightRequest="18"
+                       Margin="0,3,0,0"
+                       TextColor="{DynamicResource ThemeWinTone}">
+                    <Label.Triggers>
+                        <DataTrigger TargetType="Label" Binding="{Binding ShowWorseVisual}" Value="True">
+                            <Setter Property="TextColor" Value="{DynamicResource ThemeBadTxt}" />
+                        </DataTrigger>
+                    </Label.Triggers>
+                </Label>
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
 </ContentView>

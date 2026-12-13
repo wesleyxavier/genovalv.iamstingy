@@ -36,16 +36,16 @@ public static class ComparisonTypeCatalog
         new(
             ComparisonType.Unidade,
             "Unidade",
-            [new UnitOption("un", "un")],
+            [new UnitOption("un", "un"), new UnitOption("dúzia", "dúzia")],
             "un"),
         new(
             ComparisonType.Papel,
-            "Papel hig.",
+            "Papel",
             [],
             "m"),
         new(
             ComparisonType.Comprimento,
-            "Comprimento",
+            "Compr.",
             [new UnitOption("cm", "cm"), new UnitOption("m", "m")],
             "m")
     ];

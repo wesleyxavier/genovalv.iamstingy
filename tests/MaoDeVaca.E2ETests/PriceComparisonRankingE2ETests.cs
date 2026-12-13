@@ -1,7 +1,7 @@
 namespace MaoDeVaca.E2ETests;
 
 /// <summary>
-/// Testes E2E do UC03 (Cálculo e ranking instantâneo) executados no Android via Appium.
+/// Testes E2E de cálculo, teclado próprio, roleta e ranking.
 /// </summary>
 public sealed class PriceComparisonRankingE2ETests : IClassFixture<AppiumSessionFixture>
 {
@@ -14,112 +14,82 @@ public sealed class PriceComparisonRankingE2ETests : IClassFixture<AppiumSession
     }
 
     [Fact]
-    public void TypingPriceWithKeyEvents_ShouldFormCentsAndKeepAppOpen()
-    {
-        const int Digit3 = 10;
-        const int Digit8 = 15;
-
-        _fixture.WaitForAccessibilityId("PriceEntry_0").Click();
-
-        // Eventos de tecla reproduzem o teclado numérico na tela; SendKeys não reproduz.
-        _fixture.Driver.PressKeyCode(Digit8);
-        Assert.Equal("0,08", _fixture.WaitForAccessibilityId("PriceEntry_0").Text);
-        _fixture.Driver.PressKeyCode(Digit3);
-        Assert.Equal("0,83", _fixture.WaitForAccessibilityId("PriceEntry_0").Text);
-        _fixture.Driver.PressKeyCode(Digit3);
-        Assert.Equal("8,33", _fixture.WaitForAccessibilityId("PriceEntry_0").Text);
-    }
-
-    [Fact]
-    public void FillingOnlyOneCard_ShouldKeepDotPositionAndHint()
+    public void TypingPriceWithKeypad_ShouldFormCentsInVisor()
     {
         _fixture.RestartApp();
 
-        Assert.Equal("•", _fixture.WaitForAccessibilityId("CardPosition_0").Text);
-        Assert.Equal("•", _fixture.WaitForAccessibilityId("CardPosition_1").Text);
-        Assert.Equal("Preencha os campos", _fixture.WaitForAccessibilityId("CardHint_0").Text);
-        Assert.Equal("Preencha os campos", _fixture.WaitForAccessibilityId("CardHint_1").Text);
-
-        var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.SendKeys("833");
-
-        var qtyA = _fixture.WaitForAccessibilityId("QtyEntry_0");
-        qtyA.SendKeys("700");
-
-        Assert.Equal("•", _fixture.WaitForAccessibilityId("CardPosition_0").Text);
-        Assert.True(_fixture.WaitForAccessibilityId("CardHint_0").Displayed);
-        Assert.False(_fixture.IsDisplayed("CardPrimaryCost_0"));
+        _fixture.TapKey("Key8");
+        Assert.Equal("R$ 0,08", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
+        _fixture.TapKey("Key3");
+        Assert.Equal("R$ 0,83", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
+        _fixture.TapKey("Key3");
+        Assert.Equal("R$ 8,33", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
     }
 
     [Fact]
-    public void Comparing700gVs1kg_AndUpdatingPrice_ShouldUpdateRankingTieAndDiffWithoutReordering()
+    public void Comparing700gVs1kg_WithRoulette_ShouldRevealWinnerAndTieAfterCelebrate()
     {
         _fixture.RestartApp();
 
-        var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.SendKeys("833");
+        // Produto A: R$ 8,33 / 700 g
+        _fixture.TypeWithKeypad("833");
+        _fixture.TapKey("KeyOk");
+        _fixture.TypeWithKeypad("700");
 
-        var qtyA = _fixture.WaitForAccessibilityId("QtyEntry_0");
-        qtyA.SendKeys("700");
-
-        var priceB = _fixture.WaitForAccessibilityId("PriceEntry_1");
-        priceB.SendKeys("1200");
-
-        var qtyB = _fixture.WaitForAccessibilityId("QtyEntry_1");
-        qtyB.SendKeys("1");
-
+        // Próximo produto (B): R$ 12,00 / 1 kg
+        _fixture.WaitForAccessibilityId("NextCardButton").Click();
+        _fixture.TypeWithKeypad("1200");
+        _fixture.TapKey("KeyOk");
+        _fixture.TypeWithKeypad("1");
         _fixture.WaitForAccessibilityId("UnitChip_1_kg").Click();
 
-        _fixture.WaitUntilAbsent("CardHint_0");
-        _fixture.WaitUntilAbsent("CardHint_1");
+        // Antes do OK final, o badge ainda não é revelado
+        Assert.Equal(string.Empty, _fixture.WaitForAccessibilityId("CardVerdict_1").Text);
 
-        Assert.Equal("1º", _fixture.WaitForAccessibilityId("CardPosition_0").Text);
+        // OK final dispara roleta (1,5 s) e abre comemoração
+        _fixture.TapKey("KeyOk");
+        _fixture.WaitForAccessibilityId("CelebrateContinueButton", TimeSpan.FromSeconds(10)).Click();
+
         Assert.Equal("R$ 11,90/kg", _fixture.WaitForAccessibilityId("CardPrimaryCost_0").Text);
-        Assert.Equal("R$ 1,19/100g", _fixture.WaitForAccessibilityId("CardSecondaryCost_0").Text);
-        Assert.Equal("COMPENSA MAIS!", _fixture.WaitForAccessibilityId("CardVerdict_0").Text);
+        Assert.Equal("VENCEU", _fixture.WaitForAccessibilityId("CardVerdict_0").Text);
 
-        Assert.Equal("2º", _fixture.WaitForAccessibilityId("CardPosition_1").Text);
         Assert.Equal("R$ 12,00/kg", _fixture.WaitForAccessibilityId("CardPrimaryCost_1").Text);
-        _fixture.WaitUntilAbsent("CardSecondaryCost_1");
         Assert.Equal("EMPATADO", _fixture.WaitForAccessibilityId("CardVerdict_1").Text);
 
-        priceB.Clear();
-        priceB.SendKeys("1500");
+        // Atualiza B para R$ 15,00 e recalcula
+        _fixture.WaitForAccessibilityId("NextCardButton").Click();
+        _fixture.TapKey("KeyClear");
+        _fixture.TypeWithKeypad("1500");
+        _fixture.TapKey("KeyOk");
+        _fixture.TapKey("KeyOk");
+        _fixture.WaitForAccessibilityId("CelebrateContinueButton", TimeSpan.FromSeconds(10)).Click();
 
-        Assert.Equal("Produto A", _fixture.WaitForAccessibilityId("CardLabel_0").Text);
-        Assert.Equal("Produto B", _fixture.WaitForAccessibilityId("CardLabel_1").Text);
-        Assert.Equal("2º", _fixture.WaitForAccessibilityId("CardPosition_1").Text);
         Assert.Equal("R$ 15,00/kg", _fixture.WaitForAccessibilityId("CardPrimaryCost_1").Text);
-        Assert.Equal("+26,1% que o vencedor", _fixture.WaitForAccessibilityId("CardVerdict_1").Text);
+        Assert.Equal("+26,1%", _fixture.WaitForAccessibilityId("CardVerdict_1").Text);
     }
 
     [Fact]
-    public void Comprimento_ShouldShowPerMeterAndPer100MetersRanking()
+    public void Comprimento_ShouldRankPerMeterAfterRoulette()
     {
         _fixture.RestartApp();
 
         _fixture.WaitForAccessibilityId("TypeButton_Comprimento").Click();
 
-        var priceA = _fixture.WaitForAccessibilityId("PriceEntry_0");
-        priceA.SendKeys("1200");
+        _fixture.TypeWithKeypad("1200");
+        _fixture.TapKey("KeyOk");
+        _fixture.TypeWithKeypad("50");
 
-        var qtyA = _fixture.WaitForAccessibilityId("QtyEntry_0");
-        qtyA.SendKeys("50");
+        _fixture.WaitForAccessibilityId("NextCardButton").Click();
+        _fixture.TypeWithKeypad("750");
+        _fixture.TapKey("KeyOk");
+        _fixture.TypeWithKeypad("25");
+        _fixture.TapKey("KeyOk");
 
-        var priceB = _fixture.WaitForAccessibilityId("PriceEntry_1");
-        priceB.SendKeys("750");
+        _fixture.WaitForAccessibilityId("CelebrateContinueButton", TimeSpan.FromSeconds(10)).Click();
 
-        var qtyB = _fixture.WaitForAccessibilityId("QtyEntry_1");
-        qtyB.SendKeys("25");
-
-        Assert.Equal("1º", _fixture.WaitForAccessibilityId("CardPosition_0").Text);
         Assert.Equal("R$ 0,24/m", _fixture.WaitForAccessibilityId("CardPrimaryCost_0").Text);
-        Assert.Equal("R$ 24,00/100 m", _fixture.WaitForAccessibilityId("CardSecondaryCost_0").Text);
-        Assert.Equal("COMPENSA MAIS!", _fixture.WaitForAccessibilityId("CardVerdict_0").Text);
-
-        Assert.Equal("2º", _fixture.WaitForAccessibilityId("CardPosition_1").Text);
+        Assert.Equal("VENCEU", _fixture.WaitForAccessibilityId("CardVerdict_0").Text);
         Assert.Equal("R$ 0,30/m", _fixture.WaitForAccessibilityId("CardPrimaryCost_1").Text);
-        Assert.Equal("R$ 30,00/100 m", _fixture.WaitForAccessibilityId("CardSecondaryCost_1").Text);
-        Assert.Equal("+25,0% que o vencedor", _fixture.WaitForAccessibilityId("CardVerdict_1").Text);
+        Assert.Equal("+25,0%", _fixture.WaitForAccessibilityId("CardVerdict_1").Text);
     }
 }

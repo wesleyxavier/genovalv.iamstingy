@@ -7,14 +7,14 @@ namespace MaoDeVaca.Domain.Comparison;
 /// <summary>
 /// Unidade suportada com fator de conversão para a unidade-base.
 /// </summary>
-public sealed record MeasureUnit(string Unit, decimal PerBase);
+public sealed record MeasureUnit(string Unit, decimal PerBase, decimal UnitsPerInput = 1m);
 
 /// <summary>
 /// Regra genérica de cálculo por unidade-base para Peso, Líquido, Unidade e Comprimento.
 /// </summary>
 public sealed class MeasureCostRule : ICostRule
 {
-    private readonly IReadOnlyDictionary<string, decimal> _perBaseByUnit;
+    private readonly IReadOnlyDictionary<string, MeasureUnit> _unitsByName;
     private readonly string _baseSuffix;
     private readonly string? _subSuffix;
     private readonly decimal? _alwaysSecondaryMultiplier;
@@ -32,7 +32,7 @@ public sealed class MeasureCostRule : ICostRule
         ArgumentException.ThrowIfNullOrWhiteSpace(baseSuffix);
 
         Type = type;
-        _perBaseByUnit = units.ToDictionary(u => u.Unit, u => u.PerBase, StringComparer.Ordinal);
+        _unitsByName = units.ToDictionary(u => u.Unit, u => u, StringComparer.Ordinal);
         _baseSuffix = baseSuffix;
         _subSuffix = subSuffix;
         _alwaysSecondaryMultiplier = alwaysSecondaryMultiplier;
@@ -48,7 +48,7 @@ public sealed class MeasureCostRule : ICostRule
         var qty = DecimalInputHelper.ParseDecimal(input.Qty);
         return input.PriceCents > 0
             && qty is > 0m
-            && _perBaseByUnit.ContainsKey(input.Unit);
+            && _unitsByName.ContainsKey(input.Unit);
     }
 
     public Cost? Compute(ProductInput input, RuleOptions? options = null)
@@ -58,13 +58,13 @@ public sealed class MeasureCostRule : ICostRule
         var qty = DecimalInputHelper.ParseDecimal(input.Qty);
         if (input.PriceCents <= 0
             || qty is null or <= 0m
-            || !_perBaseByUnit.TryGetValue(input.Unit, out var perBase))
+            || !_unitsByName.TryGetValue(input.Unit, out var unit))
         {
             return null;
         }
 
         // RN01/RN09: uma única divisão decimal evita perda de precisão intermediária.
-        var cost = (input.PriceCents / 100m) * perBase / qty.Value;
+        var cost = (input.PriceCents / 100m) * unit.PerBase / (qty.Value * unit.UnitsPerInput);
         var primary = new CostLine(cost, _baseSuffix);
 
         if (_alwaysSecondaryMultiplier.HasValue && !string.IsNullOrEmpty(_alwaysSecondarySuffix))
@@ -74,7 +74,7 @@ public sealed class MeasureCostRule : ICostRule
                 new CostLine(cost * _alwaysSecondaryMultiplier.Value, _alwaysSecondarySuffix));
         }
 
-        var secondary = !string.IsNullOrEmpty(_subSuffix) && qty.Value < perBase
+        var secondary = !string.IsNullOrEmpty(_subSuffix) && qty.Value < unit.PerBase
             ? new CostLine(cost / 10m, _subSuffix)
             : null;
 

@@ -23,22 +23,21 @@ public sealed class ClearAndUndoE2ETests : IClassFixture<AppiumSessionFixture>
 
         _fixture.WaitForAccessibilityId("PrevCardButton").Click();
         _fixture.WaitForAccessibilityId("PrevCardButton").Click();
-        _fixture.TypeWithKeypad("833");
-        _fixture.TapKey("KeyOk");
-        _fixture.TypeWithKeypad("700");
+        _fixture.EnterPrice("833");
+        _fixture.EnterQty("700");
 
         _fixture.WaitForAccessibilityId("ClearAllButton").Click();
         _fixture.WaitForAccessibilityId("ConfirmClearButton").Click();
 
         _fixture.WaitUntilAbsent("CardLabel_2");
-        Assert.Equal("R$ 0,00", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
+        Assert.Equal("R$ 0,00", _fixture.WaitForAccessibilityId("PriceInput").Text);
         Assert.Equal("Tudo limpo", _fixture.WaitForAccessibilityId("UndoSnackbarLabel").Text);
 
         _fixture.WaitForAccessibilityId("UndoButton").Click();
         _fixture.WaitUntilAbsent("UndoButton");
 
         Assert.Equal("Produto C", _fixture.WaitForAccessibilityId("CardLabel_2").Text);
-        Assert.Equal("R$ 8,33", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
+        Assert.Equal("R$ 8,33", _fixture.WaitForAccessibilityId("PriceInput").Text);
     }
 
     [Fact]
@@ -46,13 +45,13 @@ public sealed class ClearAndUndoE2ETests : IClassFixture<AppiumSessionFixture>
     {
         _fixture.RestartApp();
 
-        _fixture.TypeWithKeypad("590");
+        _fixture.EnterPrice("590");
 
         _fixture.WaitForAccessibilityId("ClearAllButton").Click();
         _fixture.WaitForAccessibilityId("ConfirmClearButton").Click();
 
         Assert.True(_fixture.WaitForAccessibilityId("UndoButton").Displayed);
         _fixture.WaitUntilAbsent("UndoButton", TimeSpan.FromSeconds(8));
-        Assert.Equal("R$ 0,00", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
+        Assert.Equal("R$ 0,00", _fixture.WaitForAccessibilityId("PriceInput").Text);
     }
 }

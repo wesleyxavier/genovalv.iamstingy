@@ -115,5 +115,14 @@
   "113": "MODIFIED Requirements",
   "114": "CardStatus.cs",
   "115": "ux-design.md",
-  "117": "MoneyInputHelper"
+  "116": "ComparisonType",
+  "117": "MoneyInputHelper",
+  "118": ".SyncFromSession",
+  "119": "concept.md",
+  "120": "Tasks",
+  "121": "Tela Comparar",
+  "122": "proposal.md",
+  "123": ".ForMode",
+  "124": "design.md",
+  "125": "ComparisonConstantsTests.cs"
 }

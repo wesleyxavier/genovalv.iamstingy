@@ -10,6 +10,6 @@ public static class ComparisonHelpers
 
     public static bool CanRemoveCard(int currentCount, int index)
         => currentCount > ComparisonConstants.MinCards
-           && index >= ComparisonConstants.MinCards
+           && index >= 0
            && index < currentCount;
 }

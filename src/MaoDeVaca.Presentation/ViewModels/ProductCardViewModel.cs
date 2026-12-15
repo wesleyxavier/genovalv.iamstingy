@@ -43,6 +43,7 @@ public sealed partial class ProductCardViewModel : ObservableObject
     [NotifyPropertyChangedFor(nameof(ShortName))]
     [NotifyPropertyChangedFor(nameof(CardLabelAutomationId))]
     [NotifyPropertyChangedFor(nameof(RemoveButtonAutomationId))]
+    [NotifyPropertyChangedFor(nameof(RemoveLabel))]
     [NotifyPropertyChangedFor(nameof(PriceAutomationId))]
     [NotifyPropertyChangedFor(nameof(QtyAutomationId))]
     [NotifyPropertyChangedFor(nameof(RollsAutomationId))]
@@ -208,12 +209,14 @@ public sealed partial class ProductCardViewModel : ObservableObject
         : !IsResultRevealed
             ? string.Empty
             : IsWinner
-                ? "VENCEU"
+                ? "Melhor"
                 : IsTie
-                    ? "EMPATADO"
+                    ? "Empate"
                     : IsWorse
                         ? DiffBadgeText
                         : string.Empty;
+
+    public string RemoveLabel => $"Remover {ShortName}";
 
     public string CardLabelAutomationId => $"CardLabel_{Index}";
 

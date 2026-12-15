@@ -204,6 +204,9 @@ public class ProductCardViewModelTests
         Assert.Equal("R$ 1,19/100g", vm.SecondaryCostText);
         Assert.True(vm.HasSecondaryCost);
         Assert.Equal("COMPENSA MAIS!", vm.VerdictText);
+        vm.IsResultRevealed = true;
+        Assert.Equal("Melhor", vm.CardBadgeText);
+        Assert.Equal("Remover Produto A", vm.RemoveLabel);
 
         var tieResult = new CardResult(
             1,
@@ -220,6 +223,7 @@ public class ProductCardViewModelTests
         Assert.False(vm.HasSecondaryCost);
         Assert.Equal(string.Empty, vm.SecondaryCostText);
         Assert.Equal("EMPATADO", vm.VerdictText);
+        Assert.Equal("Empate", vm.CardBadgeText);
 
         var worseResult = new CardResult(
             1,
@@ -234,6 +238,7 @@ public class ProductCardViewModelTests
         Assert.False(vm.IsWinner);
         Assert.False(vm.IsTie);
         Assert.Equal("+5,9% que o vencedor", vm.VerdictText);
+        Assert.Equal("+5,9%", vm.CardBadgeText);
 
         var pendingResult = new CardResult(1, CardStatus.Pending, null, null, null);
         vm.SyncFromModel(model, ComparisonType.Peso, pendingResult, comparisonReady: true);

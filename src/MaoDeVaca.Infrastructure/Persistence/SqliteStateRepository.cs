@@ -147,25 +147,14 @@ public sealed class SqliteStateRepository : IStateRepository, IDisposable
         {
             ObjectDisposedException.ThrowIf(_disposed, this);
 
-            var settings = _connection.Find<AppSettingsRecord>(SettingsRowId);
-            if (settings is null)
-            {
-                return AppThemeMode.Lavanda;
-            }
-
-            var value = (AppThemeMode)settings.ThemeMode;
-            return value is AppThemeMode.Lavanda or AppThemeMode.LavandaLaranja or AppThemeMode.Vivo or AppThemeMode.Terracota
-                ? value
-                : AppThemeMode.Lavanda;
+            _ = _connection.Find<AppSettingsRecord>(SettingsRowId);
+            return AppThemeMode.MvpLaranja;
         }
     }
 
     public void SaveThemeMode(AppThemeMode themeMode)
     {
-        var normalized = themeMode is AppThemeMode.Lavanda or AppThemeMode.LavandaLaranja or AppThemeMode.Vivo or AppThemeMode.Terracota
-            ? themeMode
-            : AppThemeMode.Lavanda;
-        UpdateSettings(settings => settings.ThemeMode = (int)normalized);
+        UpdateSettings(settings => settings.ThemeMode = (int)AppThemeMode.MvpLaranja);
     }
 
     public void Dispose()

@@ -50,8 +50,8 @@ public class ComparatorViewModelTests
         Assert.Equal("Produto C", vm.Cards[2].Label);
         Assert.Equal("CardLabel_2", vm.Cards[2].CardLabelAutomationId);
         Assert.Equal("RemoveCardButton_2", vm.Cards[2].RemoveButtonAutomationId);
-        Assert.False(vm.Cards[0].CanRemove);
-        Assert.False(vm.Cards[1].CanRemove);
+        Assert.True(vm.Cards[0].CanRemove);
+        Assert.True(vm.Cards[1].CanRemove);
         Assert.True(vm.Cards[2].CanRemove);
     }
 
@@ -407,27 +407,47 @@ public class ComparatorViewModelTests
     }
 
     [Fact]
-    public void ToggleThemeCommand_ShouldCycleThroughFourThemes()
+    public void ThemeMode_ShouldAlwaysBeMvpLaranja()
     {
         var repo = new InMemoryStateRepository();
         repo.SaveThemeMode(AppThemeMode.Lavanda);
         var session = new ComparatorSession(repo);
         var vm = new ComparatorViewModel(session);
 
-        var changedProperties = new List<string?>();
-        vm.PropertyChanged += (_, args) => changedProperties.Add(args.PropertyName);
-
-        Assert.Equal(AppThemeMode.Lavanda, vm.ThemeMode);
-        Assert.True(vm.IsLavandaTheme);
+        Assert.Equal(AppThemeMode.MvpLaranja, vm.ThemeMode);
+        Assert.True(vm.IsMvpLaranjaTheme);
 
         vm.ToggleThemeCommand.Execute(null);
-        Assert.Equal(AppThemeMode.LavandaLaranja, vm.ThemeMode);
-        Assert.True(vm.IsLavandaLaranjaTheme);
-        Assert.Contains(nameof(ComparatorViewModel.ThemeMode), changedProperties);
+        Assert.Equal(AppThemeMode.MvpLaranja, vm.ThemeMode);
+        Assert.True(vm.IsMvpLaranjaTheme);
 
         vm.SelectThemeCommand.Execute(AppThemeMode.Vivo);
-        Assert.Equal(AppThemeMode.Vivo, vm.ThemeMode);
-        Assert.True(vm.IsVivoTheme);
+        Assert.Equal(AppThemeMode.MvpLaranja, vm.ThemeMode);
+        Assert.True(vm.IsMvpLaranjaTheme);
+    }
+
+    [Fact]
+    public void VisorInputs_AndCompareCommand_ShouldFormatValuesAndUpdateBubbleText()
+    {
+        var session = new ComparatorSession(new InMemoryStateRepository());
+        var vm = new ComparatorViewModel(session);
+
+        vm.VisorPriceInput = "1690";
+        Assert.Equal("R$ 16,90", vm.VisorPriceInput);
+
+        vm.VisorQtyInput = "1.5";
+        Assert.Equal("1,5", vm.VisorQtyInput);
+        Assert.Equal("g", vm.VisorQtyUnit);
+
+        vm.NextItemCommand.Execute(null);
+        vm.VisorPriceInput = "1790";
+        vm.VisorQtyInput = "1";
+
+        Assert.True(vm.HasReadyComparison);
+        Assert.Equal("Toque em Comparar para girar a roleta.", vm.BubbleText);
+
+        vm.CompareCommand.Execute(null);
+        Assert.True(vm.IsCalculating);
     }
 
     [Fact]
@@ -463,6 +483,80 @@ public class ComparatorViewModelTests
         var vm = new ComparatorViewModel(session);
         Assert.Equal("R$ 1,00/un", vm.Cards[0].PrimaryCostText);
         Assert.True(vm.Cards[0].IsWinner);
+    }
+
+    [Fact]
+    public async Task RemoveFirstOrSecondCard_WhenThreeCardsExist_ShouldShowUndoToastFor3sAndRestoreOnUndo()
+    {
+        var vm = CreateRealViewModel();
+        vm.RemoveUndoDuration = TimeSpan.FromMilliseconds(80);
+        vm.Cards[0].PriceText = "1000";
+        vm.Cards[0].Qty = "1";
+        vm.Cards[0].SelectUnitCommand.Execute("kg");
+        vm.AddCardCommand.Execute(null);
+        vm.Cards[1].PriceText = "1200";
+        vm.Cards[2].PriceText = "1500";
+
+        // Remove Produto A (index 0)
+        vm.Cards[0].RemoveCommand.Execute(null);
+
+        Assert.Equal(2, vm.Cards.Count);
+        Assert.True(vm.ShowTopToast);
+        Assert.Equal("Produto A removido", vm.TopToastMessage);
+        Assert.True(vm.TopToastHasUndo);
+        Assert.Equal("12,00", vm.Cards[0].PriceText);
+
+        // Desfazer restaura Produto A na posição 0
+        vm.UndoClearCommand.Execute(null);
+
+        Assert.Equal(3, vm.Cards.Count);
+        Assert.False(vm.ShowTopToast);
+        Assert.False(vm.TopToastHasUndo);
+        Assert.Equal("10,00", vm.Cards[0].PriceText);
+        Assert.Equal("12,00", vm.Cards[1].PriceText);
+
+        // Remove Produto B (index 1) e aguarda expiração do toast
+        vm.Cards[1].RemoveCommand.Execute(null);
+        Assert.Equal("Produto B removido", vm.TopToastMessage);
+        Assert.True(vm.TopToastHasUndo);
+
+        await Task.Delay(200);
+
+        Assert.False(vm.ShowTopToast);
+        Assert.False(vm.TopToastHasUndo);
+    }
+
+    [Fact]
+    public void OkWithIncompleteThirdCard_ShouldOpenSkipAskModalAndRemoveOnConfirm()
+    {
+        var vm = CreateRealViewModel();
+        vm.Cards[0].PriceText = "1690";
+        vm.Cards[0].Qty = "1";
+        vm.Cards[0].SelectUnitCommand.Execute("kg");
+        vm.Cards[1].PriceText = "1790";
+        vm.Cards[1].Qty = "1";
+        vm.Cards[1].SelectUnitCommand.Execute("kg");
+        vm.AddCardCommand.Execute(null); // Produto C incompleto e ativo
+
+        // Campo Price -> Qty -> TryStartCalculation
+        vm.PressKeyCommand.Execute("OK");
+        vm.PressKeyCommand.Execute("OK");
+
+        Assert.True(vm.ShowSkipIncompleteModal);
+        Assert.Equal("Calcular sem Produto C?", vm.SkipIncompleteTitle);
+        Assert.Contains("Produto C está sem preço ou quantidade", vm.SkipIncompleteMessage);
+
+        vm.CancelSkipIncompleteCommand.Execute(null);
+        Assert.False(vm.ShowSkipIncompleteModal);
+        Assert.Equal(3, vm.Cards.Count);
+
+        vm.PressKeyCommand.Execute("OK");
+        vm.PressKeyCommand.Execute("OK");
+        vm.ConfirmSkipIncompleteCommand.Execute(null);
+
+        Assert.False(vm.ShowSkipIncompleteModal);
+        Assert.Equal(2, vm.Cards.Count);
+        Assert.True(vm.IsCalculating);
     }
 
     private sealed class FakeViewModelUndoTimer : MaoDeVaca.Application.Abstractions.IUndoTimer

@@ -21,16 +21,17 @@ public class ComparisonHelpersTests
     [InlineData(2, 0, false)]
     [InlineData(2, 1, false)]
     [InlineData(2, 2, false)]
-    [InlineData(3, 0, false)]
-    [InlineData(3, 1, false)]
+    [InlineData(3, 0, true)]
+    [InlineData(3, 1, true)]
     [InlineData(3, 2, true)]
     [InlineData(3, 3, false)]
     [InlineData(3, -1, false)]
-    [InlineData(20, 1, false)]
+    [InlineData(20, 0, true)]
+    [InlineData(20, 1, true)]
     [InlineData(20, 2, true)]
     [InlineData(20, 19, true)]
     [InlineData(20, 20, false)]
-    public void CanRemoveCard_ShouldEnforceMinCardsAndIndexAtLeastTwo(int currentCount, int index, bool expected)
+    public void CanRemoveCard_ShouldAllowAnyValidIndexWhenCountExceedsMinCards(int currentCount, int index, bool expected)
     {
         Assert.Equal(expected, ComparisonHelpers.CanRemoveCard(currentCount, index));
     }

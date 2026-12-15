@@ -140,7 +140,7 @@ public partial class MainPage : ContentPage
             return;
         }
 
-        var centerX = CarouselHost.Width / 2.0 - 58.0;
+        var centerX = CarouselHost.Width / 2.0 - 74.0;
         var activeIdx = Math.Max(0, _viewModel.ActiveIndex);
         var stepDeg = n <= 2 ? 70.0 : Math.Min(72.0, 360.0 / n);
 
@@ -157,15 +157,16 @@ public partial class MainPage : ContentPage
             while (off <= -n / 2.0) off += n;
 
             var ang = off * stepDeg * Math.PI / 180.0;
-            var depth = (Math.Cos(ang) + 1.0) / 2.0;
+            var c = Math.Cos(ang);
+            var depth = (c + 1.0) / 2.0;
 
-            var tx = Math.Round(Math.Sin(ang) * 100.0);
-            var ty = Math.Round((1.0 - depth) * -12.0);
-            var scale = 0.6 + 0.4 * depth;
-            var opacity = 0.4 + 0.6 * depth;
+            var tx = Math.Round(Math.Sin(ang) * 104.0);
+            var ty = Math.Round(44.0 * (1.0 - Math.Min(1.0, (1.0 - c) / 0.7)));
+            var scale = 0.8 + 0.2 * depth;
+            var opacity = 0.6 + 0.4 * depth;
             var z = (int)Math.Round(depth * 10.0);
 
-            AbsoluteLayout.SetLayoutBounds(view, new Rect(centerX, 10, 116, AbsoluteLayout.AutoSize));
+            AbsoluteLayout.SetLayoutBounds(view, new Rect(centerX, 0, 148, AbsoluteLayout.AutoSize));
             AbsoluteLayout.SetLayoutFlags(view, AbsoluteLayoutFlags.None);
             view.ZIndex = z;
 
@@ -265,13 +266,17 @@ public partial class MainPage : ContentPage
     {
         try
         {
-            await Task.WhenAll(
-                CelebrateAvatar.TranslateToAsync(0, -10, 300, Easing.SinInOut),
-                CelebrateAvatar.RotateToAsync(2, 300, Easing.SinInOut));
-            if (token.IsCancellationRequested) return;
-            await Task.WhenAll(
-                CelebrateAvatar.TranslateToAsync(0, 0, 300, Easing.SinInOut),
-                CelebrateAvatar.RotateToAsync(0, 300, Easing.SinInOut));
+            for (var i = 0; i < 2; i++)
+            {
+                if (token.IsCancellationRequested) return;
+                await Task.WhenAll(
+                    CelebrateAvatar.TranslateToAsync(0, -10, 300, Easing.SinInOut),
+                    CelebrateAvatar.RotateToAsync(2, 300, Easing.SinInOut));
+                if (token.IsCancellationRequested) return;
+                await Task.WhenAll(
+                    CelebrateAvatar.TranslateToAsync(0, 0, 300, Easing.SinInOut),
+                    CelebrateAvatar.RotateToAsync(0, 300, Easing.SinInOut));
+            }
         }
         catch
         {
@@ -301,5 +306,61 @@ public partial class MainPage : ContentPage
         {
             // Ignorar cancelamento.
         }
+    }
+
+    private void OnPriceVisorTapped(object? sender, TappedEventArgs e)
+    {
+        _viewModel.SelectPriceFieldCommand.Execute(null);
+        PriceInput.Focus();
+    }
+
+    private void OnQtyVisorTapped(object? sender, TappedEventArgs e)
+    {
+        _viewModel.SelectQtyFieldCommand.Execute(null);
+        QtyInput.Focus();
+    }
+
+    private void OnRollsVisorTapped(object? sender, TappedEventArgs e)
+    {
+        _viewModel.SelectRollsFieldCommand.Execute(null);
+        RollsInput.Focus();
+    }
+
+    private void OnPriceInputFocused(object? sender, FocusEventArgs e)
+        => _viewModel.SelectPriceFieldCommand.Execute(null);
+
+    private void OnPriceInputTextChanged(object? sender, TextChangedEventArgs e)
+    {
+        if (sender is Entry entry && !string.IsNullOrEmpty(entry.Text))
+        {
+            entry.CursorPosition = entry.Text.Length;
+        }
+    }
+
+    private void OnPriceInputCompleted(object? sender, EventArgs e)
+        => QtyInput.Focus();
+
+    private void OnQtyInputFocused(object? sender, FocusEventArgs e)
+        => _viewModel.SelectQtyFieldCommand.Execute(null);
+
+    private void OnQtyInputCompleted(object? sender, EventArgs e)
+    {
+        if (_viewModel.IsPaperModeVisible)
+        {
+            RollsInput.Focus();
+            return;
+        }
+
+        QtyInput.Unfocus();
+        _viewModel.CompareCommand.Execute(null);
+    }
+
+    private void OnRollsInputFocused(object? sender, FocusEventArgs e)
+        => _viewModel.SelectRollsFieldCommand.Execute(null);
+
+    private void OnRollsInputCompleted(object? sender, EventArgs e)
+    {
+        RollsInput.Unfocus();
+        _viewModel.CompareCommand.Execute(null);
     }
 }

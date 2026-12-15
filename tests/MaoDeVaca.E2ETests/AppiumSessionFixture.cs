@@ -70,7 +70,7 @@ public sealed class AppiumSessionFixture : IDisposable
     public AppiumElement WaitForAccessibilityId(string accessibilityId, TimeSpan? timeout = null)
     {
         var wait = new WebDriverWait(Driver, timeout ?? DefaultWaitTimeout);
-        return wait.Until(d => FindVisible(accessibilityId) ?? TryScroll(accessibilityId))
+        return wait.Until(d => FindVisible(accessibilityId))
             ?? throw new NoSuchElementException($"Elemento '{accessibilityId}' não ficou visível.");
     }
 
@@ -110,20 +110,48 @@ public sealed class AppiumSessionFixture : IDisposable
         }
     }
 
-    public void TapKey(string keyId) => WaitForAccessibilityId(keyId).Click();
-
-    public void TypeWithKeypad(string text)
+    public void EnterPrice(string digits)
     {
-        foreach (var ch in text)
+        var el = WaitForAccessibilityId("PriceInput");
+        el.Click();
+        el.Clear();
+        el.SendKeys(digits);
+        TryHideKeyboard();
+    }
+
+    public void EnterQty(string qty)
+    {
+        var el = WaitForAccessibilityId("QtyInput");
+        el.Click();
+        el.Clear();
+        el.SendKeys(qty);
+        TryHideKeyboard();
+    }
+
+    public void EnterRolls(string rolls)
+    {
+        var el = WaitForAccessibilityId("RollsInput");
+        el.Click();
+        el.Clear();
+        el.SendKeys(rolls);
+        TryHideKeyboard();
+    }
+
+    private void TryHideKeyboard()
+    {
+        try
         {
-            var id = ch switch
-            {
-                >= '0' and <= '9' => $"Key{ch}",
-                ',' or '.' => "KeyComma",
-                _ => throw new ArgumentException($"Caractere não suportado: {ch}")
-            };
-            WaitForAccessibilityId(id).Click();
+            Driver.HideKeyboard();
         }
+        catch (WebDriverException)
+        {
+        }
+    }
+
+    public void TapCompare()
+    {
+        TryHideKeyboard();
+        WaitForAccessibilityId("CompareButton").Click();
     }
 
     public void Dispose()

@@ -1,7 +1,7 @@
 namespace MaoDeVaca.E2ETests;
 
 /// <summary>
-/// Testes E2E de persistência offline em SQLite e seleção dos 4 temas.
+/// Testes E2E de persistência offline em SQLite com tema único MVP laranja.
 /// </summary>
 public sealed class PersistenceAndThemeE2ETests : IClassFixture<AppiumSessionFixture>
 {
@@ -14,30 +14,22 @@ public sealed class PersistenceAndThemeE2ETests : IClassFixture<AppiumSessionFix
     }
 
     [Fact]
-    public void ComparisonAndSelectedTheme_ShouldPersistAcrossAppRestart()
+    public void ComparisonAndCards_ShouldPersistAcrossAppRestart()
     {
         _fixture.RestartApp();
 
-        _fixture.WaitForAccessibilityId("TypeButton_Liquido").Click();
-        _fixture.TypeWithKeypad("590");
-        _fixture.TapKey("KeyOk");
-        _fixture.TypeWithKeypad("2");
-        _fixture.WaitForAccessibilityId("UnitChip_0_L").Click();
+        Assert.False(_fixture.IsDisplayed("ThemeToggleButton"));
 
-        // Seleciona tema Vivo pelo modal
-        _fixture.WaitForAccessibilityId("ThemeToggleButton").Click();
-        _fixture.WaitForAccessibilityId("ThemeOptionVivo").Click();
-        _fixture.WaitUntilAbsent("ThemeOptionVivo");
+        _fixture.WaitForAccessibilityId("TypeButton_Liquido").Click();
+        _fixture.EnterPrice("590");
+        _fixture.EnterQty("2");
+        _fixture.WaitForAccessibilityId("UnitChip_0_L").Click();
 
         // Reinicia o app e valida estado restaurado
         _fixture.RestartApp();
 
         Assert.True(_fixture.WaitForAccessibilityId("UnitChip_0_ml").Displayed);
-        Assert.Equal("R$ 5,90", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
-        Assert.Equal("2 L", _fixture.WaitForAccessibilityId("QtyVisorValue").Text);
-
-        // Restaura tema Lavanda
-        _fixture.WaitForAccessibilityId("ThemeToggleButton").Click();
-        _fixture.WaitForAccessibilityId("ThemeOptionLavanda").Click();
+        Assert.Equal("R$ 5,90", _fixture.WaitForAccessibilityId("PriceInput").Text);
+        Assert.Equal("2", _fixture.WaitForAccessibilityId("QtyInput").Text);
     }
 }

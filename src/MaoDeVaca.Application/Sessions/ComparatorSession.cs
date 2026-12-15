@@ -32,7 +32,7 @@ public sealed class ComparatorSession : IComparatorSession
 
     public PaperMode PaperMode { get; private set; } = PaperMode.Camada;
 
-    public AppThemeMode ThemeMode { get; private set; } = AppThemeMode.Lavanda;
+    public AppThemeMode ThemeMode { get; private set; } = AppThemeMode.MvpLaranja;
 
     public IReadOnlyList<ProductInput> Cards => _cards.AsReadOnly();
 
@@ -202,17 +202,7 @@ public sealed class ComparatorSession : IComparatorSession
         RecalculateAndNotify();
     }
 
-    public void ToggleTheme()
-    {
-        var next = ThemeMode switch
-        {
-            AppThemeMode.Lavanda => AppThemeMode.LavandaLaranja,
-            AppThemeMode.LavandaLaranja => AppThemeMode.Vivo,
-            AppThemeMode.Vivo => AppThemeMode.Terracota,
-            _ => AppThemeMode.Lavanda
-        };
-        SetThemeMode(next);
-    }
+    public void ToggleTheme() => SetThemeMode(AppThemeMode.MvpLaranja);
 
     public void SetThemeMode(AppThemeMode mode)
     {
@@ -228,9 +218,7 @@ public sealed class ComparatorSession : IComparatorSession
     }
 
     private static AppThemeMode NormalizeThemeMode(AppThemeMode mode)
-        => mode is AppThemeMode.Lavanda or AppThemeMode.LavandaLaranja or AppThemeMode.Vivo or AppThemeMode.Terracota
-            ? mode
-            : AppThemeMode.Lavanda;
+        => AppThemeMode.MvpLaranja;
 
     public void UpdateCard(
         int id,
@@ -319,6 +307,21 @@ public sealed class ComparatorSession : IComparatorSession
         {
             StateChanged?.Invoke(this, EventArgs.Empty);
         }
+    }
+
+    public void RestoreCards(IReadOnlyList<ProductInput> cards)
+    {
+        ArgumentNullException.ThrowIfNull(cards);
+        if (cards.Count < ComparisonConstants.MinCards || cards.Count > ComparisonConstants.MaxCards)
+        {
+            return;
+        }
+
+        _cards.Clear();
+        _cards.AddRange(cards);
+        _nextId = (_cards.Count > 0 ? _cards.Max(c => c.Id) : 0) + 1;
+        _stateRepository.SaveCards([.. _cards]);
+        RecalculateAndNotify();
     }
 
     private void RecalculateAndNotify()

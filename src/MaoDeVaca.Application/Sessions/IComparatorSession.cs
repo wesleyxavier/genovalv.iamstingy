@@ -30,6 +30,7 @@ public interface IComparatorSession
     void ClearAll();
     void UndoClear();
     void DismissUndo();
+    void RestoreCards(IReadOnlyList<ProductInput> cards);
     void UpdateCard(
         int id,
         int? priceCents = null,

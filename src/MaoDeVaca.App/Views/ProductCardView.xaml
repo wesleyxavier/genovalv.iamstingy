@@ -4,7 +4,7 @@
              xmlns:vm="clr-namespace:MaoDeVaca.Presentation.ViewModels;assembly=MaoDeVaca.Presentation"
              x:Class="MaoDeVaca.App.Views.ProductCardView"
              x:DataType="vm:ProductCardViewModel"
-             WidthRequest="116">
+             WidthRequest="148">
     <Grid RowDefinitions="Auto" Padding="0,0,0,4">
         <!-- Sombra inferior 4px (fiel ao box-shadow: 0 4px 0) -->
         <Border x:Name="ShadowLayer"
@@ -12,7 +12,7 @@
                 BackgroundColor="{DynamicResource ThemeLine3}"
                 Margin="0,4,0,-4">
             <Border.StrokeShape>
-                <RoundRectangle CornerRadius="18" />
+                <RoundRectangle CornerRadius="20" />
             </Border.StrokeShape>
             <Border.Triggers>
                 <DataTrigger TargetType="Border" Binding="{Binding ShowWinVisual}" Value="True">
@@ -23,12 +23,12 @@
 
         <!-- Corpo do Cartão -->
         <Border x:Name="CardBody"
-                Padding="9,7"
+                Padding="10,12"
                 StrokeThickness="3"
                 Stroke="{DynamicResource ThemeLine}"
                 BackgroundColor="{DynamicResource ThemeCard}">
             <Border.StrokeShape>
-                <RoundRectangle CornerRadius="18" />
+                <RoundRectangle CornerRadius="20" />
             </Border.StrokeShape>
             <Border.Triggers>
                 <DataTrigger TargetType="Border" Binding="{Binding IsActiveCard}" Value="True">
@@ -51,7 +51,7 @@
                            AutomationId="{Binding CardLabelAutomationId}"
                            FontFamily="Baloo2"
                            FontAttributes="Bold"
-                           FontSize="15"
+                           FontSize="16"
                            LineBreakMode="TailTruncation"
                            TextColor="{DynamicResource ThemeInk}"
                            VerticalOptions="Center" />
@@ -74,16 +74,16 @@
                        AutomationId="{Binding CardPrimaryCostAutomationId}"
                        FontFamily="Nunito"
                        FontAttributes="Bold"
-                       FontSize="12"
-                       HeightRequest="16"
+                       FontSize="14"
+                       HeightRequest="18"
                        LineBreakMode="TailTruncation"
                        TextColor="{DynamicResource ThemeMuted}" />
 
                 <!-- Linha 3: Barra de eficiência -->
                 <Border x:Name="HpTrack"
-                        HeightRequest="10"
+                        HeightRequest="11"
                         Padding="2"
-                        Margin="0,4,0,0"
+                        Margin="0,5,0,0"
                         StrokeThickness="0"
                         BackgroundColor="{DynamicResource ThemeTrack}"
                         SizeChanged="OnHpTrackSizeChanged">
@@ -114,8 +114,8 @@
                        AutomationId="{Binding CardVerdictAutomationId}"
                        FontFamily="Baloo2"
                        FontAttributes="Bold"
-                       FontSize="13"
-                       HeightRequest="18"
+                       FontSize="14"
+                       HeightRequest="19"
                        Margin="0,3,0,0"
                        TextColor="{DynamicResource ThemeWinTone}">
                     <Label.Triggers>

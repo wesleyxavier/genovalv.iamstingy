@@ -38,92 +38,78 @@
         <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,*,Auto">
 
             <!-- Row 0: Header -->
-            <Grid Grid.Row="0" ColumnDefinitions="*,Auto" ColumnSpacing="8" Padding="16,10,16,0">
-                <Label Grid.Column="0"
-                       Text="{Binding BrandTitle}"
-                       AutomationId="BrandTitle"
-                       FontFamily="Baloo2"
-                       FontAttributes="Bold"
-                       FontSize="24"
-                       TextColor="{DynamicResource ThemeInk}"
-                       VerticalOptions="Center" />
-
-                <Grid Grid.Column="1" WidthRequest="44" HeightRequest="44">
-                    <Border StrokeThickness="2"
-                            Stroke="{DynamicResource ThemeLine2}"
-                            BackgroundColor="{DynamicResource ThemeCard}"
-                            AutomationId="ThemeToggleButton"
-                            SemanticProperties.Description="Escolher tema de cores">
-                        <Border.StrokeShape>
-                            <RoundRectangle CornerRadius="14" />
-                        </Border.StrokeShape>
-                        <Border.GestureRecognizers>
-                            <TapGestureRecognizer Command="{Binding OpenThemeModalCommand}" />
-                        </Border.GestureRecognizers>
-                        <Path WidthRequest="22"
-                              HeightRequest="22"
-                              Aspect="Uniform"
-                              Stroke="{DynamicResource ThemeInk}"
-                              StrokeThickness="2.4"
-                              StrokeLineCap="Round"
-                              StrokeLineJoin="Round"
-                              HorizontalOptions="Center"
-                              VerticalOptions="Center"
-                              Data="M12,3 A9,9 0 1,0 12,21 C13.4,21 14,20 14,19 C14,17.5 13,17 13,16 C13,15 14,14 15.5,14 L18,14 A3,3 0 0,0 21,11 C21,6.5 17,3 12,3 Z M7.5,11 A1.2,1.2 0 1,0 7.5,10.9 Z M10,7 A1.2,1.2 0 1,0 10,6.9 Z M15,7 A1.2,1.2 0 1,0 15,6.9 Z" />
-                    </Border>
-                </Grid>
-            </Grid>
-
-            <!-- Row 1: Avatar + Balão de Fala -->
-            <Grid Grid.Row="1"
-                  ColumnDefinitions="92,*"
-                  ColumnSpacing="6"
-                  Padding="16,0"
-                  HeightRequest="104">
+            <Grid Grid.Row="0" ColumnDefinitions="92,*" ColumnSpacing="10" Padding="16,10,16,0">
                 <views:AvatarView x:Name="HeaderAvatar"
                                   Grid.Column="0"
                                   WidthRequest="92"
                                   HeightRequest="100"
-                                  VerticalOptions="End" />
+                                  VerticalOptions="Center" />
 
-                <Grid x:Name="SpeechBubble"
-                      Grid.Column="1"
-                      VerticalOptions="End"
-                      Margin="0,0,0,20"
-                      Padding="0,0,0,3">
-                    <Border StrokeThickness="0"
-                            BackgroundColor="{DynamicResource ThemeLine}"
-                            Margin="0,3,0,-3">
-                        <Border.StrokeShape>
-                            <RoundRectangle CornerRadius="16,16,16,4" />
-                        </Border.StrokeShape>
-                    </Border>
-                    <Border Padding="12,6"
-                            StrokeThickness="2"
-                            Stroke="{DynamicResource ThemeLine2}"
-                            BackgroundColor="#FFFFFF">
-                        <Border.StrokeShape>
-                            <RoundRectangle CornerRadius="16,16,16,4" />
-                        </Border.StrokeShape>
-                        <VerticalStackLayout Spacing="2">
-                            <Label Text="{Binding BubbleTitle}"
-                                   FontFamily="Baloo2"
-                                   FontAttributes="Bold"
-                                   FontSize="16"
-                                   LineHeight="1.1"
-                                   TextColor="{DynamicResource ThemeInk}" />
-                            <Label Text="{Binding BubbleText}"
-                                   FontFamily="Nunito"
-                                   FontAttributes="Bold"
-                                   FontSize="12"
-                                   TextColor="{DynamicResource ThemeMuted}" />
-                        </VerticalStackLayout>
-                    </Border>
-                </Grid>
+                <Label Grid.Column="1"
+                       Text="{Binding BrandTitle}"
+                       AutomationId="BrandTitle"
+                       FontFamily="Baloo2"
+                       FontAttributes="Bold"
+                       FontSize="26"
+                       LineHeight="1.05"
+                       LineBreakMode="WordWrap"
+                       MaximumWidthRequest="120"
+                       HorizontalOptions="Start"
+                       TextColor="{DynamicResource ThemeInk}"
+                       VerticalOptions="Center" />
+            </Grid>
+
+            <!-- Row 1: Balão de Fala -->
+            <Grid x:Name="SpeechBubble"
+                  Grid.Row="1"
+                  Margin="16,4,16,8"
+                  Padding="0,0,0,3">
+                <Border StrokeThickness="0"
+                        BackgroundColor="{DynamicResource ThemeLine}"
+                        Margin="0,3,0,-3">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="16,16,16,4" />
+                    </Border.StrokeShape>
+                </Border>
+                <Border Padding="12,8"
+                        StrokeThickness="2"
+                        Stroke="{DynamicResource ThemeLine2}"
+                        BackgroundColor="#FFFFFF">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="16,16,16,4" />
+                    </Border.StrokeShape>
+                    <VerticalStackLayout Spacing="2">
+                        <Label Text="{Binding BubbleTitle}"
+                               FontFamily="Baloo2"
+                               FontAttributes="Bold"
+                               FontSize="16"
+                               LineHeight="1.1"
+                               TextColor="{DynamicResource ThemeInk}" />
+                        <Label Text="{Binding BubbleText}"
+                               FontFamily="Nunito"
+                               FontAttributes="Bold"
+                               FontSize="12"
+                               TextColor="{DynamicResource ThemeMuted}" />
+                    </VerticalStackLayout>
+                </Border>
             </Grid>
 
             <!-- Row 2: Carrossel Circular de Produtos -->
-            <Grid Grid.Row="2" HeightRequest="116" Margin="16,0">
+            <Grid Grid.Row="2" HeightRequest="138" Margin="16,0,16,8">
+                <Grid.GestureRecognizers>
+                    <SwipeGestureRecognizer Direction="Left" Command="{Binding NextItemCommand}" />
+                    <SwipeGestureRecognizer Direction="Right" Command="{Binding PrevItemCommand}" />
+                </Grid.GestureRecognizers>
+                <Ellipse WidthRequest="358"
+                         HeightRequest="136"
+                         HorizontalOptions="Center"
+                         VerticalOptions="Center"
+                         Stroke="{DynamicResource ThemeLine2}"
+                         StrokeThickness="2"
+                         StrokeDashArray="3,7"
+                         StrokeLineCap="Round"
+                         InputTransparent="True" />
+
                 <AbsoluteLayout x:Name="CarouselHost"
                                 HorizontalOptions="Fill"
                                 VerticalOptions="Fill"
@@ -134,7 +120,7 @@
                       HeightRequest="44"
                       HorizontalOptions="Start"
                       VerticalOptions="Start"
-                      Margin="-6,36,0,0"
+                      Margin="-6,44,0,0"
                       ZIndex="11">
                     <Border StrokeThickness="0"
                             BackgroundColor="{DynamicResource ThemeLine}"
@@ -171,7 +157,7 @@
                       HeightRequest="44"
                       HorizontalOptions="End"
                       VerticalOptions="Start"
-                      Margin="0,36,-6,0"
+                      Margin="0,44,-6,0"
                       ZIndex="11">
                     <Border StrokeThickness="0"
                             BackgroundColor="{DynamicResource ThemeLine}"
@@ -268,123 +254,162 @@
                 </Border>
             </Grid>
 
-            <!-- Row 3: Visor Escuro -->
-            <Grid Grid.Row="3" ColumnDefinitions="*,*,Auto" ColumnSpacing="8" Margin="16,0">
+            <!-- Row 3: Visor em Pílulas Claras -->
+            <Grid Grid.Row="3" ColumnDefinitions="*,*,Auto" ColumnSpacing="10" Margin="16,0">
                 <!-- PREÇO -->
-                <Border Grid.Column="0"
-                        HeightRequest="58"
-                        Padding="10,5"
-                        StrokeThickness="3"
-                        Stroke="{DynamicResource ThemeInk}"
-                        BackgroundColor="{DynamicResource ThemeInk}"
-                        AutomationId="PriceVisorButton">
-                    <Border.StrokeShape>
-                        <RoundRectangle CornerRadius="16" />
-                    </Border.StrokeShape>
-                    <Border.Triggers>
-                        <DataTrigger TargetType="Border" Binding="{Binding IsPriceFieldActive}" Value="True">
-                            <Setter Property="Stroke" Value="{DynamicResource ThemeAcc}" />
-                        </DataTrigger>
-                    </Border.Triggers>
-                    <Border.GestureRecognizers>
-                        <TapGestureRecognizer Command="{Binding SelectPriceFieldCommand}" />
-                    </Border.GestureRecognizers>
-                    <VerticalStackLayout Spacing="0" VerticalOptions="Center">
-                        <Label Text="{Binding ActiveLetter, StringFormat='PREÇO · {0}'}"
-                               FontFamily="Nunito"
-                               FontAttributes="Bold"
-                               FontSize="11"
-                               CharacterSpacing="0.8"
-                               TextColor="{DynamicResource ThemeVisorLabel}" />
-                        <Label Text="{Binding VisorPriceText}"
-                               AutomationId="PriceVisorValue"
+                <VerticalStackLayout Grid.Column="0" Spacing="4">
+                    <Label Text="{Binding ActiveLetter, StringFormat='PREÇO · {0}'}"
+                           FontFamily="Nunito"
+                           FontAttributes="Bold"
+                           FontSize="11"
+                           CharacterSpacing="0.8"
+                           Margin="4,0,0,0"
+                           TextColor="{DynamicResource ThemeInk}" />
+                    <Border HeightRequest="46"
+                            Padding="12,6"
+                            StrokeThickness="2"
+                            Stroke="{DynamicResource ThemeBtnSh}"
+                            BackgroundColor="#FFFAF1"
+                            AutomationId="PriceVisorButton">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="20" />
+                        </Border.StrokeShape>
+                        <Border.Triggers>
+                            <DataTrigger TargetType="Border" Binding="{Binding IsPriceFieldActive}" Value="True">
+                                <Setter Property="Stroke" Value="{DynamicResource ThemeInk}" />
+                            </DataTrigger>
+                        </Border.Triggers>
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnPriceVisorTapped" />
+                        </Border.GestureRecognizers>
+                        <Entry x:Name="PriceInput"
+                               AutomationId="PriceInput"
+                               Text="{Binding VisorPriceInput, Mode=TwoWay}"
+                               Placeholder="R$ 0,00"
+                               PlaceholderColor="{DynamicResource ThemeMuted}"
+                               Keyboard="Numeric"
+                               ReturnType="Next"
                                FontFamily="Baloo2"
                                FontAttributes="Bold"
                                FontSize="22"
-                               LineBreakMode="TailTruncation"
-                               TextColor="{DynamicResource ThemeVisorTxt}" />
-                    </VerticalStackLayout>
-                </Border>
+                               TextColor="{DynamicResource ThemeInk}"
+                               BackgroundColor="Transparent"
+                               VerticalOptions="Center"
+                               Margin="-4,-8,-4,-8"
+                               Focused="OnPriceInputFocused"
+                               TextChanged="OnPriceInputTextChanged"
+                               Completed="OnPriceInputCompleted" />
+                    </Border>
+                </VerticalStackLayout>
 
                 <!-- QUANT. / M/ROLO / COMPR. -->
-                <Border Grid.Column="1"
-                        HeightRequest="58"
-                        Padding="10,5"
-                        StrokeThickness="3"
-                        Stroke="{DynamicResource ThemeInk}"
-                        BackgroundColor="{DynamicResource ThemeInk}"
-                        AutomationId="QtyVisorButton">
-                    <Border.StrokeShape>
-                        <RoundRectangle CornerRadius="16" />
-                    </Border.StrokeShape>
-                    <Border.Triggers>
-                        <DataTrigger TargetType="Border" Binding="{Binding IsQtyFieldActive}" Value="True">
-                            <Setter Property="Stroke" Value="{DynamicResource ThemeAcc}" />
-                        </DataTrigger>
-                    </Border.Triggers>
-                    <Border.GestureRecognizers>
-                        <TapGestureRecognizer Command="{Binding SelectQtyFieldCommand}" />
-                    </Border.GestureRecognizers>
-                    <VerticalStackLayout Spacing="0" VerticalOptions="Center">
-                        <Label FontFamily="Nunito"
-                               FontAttributes="Bold"
-                               FontSize="11"
-                               CharacterSpacing="0.8"
-                               TextColor="{DynamicResource ThemeVisorLabel}">
-                            <Label.Text>
-                                <MultiBinding StringFormat="{}{0} · {1}">
-                                    <Binding Path="QtyVisorLabel" />
-                                    <Binding Path="ActiveLetter" />
-                                </MultiBinding>
-                            </Label.Text>
-                        </Label>
-                        <Label Text="{Binding VisorQtyText}"
-                               AutomationId="QtyVisorValue"
+                <VerticalStackLayout Grid.Column="1" Spacing="4">
+                    <Label FontFamily="Nunito"
+                           FontAttributes="Bold"
+                           FontSize="11"
+                           CharacterSpacing="0.8"
+                           Margin="4,0,0,0"
+                           TextColor="{DynamicResource ThemeInk}">
+                        <Label.Text>
+                            <MultiBinding StringFormat="{}{0} · {1}">
+                                <Binding Path="QtyVisorLabel" />
+                                <Binding Path="ActiveLetter" />
+                            </MultiBinding>
+                        </Label.Text>
+                    </Label>
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="6">
+                        <Border Grid.Column="0"
+                                HeightRequest="46"
+                                Padding="12,6"
+                                StrokeThickness="2"
+                                Stroke="{DynamicResource ThemeBtnSh}"
+                                BackgroundColor="#FFFAF1"
+                                AutomationId="QtyVisorButton">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="20" />
+                            </Border.StrokeShape>
+                            <Border.Triggers>
+                                <DataTrigger TargetType="Border" Binding="{Binding IsQtyFieldActive}" Value="True">
+                                    <Setter Property="Stroke" Value="{DynamicResource ThemeInk}" />
+                                </DataTrigger>
+                            </Border.Triggers>
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnQtyVisorTapped" />
+                            </Border.GestureRecognizers>
+                            <Entry x:Name="QtyInput"
+                                   AutomationId="QtyInput"
+                                   Text="{Binding VisorQtyInput, Mode=TwoWay}"
+                                   Placeholder="0"
+                                   PlaceholderColor="{DynamicResource ThemeMuted}"
+                                   Keyboard="Numeric"
+                                   ReturnType="Next"
+                                   FontFamily="Baloo2"
+                                   FontAttributes="Bold"
+                                   FontSize="22"
+                                   TextColor="{DynamicResource ThemeInk}"
+                                   BackgroundColor="Transparent"
+                                   VerticalOptions="Center"
+                                   Margin="-4,-8,-4,-8"
+                                   Focused="OnQtyInputFocused"
+                                   Completed="OnQtyInputCompleted" />
+                        </Border>
+                        <Label Grid.Column="1"
+                               Text="{Binding VisorQtyUnit}"
                                FontFamily="Baloo2"
                                FontAttributes="Bold"
-                               FontSize="22"
-                               LineBreakMode="TailTruncation"
-                               TextColor="{DynamicResource ThemeVisorTxt}" />
-                    </VerticalStackLayout>
-                </Border>
+                               FontSize="16"
+                               TextColor="{DynamicResource ThemeBtnSh}"
+                               VerticalOptions="Center" />
+                    </Grid>
+                </VerticalStackLayout>
 
                 <!-- ROLOS (Papel) -->
-                <Border Grid.Column="2"
-                        WidthRequest="96"
-                        HeightRequest="58"
-                        Padding="10,5"
-                        StrokeThickness="3"
-                        Stroke="{DynamicResource ThemeInk}"
-                        BackgroundColor="{DynamicResource ThemeInk}"
-                        IsVisible="{Binding IsPaperModeVisible}"
-                        AutomationId="RollsVisorButton">
-                    <Border.StrokeShape>
-                        <RoundRectangle CornerRadius="16" />
-                    </Border.StrokeShape>
-                    <Border.Triggers>
-                        <DataTrigger TargetType="Border" Binding="{Binding IsRollsFieldActive}" Value="True">
-                            <Setter Property="Stroke" Value="{DynamicResource ThemeAcc}" />
-                        </DataTrigger>
-                    </Border.Triggers>
-                    <Border.GestureRecognizers>
-                        <TapGestureRecognizer Command="{Binding SelectRollsFieldCommand}" />
-                    </Border.GestureRecognizers>
-                    <VerticalStackLayout Spacing="0" VerticalOptions="Center">
-                        <Label Text="{Binding ActiveLetter, StringFormat='ROLOS · {0}'}"
-                               FontFamily="Nunito"
-                               FontAttributes="Bold"
-                               FontSize="11"
-                               CharacterSpacing="0.8"
-                               TextColor="{DynamicResource ThemeVisorLabel}" />
-                        <Label Text="{Binding VisorRollsText}"
-                               AutomationId="RollsVisorValue"
+                <VerticalStackLayout Grid.Column="2"
+                                     Spacing="4"
+                                     WidthRequest="88"
+                                     IsVisible="{Binding IsPaperModeVisible}">
+                    <Label Text="{Binding ActiveLetter, StringFormat='ROLOS · {0}'}"
+                           FontFamily="Nunito"
+                           FontAttributes="Bold"
+                           FontSize="11"
+                           CharacterSpacing="0.8"
+                           Margin="4,0,0,0"
+                           TextColor="{DynamicResource ThemeInk}" />
+                    <Border HeightRequest="46"
+                            Padding="12,6"
+                            StrokeThickness="2"
+                            Stroke="{DynamicResource ThemeBtnSh}"
+                            BackgroundColor="#FFFAF1"
+                            AutomationId="RollsVisorButton">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="20" />
+                        </Border.StrokeShape>
+                        <Border.Triggers>
+                            <DataTrigger TargetType="Border" Binding="{Binding IsRollsFieldActive}" Value="True">
+                                <Setter Property="Stroke" Value="{DynamicResource ThemeInk}" />
+                            </DataTrigger>
+                        </Border.Triggers>
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnRollsVisorTapped" />
+                        </Border.GestureRecognizers>
+                        <Entry x:Name="RollsInput"
+                               AutomationId="RollsInput"
+                               Text="{Binding VisorRollsInput, Mode=TwoWay}"
+                               Placeholder="1"
+                               PlaceholderColor="{DynamicResource ThemeMuted}"
+                               Keyboard="Numeric"
+                               ReturnType="Done"
                                FontFamily="Baloo2"
                                FontAttributes="Bold"
                                FontSize="22"
-                               LineBreakMode="TailTruncation"
-                               TextColor="{DynamicResource ThemeVisorTxt}" />
-                    </VerticalStackLayout>
-                </Border>
+                               TextColor="{DynamicResource ThemeInk}"
+                               BackgroundColor="Transparent"
+                               VerticalOptions="Center"
+                               Margin="-4,-8,-4,-8"
+                               Focused="OnRollsInputFocused"
+                               Completed="OnRollsInputCompleted" />
+                    </Border>
+                </VerticalStackLayout>
             </Grid>
 
             <!-- Row 4: Unidade / Folha + Limpar tudo -->
@@ -397,90 +422,103 @@
                        TextColor="{DynamicResource ThemeMuted}"
                        VerticalOptions="Center" />
 
-                <!-- Chips de Unidade (não papel) -->
-                <HorizontalStackLayout Grid.Column="1"
-                                       Spacing="8"
-                                       VerticalOptions="Center"
-                                       IsVisible="{Binding IsPaperModeVisible, Converter={x:StaticResource InverseBoolConverter}}"
-                                       BindableLayout.ItemsSource="{Binding ActiveCard.UnitOptions}">
-                    <BindableLayout.ItemTemplate>
-                        <DataTemplate x:DataType="vm:UnitOptionViewModel">
-                            <Button Text="{Binding Label}"
-                                    AutomationId="{Binding AutomationId}"
-                                    Command="{Binding SelectCommand}"
-                                    HeightRequest="44"
-                                    MinimumHeightRequest="44"
-                                    MinimumWidthRequest="60"
-                                    Padding="16,0"
-                                    CornerRadius="14"
-                                    FontFamily="Nunito"
-                                    FontAttributes="Bold"
-                                    FontSize="16"
-                                    BorderWidth="2"
-                                    BorderColor="{DynamicResource ThemeLine}"
-                                    BackgroundColor="{DynamicResource ThemeCard}"
-                                    TextColor="{DynamicResource ThemeInk}">
-                                <Button.Triggers>
-                                    <DataTrigger TargetType="Button" Binding="{Binding IsSelected}" Value="True">
-                                        <Setter Property="BorderColor" Value="{DynamicResource ThemeInk}" />
-                                        <Setter Property="BackgroundColor" Value="{DynamicResource ThemeAcc}" />
-                                    </DataTrigger>
-                                </Button.Triggers>
-                            </Button>
-                        </DataTemplate>
-                    </BindableLayout.ItemTemplate>
-                </HorizontalStackLayout>
+                <!-- Segmented Control de Unidade (não papel) -->
+                <Border Grid.Column="1"
+                        Padding="4"
+                        StrokeThickness="0"
+                        BackgroundColor="{DynamicResource ThemeTrack}"
+                        VerticalOptions="Center"
+                        IsVisible="{Binding IsPaperModeVisible, Converter={x:StaticResource InverseBoolConverter}}">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="18" />
+                    </Border.StrokeShape>
+                    <FlexLayout Direction="Row"
+                                AlignItems="Center"
+                                JustifyContent="SpaceBetween"
+                                BindableLayout.ItemsSource="{Binding ActiveCard.UnitOptions}">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate x:DataType="vm:UnitOptionViewModel">
+                                <Button Text="{Binding Label}"
+                                        AutomationId="{Binding AutomationId}"
+                                        Command="{Binding SelectCommand}"
+                                        FlexLayout.Basis="50%"
+                                        HeightRequest="40"
+                                        MinimumHeightRequest="40"
+                                        Padding="10,0"
+                                        CornerRadius="14"
+                                        FontFamily="Nunito"
+                                        FontAttributes="Bold"
+                                        FontSize="16"
+                                        BorderWidth="0"
+                                        BackgroundColor="Transparent"
+                                        TextColor="{DynamicResource ThemeMuted}">
+                                    <Button.Triggers>
+                                        <DataTrigger TargetType="Button" Binding="{Binding IsSelected}" Value="True">
+                                            <Setter Property="BackgroundColor" Value="{DynamicResource ThemeAcc}" />
+                                            <Setter Property="TextColor" Value="{DynamicResource ThemeInk}" />
+                                        </DataTrigger>
+                                    </Button.Triggers>
+                                </Button>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </FlexLayout>
+                </Border>
 
-                <!-- Chips de Folha (Papel) -->
-                <HorizontalStackLayout Grid.Column="1"
-                                       Spacing="8"
-                                       VerticalOptions="Center"
-                                       IsVisible="{Binding IsPaperModeVisible}">
-                    <Button Text="Simples"
-                            AutomationId="PaperSimplesChip"
-                            Command="{Binding ActiveCard.SetSimplesCommand}"
-                            HeightRequest="44"
-                            MinimumHeightRequest="44"
-                            MinimumWidthRequest="60"
-                            Padding="16,0"
-                            CornerRadius="14"
-                            FontFamily="Nunito"
-                            FontAttributes="Bold"
-                            FontSize="16"
-                            BorderWidth="2"
-                            BorderColor="{DynamicResource ThemeLine}"
-                            BackgroundColor="{DynamicResource ThemeCard}"
-                            TextColor="{DynamicResource ThemeInk}">
-                        <Button.Triggers>
-                            <DataTrigger TargetType="Button" Binding="{Binding ActiveCard.IsSimples}" Value="True">
-                                <Setter Property="BorderColor" Value="{DynamicResource ThemeInk}" />
-                                <Setter Property="BackgroundColor" Value="{DynamicResource ThemeAcc}" />
-                            </DataTrigger>
-                        </Button.Triggers>
-                    </Button>
-                    <Button Text="Dupla"
-                            AutomationId="PaperDuplaChip"
-                            Command="{Binding ActiveCard.SetDuplaCommand}"
-                            HeightRequest="44"
-                            MinimumHeightRequest="44"
-                            MinimumWidthRequest="60"
-                            Padding="16,0"
-                            CornerRadius="14"
-                            FontFamily="Nunito"
-                            FontAttributes="Bold"
-                            FontSize="16"
-                            BorderWidth="2"
-                            BorderColor="{DynamicResource ThemeLine}"
-                            BackgroundColor="{DynamicResource ThemeCard}"
-                            TextColor="{DynamicResource ThemeInk}">
-                        <Button.Triggers>
-                            <DataTrigger TargetType="Button" Binding="{Binding ActiveCard.IsDupla}" Value="True">
-                                <Setter Property="BorderColor" Value="{DynamicResource ThemeInk}" />
-                                <Setter Property="BackgroundColor" Value="{DynamicResource ThemeAcc}" />
-                            </DataTrigger>
-                        </Button.Triggers>
-                    </Button>
-                </HorizontalStackLayout>
+                <!-- Segmented Control de Folha (Papel) -->
+                <Border Grid.Column="1"
+                        Padding="4"
+                        StrokeThickness="0"
+                        BackgroundColor="{DynamicResource ThemeTrack}"
+                        VerticalOptions="Center"
+                        IsVisible="{Binding IsPaperModeVisible}">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="18" />
+                    </Border.StrokeShape>
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="4">
+                        <Button Grid.Column="0"
+                                Text="Simples"
+                                AutomationId="PaperSimplesChip"
+                                Command="{Binding ActiveCard.SetSimplesCommand}"
+                                HeightRequest="40"
+                                MinimumHeightRequest="40"
+                                Padding="10,0"
+                                CornerRadius="14"
+                                FontFamily="Nunito"
+                                FontAttributes="Bold"
+                                FontSize="16"
+                                BorderWidth="0"
+                                BackgroundColor="Transparent"
+                                TextColor="{DynamicResource ThemeMuted}">
+                            <Button.Triggers>
+                                <DataTrigger TargetType="Button" Binding="{Binding ActiveCard.IsSimples}" Value="True">
+                                    <Setter Property="BackgroundColor" Value="{DynamicResource ThemeAcc}" />
+                                    <Setter Property="TextColor" Value="{DynamicResource ThemeInk}" />
+                                </DataTrigger>
+                            </Button.Triggers>
+                        </Button>
+                        <Button Grid.Column="1"
+                                Text="Dupla"
+                                AutomationId="PaperDuplaChip"
+                                Command="{Binding ActiveCard.SetDuplaCommand}"
+                                HeightRequest="40"
+                                MinimumHeightRequest="40"
+                                Padding="10,0"
+                                CornerRadius="14"
+                                FontFamily="Nunito"
+                                FontAttributes="Bold"
+                                FontSize="16"
+                                BorderWidth="0"
+                                BackgroundColor="Transparent"
+                                TextColor="{DynamicResource ThemeMuted}">
+                            <Button.Triggers>
+                                <DataTrigger TargetType="Button" Binding="{Binding ActiveCard.IsDupla}" Value="True">
+                                    <Setter Property="BackgroundColor" Value="{DynamicResource ThemeAcc}" />
+                                    <Setter Property="TextColor" Value="{DynamicResource ThemeInk}" />
+                                </DataTrigger>
+                            </Button.Triggers>
+                        </Button>
+                    </Grid>
+                </Border>
 
                 <!-- Botão Limpar tudo -->
                 <HorizontalStackLayout Grid.Column="2"
@@ -510,34 +548,27 @@
                 </HorizontalStackLayout>
             </Grid>
 
-            <!-- Row 5: Teclado Numérico 4x4 -->
-            <Grid Grid.Row="5"
-                  RowDefinitions="49,49,49,49"
-                  ColumnDefinitions="*,*,*,*"
-                  RowSpacing="6"
-                  ColumnSpacing="6"
-                  Padding="16,4,16,8">
-                <!-- Linha 1: 7 8 9 ⌫ -->
-                <Button Grid.Row="0" Grid.Column="0" Text="7" AutomationId="Key7" Command="{Binding PressKeyCommand}" CommandParameter="7" Style="{StaticResource KeypadNumStyle}" />
-                <Button Grid.Row="0" Grid.Column="1" Text="8" AutomationId="Key8" Command="{Binding PressKeyCommand}" CommandParameter="8" Style="{StaticResource KeypadNumStyle}" />
-                <Button Grid.Row="0" Grid.Column="2" Text="9" AutomationId="Key9" Command="{Binding PressKeyCommand}" CommandParameter="9" Style="{StaticResource KeypadNumStyle}" />
-                <Button Grid.Row="0" Grid.Column="3" Text="⌫" AutomationId="KeyBackspace" Command="{Binding PressKeyCommand}" CommandParameter="&lt;" Style="{StaticResource KeypadAltStyle}" />
-
-                <!-- Linha 2: 4 5 6 C -->
-                <Button Grid.Row="1" Grid.Column="0" Text="4" AutomationId="Key4" Command="{Binding PressKeyCommand}" CommandParameter="4" Style="{StaticResource KeypadNumStyle}" />
-                <Button Grid.Row="1" Grid.Column="1" Text="5" AutomationId="Key5" Command="{Binding PressKeyCommand}" CommandParameter="5" Style="{StaticResource KeypadNumStyle}" />
-                <Button Grid.Row="1" Grid.Column="2" Text="6" AutomationId="Key6" Command="{Binding PressKeyCommand}" CommandParameter="6" Style="{StaticResource KeypadNumStyle}" />
-                <Button Grid.Row="1" Grid.Column="3" Text="C" AutomationId="KeyClear" Command="{Binding PressKeyCommand}" CommandParameter="C" Style="{StaticResource KeypadAltStyle}" />
-
-                <!-- Linha 3: 1 2 3 , -->
-                <Button Grid.Row="2" Grid.Column="0" Text="1" AutomationId="Key1" Command="{Binding PressKeyCommand}" CommandParameter="1" Style="{StaticResource KeypadNumStyle}" />
-                <Button Grid.Row="2" Grid.Column="1" Text="2" AutomationId="Key2" Command="{Binding PressKeyCommand}" CommandParameter="2" Style="{StaticResource KeypadNumStyle}" />
-                <Button Grid.Row="2" Grid.Column="2" Text="3" AutomationId="Key3" Command="{Binding PressKeyCommand}" CommandParameter="3" Style="{StaticResource KeypadNumStyle}" />
-                <Button Grid.Row="2" Grid.Column="3" Text="," AutomationId="KeyComma" Command="{Binding PressKeyCommand}" CommandParameter="," Style="{StaticResource KeypadNumStyle}" />
-
-                <!-- Linha 4: 0 (span 2) OK (span 2) -->
-                <Button Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2" Text="0" AutomationId="Key0" Command="{Binding PressKeyCommand}" CommandParameter="0" Style="{StaticResource KeypadNumStyle}" />
-                <Button Grid.Row="3" Grid.Column="2" Grid.ColumnSpan="2" Text="OK" AutomationId="KeyOk" Command="{Binding PressKeyCommand}" CommandParameter="OK" Style="{StaticResource KeypadOkStyle}" />
+            <!-- Row 5: Botão Comparar -->
+            <Grid Grid.Row="5" Padding="16,10,16,8">
+                <Border HeightRequest="52"
+                        StrokeThickness="0"
+                        BackgroundColor="{DynamicResource ThemeBtnSh}"
+                        Margin="0,4,0,-4">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="16" />
+                    </Border.StrokeShape>
+                </Border>
+                <Button Text="Comparar"
+                        AutomationId="CompareButton"
+                        Command="{Binding CompareCommand}"
+                        HeightRequest="52"
+                        CornerRadius="16"
+                        BorderWidth="0"
+                        BackgroundColor="{DynamicResource ThemeBtn}"
+                        TextColor="{DynamicResource ThemeBtnInk}"
+                        FontFamily="Baloo2"
+                        FontAttributes="Bold"
+                        FontSize="20" />
             </Grid>
 
             <!-- Row 6: Cupom Mão de Vaca -->
@@ -565,7 +596,7 @@
                             <BindableLayout.ItemTemplate>
                                 <DataTemplate x:DataType="vm:ProductCardViewModel">
                                     <VerticalStackLayout Spacing="0">
-                                        <Grid ColumnDefinitions="18,*,Auto" ColumnSpacing="8" MinimumHeightRequest="32" Padding="0,4">
+                                        <Grid ColumnDefinitions="18,*,Auto,Auto" ColumnSpacing="8" MinimumHeightRequest="32" Padding="0,4">
                                             <Label Grid.Column="0"
                                                    Text="{Binding Letter}"
                                                    FontFamily="monospace"
@@ -591,7 +622,7 @@
                                                 <Border.StrokeShape>
                                                     <RoundRectangle CornerRadius="8" />
                                                 </Border.StrokeShape>
-                                                <Label Text="★ MELHOR"
+                                                <Label Text="★ MELHOR PREÇO"
                                                        FontFamily="monospace"
                                                        FontAttributes="Bold"
                                                        FontSize="12"
@@ -614,6 +645,30 @@
                                                    FontSize="12"
                                                    TextColor="{DynamicResource ThemeMuted}"
                                                    VerticalOptions="Center" />
+
+                                            <Border Grid.Column="3"
+                                                    WidthRequest="36"
+                                                    HeightRequest="36"
+                                                    StrokeThickness="0"
+                                                    BackgroundColor="Transparent"
+                                                    IsVisible="{Binding CanRemove}"
+                                                    AutomationId="{Binding RemoveButtonAutomationId}"
+                                                    SemanticProperties.Description="{Binding RemoveLabel}"
+                                                    VerticalOptions="Center">
+                                                <Border.GestureRecognizers>
+                                                    <TapGestureRecognizer Command="{Binding RemoveCommand}" />
+                                                </Border.GestureRecognizers>
+                                                <Path WidthRequest="18"
+                                                      HeightRequest="18"
+                                                      Aspect="Uniform"
+                                                      Stroke="{DynamicResource ThemeBadTxt}"
+                                                      StrokeThickness="2.4"
+                                                      StrokeLineCap="Round"
+                                                      StrokeLineJoin="Round"
+                                                      HorizontalOptions="Center"
+                                                      VerticalOptions="Center"
+                                                      Data="M4,7 L20,7 M9,7 L9,4 L15,4 L15,7 M6,7 L7,20 L17,20 L18,7" />
+                                            </Border>
                                         </Grid>
                                         <BoxView HeightRequest="1" Color="{DynamicResource ThemeTrack}" />
                                     </VerticalStackLayout>
@@ -843,7 +898,7 @@
                                       IsCelebrate="True"
                                       HorizontalOptions="Center"
                                       Margin="0,-6,0,0" />
-                    <Label Text="{Binding WinnerName, StringFormat='{0} venceu!'}"
+                    <Label Text="{Binding WinnerName, StringFormat='Melhor economia: {0}'}"
                            FontFamily="Baloo2"
                            FontAttributes="Bold"
                            FontSize="26"
@@ -995,99 +1050,5 @@
             </Border>
         </Grid>
 
-        <!-- Modal Tema do app -->
-        <Grid IsVisible="{Binding ShowThemeModal}"
-              BackgroundColor="{DynamicResource ThemeOv}"
-              Padding="24"
-              ZIndex="22">
-            <Border HorizontalOptions="Fill"
-                    VerticalOptions="Center"
-                    Padding="16"
-                    StrokeThickness="3"
-                    Stroke="{DynamicResource ThemeLine2}"
-                    BackgroundColor="{DynamicResource ThemeCelBg}">
-                <Border.StrokeShape>
-                    <RoundRectangle CornerRadius="26" />
-                </Border.StrokeShape>
-                <VerticalStackLayout Spacing="8">
-                    <Label Text="Tema do app"
-                           FontFamily="Baloo2"
-                           FontAttributes="Bold"
-                           FontSize="22"
-                           Margin="0,0,0,4"
-                           TextColor="{DynamicResource ThemeInk}" />
-
-                    <!-- 4 Temas -->
-                    <Border Padding="14,0" HeightRequest="60" StrokeThickness="3" Stroke="{DynamicResource ThemeLine}" BackgroundColor="{DynamicResource ThemeCard}" AutomationId="ThemeOptionLavanda">
-                        <Border.StrokeShape><RoundRectangle CornerRadius="16" /></Border.StrokeShape>
-                        <Border.Triggers><DataTrigger TargetType="Border" Binding="{Binding IsLavandaTheme}" Value="True"><Setter Property="Stroke" Value="{DynamicResource ThemeInk}" /></DataTrigger></Border.Triggers>
-                        <Border.GestureRecognizers><TapGestureRecognizer Command="{Binding SelectThemeCommand}" CommandParameter="{x:Static enums:AppThemeMode.Lavanda}" /></Border.GestureRecognizers>
-                        <HorizontalStackLayout Spacing="12" VerticalOptions="Center">
-                            <HorizontalStackLayout Spacing="0">
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#E6DFF5" CornerRadius="10,0,10,0" />
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#C4B5E8" />
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#6D58B5" CornerRadius="0,10,0,10" />
-                            </HorizontalStackLayout>
-                            <Label Text="Lavanda" FontFamily="Nunito" FontAttributes="Bold" FontSize="16" TextColor="{DynamicResource ThemeInk}" VerticalOptions="Center" />
-                        </HorizontalStackLayout>
-                    </Border>
-
-                    <Border Padding="14,0" HeightRequest="60" StrokeThickness="3" Stroke="{DynamicResource ThemeLine}" BackgroundColor="{DynamicResource ThemeCard}" AutomationId="ThemeOptionLavandaLaranja">
-                        <Border.StrokeShape><RoundRectangle CornerRadius="16" /></Border.StrokeShape>
-                        <Border.Triggers><DataTrigger TargetType="Border" Binding="{Binding IsLavandaLaranjaTheme}" Value="True"><Setter Property="Stroke" Value="{DynamicResource ThemeInk}" /></DataTrigger></Border.Triggers>
-                        <Border.GestureRecognizers><TapGestureRecognizer Command="{Binding SelectThemeCommand}" CommandParameter="{x:Static enums:AppThemeMode.LavandaLaranja}" /></Border.GestureRecognizers>
-                        <HorizontalStackLayout Spacing="12" VerticalOptions="Center">
-                            <HorizontalStackLayout Spacing="0">
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#E6DFF5" CornerRadius="10,0,10,0" />
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#C4B5E8" />
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#F5821F" CornerRadius="0,10,0,10" />
-                            </HorizontalStackLayout>
-                            <Label Text="Lavanda + laranja" FontFamily="Nunito" FontAttributes="Bold" FontSize="16" TextColor="{DynamicResource ThemeInk}" VerticalOptions="Center" />
-                        </HorizontalStackLayout>
-                    </Border>
-
-                    <Border Padding="14,0" HeightRequest="60" StrokeThickness="3" Stroke="{DynamicResource ThemeLine}" BackgroundColor="{DynamicResource ThemeCard}" AutomationId="ThemeOptionVivo">
-                        <Border.StrokeShape><RoundRectangle CornerRadius="16" /></Border.StrokeShape>
-                        <Border.Triggers><DataTrigger TargetType="Border" Binding="{Binding IsVivoTheme}" Value="True"><Setter Property="Stroke" Value="{DynamicResource ThemeInk}" /></DataTrigger></Border.Triggers>
-                        <Border.GestureRecognizers><TapGestureRecognizer Command="{Binding SelectThemeCommand}" CommandParameter="{x:Static enums:AppThemeMode.Vivo}" /></Border.GestureRecognizers>
-                        <HorizontalStackLayout Spacing="12" VerticalOptions="Center">
-                            <HorizontalStackLayout Spacing="0">
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#FFD23F" CornerRadius="10,0,10,0" />
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#F5821F" />
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#E53935" CornerRadius="0,10,0,10" />
-                            </HorizontalStackLayout>
-                            <Label Text="Vivo" FontFamily="Nunito" FontAttributes="Bold" FontSize="16" TextColor="{DynamicResource ThemeInk}" VerticalOptions="Center" />
-                        </HorizontalStackLayout>
-                    </Border>
-
-                    <Border Padding="14,0" HeightRequest="60" StrokeThickness="3" Stroke="{DynamicResource ThemeLine}" BackgroundColor="{DynamicResource ThemeCard}" AutomationId="ThemeOptionTerracota">
-                        <Border.StrokeShape><RoundRectangle CornerRadius="16" /></Border.StrokeShape>
-                        <Border.Triggers><DataTrigger TargetType="Border" Binding="{Binding IsTerracotaTheme}" Value="True"><Setter Property="Stroke" Value="{DynamicResource ThemeInk}" /></DataTrigger></Border.Triggers>
-                        <Border.GestureRecognizers><TapGestureRecognizer Command="{Binding SelectThemeCommand}" CommandParameter="{x:Static enums:AppThemeMode.Terracota}" /></Border.GestureRecognizers>
-                        <HorizontalStackLayout Spacing="12" VerticalOptions="Center">
-                            <HorizontalStackLayout Spacing="0">
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#F1EBDD" CornerRadius="10,0,10,0" />
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#E3B04F" />
-                                <BoxView WidthRequest="20" HeightRequest="28" Color="#B83A22" CornerRadius="0,10,0,10" />
-                            </HorizontalStackLayout>
-                            <Label Text="Terracota" FontFamily="Nunito" FontAttributes="Bold" FontSize="16" TextColor="{DynamicResource ThemeInk}" VerticalOptions="Center" />
-                        </HorizontalStackLayout>
-                    </Border>
-
-                    <Button Text="Fechar"
-                            Command="{Binding CloseThemeModalCommand}"
-                            Margin="0,4,0,0"
-                            HeightRequest="50"
-                            CornerRadius="14"
-                            BorderWidth="2"
-                            BorderColor="{DynamicResource ThemeLine2}"
-                            BackgroundColor="Transparent"
-                            TextColor="{DynamicResource ThemeInk}"
-                            FontFamily="Nunito"
-                            FontAttributes="Bold"
-                            FontSize="16" />
-                </VerticalStackLayout>
-            </Border>
-        </Grid>
     </Grid>
 </ContentPage>

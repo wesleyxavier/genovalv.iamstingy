@@ -39,5 +39,10 @@ public class DomainEnumsTests
         Assert.Contains(AppThemeMode.System, themes);
         Assert.Contains(AppThemeMode.Light, themes);
         Assert.Contains(AppThemeMode.Dark, themes);
+        Assert.Contains(AppThemeMode.Lavanda, themes);
+        Assert.Contains(AppThemeMode.LavandaLaranja, themes);
+        Assert.Contains(AppThemeMode.Vivo, themes);
+        Assert.Contains(AppThemeMode.Terracota, themes);
+        Assert.Contains(AppThemeMode.MvpLaranja, themes);
     }
 }

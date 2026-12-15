@@ -36,9 +36,8 @@ public sealed class TypeSelectionE2ETests : IClassFixture<AppiumSessionFixture>
     {
         _fixture.RestartApp();
 
-        _fixture.TypeWithKeypad("590");
-        _fixture.TapKey("KeyOk");
-        _fixture.TypeWithKeypad("2");
+        _fixture.EnterPrice("590");
+        _fixture.EnterQty("2");
         _fixture.WaitForAccessibilityId("UnitChip_0_kg").Click();
 
         // Troca para Líquido: preserva preço, limpa quantidade e exibe ml / L
@@ -47,8 +46,8 @@ public sealed class TypeSelectionE2ETests : IClassFixture<AppiumSessionFixture>
         Assert.True(_fixture.WaitForAccessibilityId("UnitChip_0_L").Displayed);
         _fixture.WaitUntilAbsent("UnitChip_0_g");
 
-        Assert.Equal("R$ 5,90", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
-        Assert.Equal("0 ml", _fixture.WaitForAccessibilityId("QtyVisorValue").Text);
+        Assert.Equal("R$ 5,90", _fixture.WaitForAccessibilityId("PriceInput").Text);
+        Assert.Equal("0", _fixture.WaitForAccessibilityId("QtyInput").Text);
 
         // Troca para Unidade: exibe un e dúzia
         _fixture.WaitForAccessibilityId("TypeButton_Unidade").Click();
@@ -65,6 +64,6 @@ public sealed class TypeSelectionE2ETests : IClassFixture<AppiumSessionFixture>
         Assert.True(_fixture.WaitForAccessibilityId("RollsVisorButton").Displayed);
         Assert.True(_fixture.WaitForAccessibilityId("PaperSimplesChip").Displayed);
         Assert.True(_fixture.WaitForAccessibilityId("PaperDuplaChip").Displayed);
-        Assert.Equal("R$ 5,90", _fixture.WaitForAccessibilityId("PriceVisorValue").Text);
+        Assert.Equal("R$ 5,90", _fixture.WaitForAccessibilityId("PriceInput").Text);
     }
 }

@@ -4,6 +4,7 @@ using CommunityToolkit.Mvvm.Input;
 using MaoDeVaca.Application.Sessions;
 using MaoDeVaca.Domain;
 using MaoDeVaca.Domain.Comparison;
+using MaoDeVaca.Domain.Entities;
 using MaoDeVaca.Domain.Enums;
 using MaoDeVaca.Domain.Formatting;
 
@@ -30,6 +31,11 @@ public sealed partial class ComparatorViewModel : ObservableObject
     private readonly IComparatorSession _session;
     private CancellationTokenSource? _rouletteCts;
     private CancellationTokenSource? _infoToastCts;
+    private CancellationTokenSource? _removeToastCts;
+    private IReadOnlyList<ProductInput>? _removeBackup;
+    private int? _removeBackupActiveId;
+
+    public TimeSpan RemoveUndoDuration { get; set; } = TimeSpan.FromSeconds(3);
 
     [ObservableProperty]
     [NotifyCanExecuteChangedFor(nameof(AddCardCommand))]
@@ -57,11 +63,8 @@ public sealed partial class ComparatorViewModel : ObservableObject
     [NotifyPropertyChangedFor(nameof(ThemeButtonText))]
     [NotifyPropertyChangedFor(nameof(ThemeAccessibilityLabel))]
     [NotifyPropertyChangedFor(nameof(ThemeToggleAccessibilityLabel))]
-    [NotifyPropertyChangedFor(nameof(IsLavandaTheme))]
-    [NotifyPropertyChangedFor(nameof(IsLavandaLaranjaTheme))]
-    [NotifyPropertyChangedFor(nameof(IsVivoTheme))]
-    [NotifyPropertyChangedFor(nameof(IsTerracotaTheme))]
-    private AppThemeMode _themeMode = AppThemeMode.Lavanda;
+    [NotifyPropertyChangedFor(nameof(IsMvpLaranjaTheme))]
+    private AppThemeMode _themeMode = AppThemeMode.MvpLaranja;
 
     [ObservableProperty]
     private int _activeCardId;
@@ -113,6 +116,12 @@ public sealed partial class ComparatorViewModel : ObservableObject
     private string _infoToastMessage = string.Empty;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ShowTopToast))]
+    [NotifyPropertyChangedFor(nameof(TopToastMessage))]
+    [NotifyPropertyChangedFor(nameof(TopToastHasUndo))]
+    private string _removeToastMessage = string.Empty;
+
+    [ObservableProperty]
     private string _winnerName = string.Empty;
 
     [ObservableProperty]
@@ -155,10 +164,7 @@ public sealed partial class ComparatorViewModel : ObservableObject
 
     public bool IsDarkTheme => ThemeMode == AppThemeMode.Dark;
 
-    public bool IsLavandaTheme => ThemeMode == AppThemeMode.Lavanda;
-    public bool IsLavandaLaranjaTheme => ThemeMode == AppThemeMode.LavandaLaranja;
-    public bool IsVivoTheme => ThemeMode == AppThemeMode.Vivo;
-    public bool IsTerracotaTheme => ThemeMode == AppThemeMode.Terracota;
+    public bool IsMvpLaranjaTheme => ThemeMode == AppThemeMode.MvpLaranja;
 
     public string ThemeButtonText => ThemeMode.ToString();
 
@@ -182,6 +188,100 @@ public sealed partial class ComparatorViewModel : ObservableObject
     public string VisorQtyText => ActiveCard?.VisorQtyText ?? "0 g";
 
     public string VisorRollsText => ActiveCard?.VisorRollsText ?? "1";
+
+    public string VisorPriceInput
+    {
+        get => ActiveCard is { PriceCents: > 0 } card
+            ? $"R$ {MoneyInputHelper.FormatCentsField(card.PriceCents)}"
+            : string.Empty;
+        set
+        {
+            if (ActiveCard is null)
+            {
+                return;
+            }
+
+            var digits = new string((value ?? string.Empty).Where(char.IsAsciiDigit).ToArray()).TrimStart('0');
+            if (digits.Length > 6)
+            {
+                digits = digits[..6];
+            }
+
+            var cents = int.TryParse(digits, out var parsed) ? parsed : 0;
+            if (cents != ActiveCard.PriceCents)
+            {
+                IsResultRevealed = false;
+                ShowCelebrateModal = false;
+                _session.UpdateCard(ActiveCard.Id, priceCents: cents);
+            }
+
+            OnPropertyChanged(nameof(VisorPriceInput));
+        }
+    }
+
+    public string VisorQtyInput
+    {
+        get
+        {
+            if (ActiveCard is null)
+            {
+                return string.Empty;
+            }
+
+            return IsPaperModeVisible ? ActiveCard.Meters : ActiveCard.Qty;
+        }
+        set
+        {
+            if (ActiveCard is null)
+            {
+                return;
+            }
+
+            var sanitized = DecimalInputHelper.SanitizeDecimalInput(value, maxLength: 7);
+            var current = IsPaperModeVisible ? ActiveCard.Meters : ActiveCard.Qty;
+            if (!string.Equals(sanitized, current, StringComparison.Ordinal))
+            {
+                IsResultRevealed = false;
+                ShowCelebrateModal = false;
+                if (IsPaperModeVisible)
+                {
+                    _session.UpdateCard(ActiveCard.Id, meters: sanitized);
+                }
+                else
+                {
+                    _session.UpdateCard(ActiveCard.Id, qty: sanitized);
+                }
+            }
+
+            OnPropertyChanged(nameof(VisorQtyInput));
+        }
+    }
+
+    public string VisorQtyUnit => IsPaperModeVisible
+        ? "m"
+        : ActiveCard?.SelectedUnit ?? string.Empty;
+
+    public string VisorRollsInput
+    {
+        get => ActiveCard?.Rolls ?? string.Empty;
+        set
+        {
+            if (ActiveCard is null)
+            {
+                return;
+            }
+
+            var sanitized = DecimalInputHelper.SanitizeIntegerInput(value, maxLength: 3).TrimStart('0');
+            if (!string.Equals(sanitized, ActiveCard.Rolls, StringComparison.Ordinal))
+            {
+                IsResultRevealed = false;
+                ShowCelebrateModal = false;
+                _session.UpdateCard(ActiveCard.Id, rolls: sanitized);
+            }
+
+            OnPropertyChanged(nameof(VisorRollsInput));
+        }
+    }
 
     public string QtyVisorLabel => SelectedType switch
     {
@@ -213,14 +313,18 @@ public sealed partial class ComparatorViewModel : ObservableObject
         : IsResultRevealed
             ? "Confira o resultado no cupom"
             : HasReadyComparison
-                ? "Aperte OK para girar a roleta."
+                ? "Toque em Comparar para girar a roleta."
                 : "Digite o preço e a quantidade de cada produto.";
 
-    public bool ShowTopToast => UndoVisible || !string.IsNullOrEmpty(InfoToastMessage);
+    public bool ShowTopToast => UndoVisible || !string.IsNullOrEmpty(RemoveToastMessage) || !string.IsNullOrEmpty(InfoToastMessage);
 
-    public string TopToastMessage => UndoVisible ? "Tudo limpo" : InfoToastMessage;
+    public string TopToastMessage => UndoVisible
+        ? "Tudo limpo"
+        : !string.IsNullOrEmpty(RemoveToastMessage)
+            ? RemoveToastMessage
+            : InfoToastMessage;
 
-    public bool TopToastHasUndo => UndoVisible;
+    public bool TopToastHasUndo => UndoVisible || (_removeBackup is not null && !string.IsNullOrEmpty(RemoveToastMessage));
 
     public ObservableCollection<ComparisonTypeOptionViewModel> TypeOptions { get; } = [];
 
@@ -231,6 +335,7 @@ public sealed partial class ComparatorViewModel : ObservableObject
     [RelayCommand(CanExecute = nameof(CanAdd))]
     private void AddCard()
     {
+        ClearRemoveUndoState();
         IsResultRevealed = false;
         ShowCelebrateModal = false;
         if (_session.AddCard() && Cards.Count > 0)
@@ -248,9 +353,7 @@ public sealed partial class ComparatorViewModel : ObservableObject
             return;
         }
 
-        IsResultRevealed = false;
-        ShowCelebrateModal = false;
-        _session.RemoveCard(active.Id);
+        RemoveCardWithUndo(active.Id);
     }
 
     [RelayCommand]
@@ -298,6 +401,13 @@ public sealed partial class ComparatorViewModel : ObservableObject
 
     [RelayCommand]
     private void SelectRollsField() => ActiveField = ActiveInputField.Rolls;
+
+    [RelayCommand]
+    private void Compare()
+    {
+        ActiveField = ActiveInputField.Price;
+        TryStartCalculation();
+    }
 
     [RelayCommand]
     private void PressKey(string? key)
@@ -448,6 +558,7 @@ public sealed partial class ComparatorViewModel : ObservableObject
     private void SelectType(ComparisonType type)
     {
         _rouletteCts?.Cancel();
+        ClearRemoveUndoState();
         IsCalculating = false;
         IsResultRevealed = false;
         ShowCelebrateModal = false;
@@ -481,6 +592,7 @@ public sealed partial class ComparatorViewModel : ObservableObject
     private void ClearAll()
     {
         _rouletteCts?.Cancel();
+        ClearRemoveUndoState();
         IsCalculating = false;
         IsResultRevealed = false;
         ShowCelebrateModal = false;
@@ -493,7 +605,23 @@ public sealed partial class ComparatorViewModel : ObservableObject
     }
 
     [RelayCommand]
-    private void UndoClear() => _session.UndoClear();
+    private void UndoClear()
+    {
+        if (_removeBackup is not null)
+        {
+            var backup = _removeBackup;
+            var activeId = _removeBackupActiveId;
+            ClearRemoveUndoState();
+            _session.RestoreCards(backup);
+            if (activeId.HasValue && Cards.Any(c => c.Id == activeId.Value))
+            {
+                SetActiveCard(activeId.Value, ActiveInputField.Price);
+            }
+            return;
+        }
+
+        _session.UndoClear();
+    }
 
     [RelayCommand]
     private void OpenThemeModal() => ShowThemeModal = true;
@@ -518,6 +646,7 @@ public sealed partial class ComparatorViewModel : ObservableObject
     private void ConfirmSkipIncomplete()
     {
         ShowSkipIncompleteModal = false;
+        ClearRemoveUndoState();
         _session.RemoveIncompleteCards();
         StartRoulette();
     }
@@ -601,6 +730,70 @@ public sealed partial class ComparatorViewModel : ObservableObject
         _ = ClearInfoToastAfterDelayAsync(cts.Token);
     }
 
+    private void RemoveCardWithUndo(int id)
+    {
+        var card = Cards.FirstOrDefault(c => c.Id == id);
+        if (card is null || !card.CanRemove)
+        {
+            return;
+        }
+
+        _session.DismissUndo();
+        _infoToastCts?.Cancel();
+        InfoToastMessage = string.Empty;
+
+        var backup = _session.Cards.ToList();
+        var previousActiveId = ActiveCardId;
+        var removedName = card.ShortName;
+
+        IsResultRevealed = false;
+        ShowCelebrateModal = false;
+
+        if (!_session.RemoveCard(id))
+        {
+            return;
+        }
+
+        _removeBackup = backup;
+        _removeBackupActiveId = previousActiveId;
+        ShowRemoveUndoToast($"{removedName} removido");
+    }
+
+    private void ShowRemoveUndoToast(string message)
+    {
+        _removeToastCts?.Cancel();
+        var cts = new CancellationTokenSource();
+        _removeToastCts = cts;
+        RemoveToastMessage = message;
+
+        _ = ClearRemoveUndoToastAfterDelayAsync(cts.Token);
+    }
+
+    private async Task ClearRemoveUndoToastAfterDelayAsync(CancellationToken token)
+    {
+        try
+        {
+            await Task.Delay(RemoveUndoDuration, token);
+            if (!token.IsCancellationRequested)
+            {
+                ClearRemoveUndoState();
+            }
+        }
+        catch (OperationCanceledException)
+        {
+            // Ignorar.
+        }
+    }
+
+    private void ClearRemoveUndoState()
+    {
+        _removeToastCts?.Cancel();
+        _removeBackup = null;
+        _removeBackupActiveId = null;
+        RemoveToastMessage = string.Empty;
+        OnPropertyChanged(nameof(TopToastHasUndo));
+    }
+
     private async Task ClearInfoToastAfterDelayAsync(CancellationToken token)
     {
         try
@@ -680,7 +873,7 @@ public sealed partial class ComparatorViewModel : ObservableObject
                     card.Id,
                     i,
                     canRemove,
-                    id => _session.RemoveCard(id),
+                    RemoveCardWithUndo,
                     (id, patch) => _session.UpdateCard(
                         id,
                         priceCents: patch.PriceCents,
@@ -783,6 +976,10 @@ public sealed partial class ComparatorViewModel : ObservableObject
         OnPropertyChanged(nameof(VisorPriceText));
         OnPropertyChanged(nameof(VisorQtyText));
         OnPropertyChanged(nameof(VisorRollsText));
+        OnPropertyChanged(nameof(VisorPriceInput));
+        OnPropertyChanged(nameof(VisorQtyInput));
+        OnPropertyChanged(nameof(VisorQtyUnit));
+        OnPropertyChanged(nameof(VisorRollsInput));
         UpdateCardPresentationStates();
         CarouselChanged?.Invoke(this, EventArgs.Empty);
     }

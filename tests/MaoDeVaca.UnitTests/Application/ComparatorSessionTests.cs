@@ -42,8 +42,8 @@ public class ComparatorSessionTests
 
         Assert.True(added);
         Assert.Equal(3, session.Cards.Count);
-        Assert.False(session.CanRemove(0));
-        Assert.False(session.CanRemove(1));
+        Assert.True(session.CanRemove(0));
+        Assert.True(session.CanRemove(1));
         Assert.True(session.CanRemove(2));
         Assert.Equal(1, stateChangedCount);
     }
@@ -73,7 +73,7 @@ public class ComparatorSessionTests
     }
 
     [Fact]
-    public void RemoveCard_ForFirstTwoIndices_ShouldBeIgnoredEvenWithThreeCards()
+    public void RemoveCard_ForFirstCardWhenThreeCardsExist_ShouldRemoveAndDisableRemoveWhenTwoRemain()
     {
         var repoMock = CreateEmptyRepositoryMock();
         var session = new ComparatorSession(repoMock.Object);
@@ -84,10 +84,11 @@ public class ComparatorSessionTests
         var firstId = session.Cards[0].Id;
         var secondId = session.Cards[1].Id;
 
-        Assert.False(session.RemoveCard(firstId));
+        Assert.True(session.RemoveCard(firstId));
+        Assert.Equal(2, session.Cards.Count);
+        Assert.Equal(secondId, session.Cards[0].Id);
         Assert.False(session.RemoveCard(secondId));
-        Assert.Equal(3, session.Cards.Count);
-        Assert.Equal(0, stateChangedCount);
+        Assert.Equal(1, stateChangedCount);
     }
 
     [Fact]
@@ -525,7 +526,7 @@ public class ComparatorSessionTests
     }
 
     [Fact]
-    public void Initialize_ShouldLoadPaperModeAndThemeModeFromRepository()
+    public void Initialize_ShouldLoadPaperModeAndAlwaysNormalizeThemeToMvpLaranja()
     {
         var repoMock = CreateEmptyRepositoryMock();
         repoMock.Setup(r => r.LoadComparisonType()).Returns(ComparisonType.Papel);
@@ -536,7 +537,7 @@ public class ComparatorSessionTests
 
         Assert.Equal(ComparisonType.Papel, session.CurrentType);
         Assert.Equal(PaperMode.Metro, session.PaperMode);
-        Assert.Equal(AppThemeMode.Vivo, session.ThemeMode);
+        Assert.Equal(AppThemeMode.MvpLaranja, session.ThemeMode);
     }
 
     [Fact]
@@ -561,7 +562,7 @@ public class ComparatorSessionTests
         var session = new ComparatorSession(repoMock.Object);
 
         Assert.Equal(PaperMode.Camada, session.PaperMode);
-        Assert.Equal(AppThemeMode.Lavanda, session.ThemeMode);
+        Assert.Equal(AppThemeMode.MvpLaranja, session.ThemeMode);
         Assert.Equal(2, session.Cards.Count);
 
         Assert.Equal(7, session.Cards[0].Id);
@@ -616,7 +617,7 @@ public class ComparatorSessionTests
     }
 
     [Fact]
-    public void ToggleTheme_AndSetThemeMode_ShouldPersistAndRaiseStateChanged()
+    public void ToggleTheme_AndSetThemeMode_ShouldKeepSingleThemeMvpLaranja()
     {
         var repoMock = CreateEmptyRepositoryMock();
         repoMock.Setup(r => r.LoadThemeMode()).Returns(AppThemeMode.Lavanda);
@@ -624,23 +625,15 @@ public class ComparatorSessionTests
         var stateChangedCount = 0;
         session.StateChanged += (_, _) => stateChangedCount++;
 
-        Assert.Equal(AppThemeMode.Lavanda, session.ThemeMode);
+        Assert.Equal(AppThemeMode.MvpLaranja, session.ThemeMode);
 
         session.ToggleTheme();
-
-        Assert.Equal(AppThemeMode.LavandaLaranja, session.ThemeMode);
-        Assert.Equal(1, stateChangedCount);
-        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.LavandaLaranja), Times.Once);
-
-        session.ToggleTheme();
-
-        Assert.Equal(AppThemeMode.Vivo, session.ThemeMode);
-        Assert.Equal(2, stateChangedCount);
-        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.Vivo), Times.Once);
+        Assert.Equal(AppThemeMode.MvpLaranja, session.ThemeMode);
+        Assert.Equal(0, stateChangedCount);
 
         session.SetThemeMode(AppThemeMode.Vivo);
-        Assert.Equal(2, stateChangedCount);
-        repoMock.Verify(r => r.SaveThemeMode(AppThemeMode.Vivo), Times.Once);
+        Assert.Equal(AppThemeMode.MvpLaranja, session.ThemeMode);
+        Assert.Equal(0, stateChangedCount);
     }
 
     [Fact]

@@ -2,7 +2,7 @@ namespace MaoDeVaca.Domain.Enums;
 
 /// <summary>
 /// Preferência de tema visual do aplicativo.
-/// Valores legados (0, 1, 2) são mapeados para Lavanda.
+/// Todos os valores legados são mapeados para MvpLaranja.
 /// </summary>
 public enum AppThemeMode
 {
@@ -12,5 +12,6 @@ public enum AppThemeMode
     Lavanda = 10,
     LavandaLaranja = 11,
     Vivo = 12,
-    Terracota = 13
+    Terracota = 13,
+    MvpLaranja = 14
 }

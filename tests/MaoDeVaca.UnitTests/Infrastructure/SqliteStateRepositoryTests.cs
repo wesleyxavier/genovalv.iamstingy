@@ -48,7 +48,7 @@ public sealed class SqliteStateRepositoryTests : IDisposable
         Assert.Empty(repo.LoadCards());
         Assert.Equal(ComparisonType.Peso, repo.LoadComparisonType());
         Assert.Equal(PaperMode.Camada, repo.LoadPaperMode());
-        Assert.Equal(AppThemeMode.Lavanda, repo.LoadThemeMode());
+        Assert.Equal(AppThemeMode.MvpLaranja, repo.LoadThemeMode());
     }
 
     [Fact]
@@ -73,7 +73,7 @@ public sealed class SqliteStateRepositoryTests : IDisposable
 
         Assert.Equal(ComparisonType.Liquido, reader.LoadComparisonType());
         Assert.Equal(PaperMode.Metro, reader.LoadPaperMode());
-        Assert.Equal(AppThemeMode.Vivo, reader.LoadThemeMode());
+        Assert.Equal(AppThemeMode.MvpLaranja, reader.LoadThemeMode());
 
         var reloaded = reader.LoadCards();
         Assert.Equal(2, reloaded.Count);
@@ -105,7 +105,7 @@ public sealed class SqliteStateRepositoryTests : IDisposable
 
         Assert.Equal(ComparisonType.Comprimento, repo.LoadComparisonType());
         Assert.Equal(PaperMode.Metro, repo.LoadPaperMode());
-        Assert.Equal(AppThemeMode.Terracota, repo.LoadThemeMode());
+        Assert.Equal(AppThemeMode.MvpLaranja, repo.LoadThemeMode());
     }
 
     [Fact]
@@ -155,7 +155,7 @@ public sealed class SqliteStateRepositoryTests : IDisposable
 
         Assert.Equal(ComparisonType.Peso, reader.LoadComparisonType());
         Assert.Equal(PaperMode.Camada, reader.LoadPaperMode());
-        Assert.Equal(AppThemeMode.Lavanda, reader.LoadThemeMode());
+        Assert.Equal(AppThemeMode.MvpLaranja, reader.LoadThemeMode());
 
         var cards = reader.LoadCards();
         Assert.Single(cards);
@@ -196,7 +196,7 @@ public sealed class SqliteStateRepositoryTests : IDisposable
         var session2 = new ComparatorSession(repo2);
 
         Assert.Equal(ComparisonType.Liquido, session2.CurrentType);
-        Assert.Equal(AppThemeMode.LavandaLaranja, session2.ThemeMode);
+        Assert.Equal(AppThemeMode.MvpLaranja, session2.ThemeMode);
         Assert.Equal(2, session2.Cards.Count);
         Assert.Equal(590, session2.Cards[0].PriceCents);
         Assert.Equal("2", session2.Cards[0].Qty);
